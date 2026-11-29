@@ -7,8 +7,8 @@
         var CROSS_SVG =
           '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
         var QUESTION_SECONDS = 60;
-        var SUBJECTS = ["Anatomy", "Physiology", "Biochemistry"];
-        var CHAPTER_SUBJECTS = ["Anatomy", "Physiology", "Biochemistry", "Histology", "Embryology", "Community Medicine", "Pathology", "Pharmacology", "Forensic Medicine", "Microbiology"];
+        var SUBJECTS = ["Gross Anatomy", "Physiology", "Biochemistry"];
+        var CHAPTER_SUBJECTS = ["General Anatomy", "Gross Anatomy", "Physiology", "Biochemistry", "Histology", "Embryology", "Community Medicine", "Pathology", "Pharmacology", "Forensic Medicine", "Microbiology"];
         var BOOK_SHORT = {
           "Guyton and Hall, 14th ed.": "Guyton",
           "Moore — Clinically Oriented Anatomy (KLM)": "KLM",
@@ -29,10 +29,10 @@
            Items whose chapter could not be confirmed are labelled, never guessed. */
         function chapterLabel(item) {
           if (item.chapter == null) return "Chapter not confirmed yet";
-          if (item.subject === "Anatomy" && item.chapter_bd) {
+          if (item.subject === "Gross Anatomy" && item.chapter_bd) {
             return item.chapter_bd + (item.chapter_klm ? " · " + item.chapter_klm : "");
           }
-          if (item.subject === "Anatomy" && item.chapter_klm) {
+          if (item.subject === "Gross Anatomy" && item.chapter_klm) {
             return item.chapter_klm;
           }
           var book = BOOK_SHORT[item.chapter_book] || item.chapter_book || "";
@@ -59,7 +59,7 @@
             pair[1].forEach(function (item, i) {
               if (item.subject !== subject) return;
               var ref = { b: pair[0], i: i };
-              var bd = subject === "Anatomy" && item.chapter != null ? parseBdRef(item.chapter_bd) : null;
+              var bd = subject === "Gross Anatomy" && item.chapter != null ? parseBdRef(item.chapter_bd) : null;
               var key = item.chapter == null ? "unverified" : bd ? "BD|" + bd.vol + "|" + bd.chapter + "|" + bd.title : (item.chapter_book || "") + "|" + item.chapter;
               var g = groups[key];
               if (!g) {
@@ -568,8 +568,8 @@
           els.chapterPanel.appendChild(head);
           var note = document.createElement("p");
           note.className = "section-note";
-          note.textContent = subject === "Anatomy"
-            ? "Anatomy chapters are arranged by BD Chaurasia; the KLM reference is shown with each chapter."
+          note.textContent = subject === "Gross Anatomy"
+            ? "Gross Anatomy chapters are arranged by BD Chaurasia; the KLM reference is shown with each chapter."
             : "Chapters are from the book the questions are based on.";
           els.chapterPanel.appendChild(note);
           chapterGroups(subject).forEach(function (group) {
