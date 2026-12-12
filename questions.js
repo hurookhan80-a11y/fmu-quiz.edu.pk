@@ -50277,8 +50277,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 2,
-    "explanation": "In Guyton's scheme, differentiation inducers act on the stem-cell lineage up to formation of the colony-forming units; conversion of CFU-E to proerythroblast onward is driven by erythropoietin, not by differentiation inducers — hence this step is the exception (keyed in the source).",
+    "answer": 0,
+    "explanation": "Guyton (Ch. 33): each differentiation inducer causes one type of committed stem cell to differentiate one or more steps toward a final adult blood cell. So they act on committed stem cells and the steps ahead (committed stem cell to CFU-E, CFU-E to proerythroblast, proerythroblast to basophilic, basophilic to polychromatophilic). Conversion of multipotent hematopoietic stem cells into committed stem cells happens before that stage, so it is the exception. Erythropoietin also stimulates CFU-E to differentiate into proerythroblasts, which is still a differentiation step.",
     "options": [
       "Conversion of multi-potent hematopoietic stem cells into committed stem cell",
       "Conversion of committed stem cells into colony forming unit-erythrocyte",
