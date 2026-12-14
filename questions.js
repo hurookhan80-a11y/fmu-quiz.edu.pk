@@ -216,8 +216,8 @@ const MCQ_BANK = [
       "Opponents pollicis",
       "Flexor pollicis brevis"
     ],
-    "answer": 1,
-    "explanation": "Abductor pollicis brevis abducts the thumb in the plane of the palm, moving it away from the index finger anteriorly. Abductor pollicis longus abducts at the carpometacarpal joint in a different plane and extends the thumb, while opponens rotates the thumb for opposition.",
+    "answer": 0,
+    "explanation": "Abductor pollicis longus abducts the thumb in the plane of the palm, moving it away from the index finger (radial abduction). Abductor pollicis brevis abducts the thumb perpendicular to the palm (palmar abduction), as in Moore Clinically Oriented Anatomy (KLM), Upper Limb. Opponens pollicis rotates the thumb for opposition and flexor pollicis brevis flexes it.",
     "subject": "Gross Anatomy",
     "source": "KLM Clinically Oriented Anatomy — Ch. 7: Upper Limb",
     "paper": "Block A Proff — Batch 28",
@@ -20797,8 +20797,8 @@ const MCQ_BANK = [
       "Only reflects venous return slope",
       "Present only when arterial pressure is zero"
     ],
-    "answer": 1,
-    "explanation": "Mean circulatory filling pressure is the pressure in the entire circulation when flow stops and pressures equilibrate (about 7 mmHg). Mean systemic filling pressure, measured for the systemic circulation alone, is slightly higher because the pulmonary circulation (more compliant, lower pressure) is excluded. The two are related Guyton concepts for analysing venous return.",
+    "answer": 0,
+    "explanation": "Mean circulatory filling pressure is the equilibrated pressure in the whole circulation when flow stops (about 7 mmHg). Mean systemic filling pressure is measured in the systemic circulation alone (pulmonary circulation excluded by clamping the great vessels at the heart), but Guyton and Hall (Ch.20) state it is almost always nearly equal to the mean circulatory filling pressure, because the pulmonary circulation has less than one-eighth the capacitance and about one-tenth the blood volume of the systemic circulation.",
     "subject": "Physiology",
     "source": "Guyton and Hall — Ch. 20: Cardiac Output, Venous Return, and Their Regulation",
     "paper": "Block C — Batch 29",
@@ -33656,8 +33656,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 2,
-    "explanation": "Voltage-gated channels contain charged voltage sensors that flip the gate open when the membrane depolarizes (or hyperpolarizes). Ligand-gated channels instead open when a chemical messenger binds. Voltage-gated Na+, K+, and Ca2+ channels generate action potentials; ligand-gated channels mediate synaptic transmission.",
+    "answer": 1,
+    "explanation": "Voltage-gated channels open in response to a change in membrane potential (depolarization), as described in Guyton & Hall 14th ed. Ch.5 and StatPearls 'Physiology, Sodium Channels'. Ligand-gated channels open when a chemical messenger binds, and temperature-sensitive channels respond to heat — neither defines voltage gating.",
     "options": [
       "Binding of a hormone",
       "A change in membrane potential",
@@ -33854,8 +33854,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 1,
-    "explanation": "With ~142 mEq/L outside and ~14 inside, the Nernst equation gives about +61 mV for Na+ — far from the -90 mV resting potential, so Na+ is strongly driven inward. This stored gradient energy powers the action potential upstroke when Na+ channels open.",
+    "answer": 3,
+    "explanation": "With about 142 mEq/L Na+ outside and 14 mEq/L inside, the Nernst equation gives about +61 mV for Na+ (Guyton & Hall 14th ed. Ch.5), far from the resting potential, so Na+ is strongly driven inward. This stored gradient energy powers the action potential upstroke when Na+ channels open.",
     "options": [
       "-94 mV",
       "-70 mV",
@@ -47559,8 +47559,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 1,
-    "explanation": "The cytoplasmic (inner) leaflet is rich in phosphatidylinositol, phosphatidylserine and phosphatidylethanolamine, whereas phosphatidylcholine and sphingomyelin dominate the outer leaflet. (One garbled option in the source was dropped.)",
+    "answer": 2,
+    "explanation": "The cytoplasmic (inner) leaflet is rich in phosphatidylethanolamine and phosphatidylserine, whereas phosphatidylcholine and sphingomyelin dominate the outer leaflet (Harper's Illustrated Biochemistry). Phosphatidylinositol is present in the inner leaflet only in small amounts for signalling, so phosphatidylethanolamine is the predominant inner-leaflet phospholipid.",
     "options": [
       "Phosphatidylcholine",
       "Phosphatidylinositol",
@@ -49577,8 +49577,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 4,
-    "explanation": "Cells migrating cranially on either side of the notochordal process reach and form the prechordal plate region, rostral to the notochord, contributing to forebrain induction.",
+    "answer": 0,
+    "explanation": "Mesenchymal cells from the primitive streak migrate cranially on each side of the notochordal process and around the prechordal plate. They meet cranially to form cardiogenic mesoderm in the cardiogenic area, where the heart primordium develops. The prechordal plate itself is the midline area they pass around, not what they develop into.",
     "options": [
       "Cardiogenic area",
       "Neural area",
@@ -51201,8 +51201,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 1,
-    "explanation": "Keyed answer of the source paper. Standard WHO cut-offs are Hb below 130 g/L in men and below 120 g/L in women (120 g/L in pregnancy), so use those values in exams even though this paper keys 110-120 g/L.",
+    "answer": 0,
+    "explanation": "Anaemia is Hb below 130 g/L in men and below 120 g/L in non-pregnant women (WHO), so the 120-130 g/L option is correct.",
     "options": [
       "Hemoglobin <120-130g/L",
       "Hemoglobin <110-120g/L",
@@ -52013,8 +52013,8 @@ const MCQ_BANK = [
     "chapter_guess": null
   },
   {
-    "answer": 1,
-    "explanation": "Sternocleidomastoid is the textbook example of a spiral muscle arrangement, its fibres twisting around the neck.",
+    "answer": 0,
+    "explanation": "Sternocleidomastoid is a cruciate muscle: its fasciculi are crossed (two heads crossing), as listed by BD Chaurasia along with masseter and adductor magnus. Spiral/twisted arrangement is seen in trapezius, pectoralis major, latissimus dorsi and supinator.",
     "options": [
       "Cruciate",
       "Spiral",
@@ -53324,8 +53324,8 @@ const MCQ_BANK = [
       "Biceps brachii",
       "Coracobrachialis"
     ],
-    "answer": 2,
-    "explanation": "The tendon of latissimus dorsi is attached to the floor of the intertubercular sulcus. Remember the arrangement: pectoralis major on the lateral lip, teres major on the medial lip, latissimus dorsi in the floor — 'lady between two majors'.",
+    "answer": 3,
+    "explanation": "The intertubercular (bicipital) sulcus transmits the tendon of the long head of biceps brachii (with its synovial sheath), as listed in B.D. Chaurasia's Human Anatomy, Vol. 1. Pectoralis major inserts on its lateral lip, teres major on its medial lip, and latissimus dorsi into its floor ('lady between two majors') — those are insertions, not the tendon transmitted through the sulcus.",
     "subject": "Gross Anatomy",
     "source": "B.D. Chaurasia — Human Anatomy, Vol. 1 — Intertubercular sulcus",
     "paper": "Block B Proff — Batch 28",
@@ -53780,8 +53780,8 @@ const MCQ_BANK = [
       "It frequently communicates with internal jugular vein",
       "It frequently communicates with external jugular vein"
     ],
-    "answer": 4,
-    "explanation": "Flagged ambiguity: as marked in the paper, the answer is the communication with the external jugular vein — but note that this communication is the classical textbook feature of the CEPHALIC vein (a small vein crosses the clavicle to join the external jugular). For the basilic vein itself, the reason usually quoted is its straight course continuing into the axillary vein (option c). Learn both points; the stem of this item is probably misprinted.",
+    "answer": 2,
+    "explanation": "When the median cubital vein is absent, the basilic vein is preferred because it runs a straight course and is a more efficient channel continuing into the axillary vein, whereas the cephalic vein bends acutely to enter the axillary vein (B.D. Chaurasia, Human Anatomy Vol. 1). Frequent communication with the external jugular vein is a feature of the cephalic vein, not the basilic.",
     "subject": "Gross Anatomy",
     "source": "B.D. Chaurasia — Human Anatomy, Vol. 1 — Superficial veins of the upper limb",
     "paper": "Block B Proff — Batch 28",
@@ -64138,8 +64138,8 @@ const MCQ_BANK = [
       "Pronator teres",
       "Supinator"
     ],
-    "answer": 0,
-    "explanation": "Correct answer: Brachialis.",
+    "answer": 1,
+    "explanation": "Brachioradialis is the elbow flexor that acts most strongly with the forearm in the mid-prone position, so its weakness shows up specifically in mid-pronation while supinated flexion (biceps brachii) stays near normal. Brachialis flexes the elbow in all forearm positions, so brachialis weakness would not spare supinated flexion (Moore, Clinically Oriented Anatomy).",
     "subject": "Gross Anatomy",
     "source": "Block B Proff — Batch 29 PDF",
     "paper": "Block B Proff — Batch 29",
@@ -64162,8 +64162,8 @@ const MCQ_BANK = [
       "Tibial",
       "Lateral femoral cutaneous"
     ],
-    "answer": 0,
-    "explanation": "Correct answer: Femoral.",
+    "answer": 4,
+    "explanation": "Pain and paresthesia over the anterolateral thigh with preserved motor function, worsened by tight belts, is meralgia paresthetica — compression of the purely sensory lateral femoral cutaneous nerve as it passes under the inguinal ligament near the anterior superior iliac spine (StatPearls). Femoral nerve damage would cause quadriceps weakness, which is absent.",
     "subject": "Gross Anatomy",
     "source": "Block B Proff — Batch 29 PDF",
     "paper": "Block B Proff — Batch 29",
@@ -64510,8 +64510,8 @@ const MCQ_BANK = [
       "CK-BB",
       "CK-MB and CK-BB"
     ],
-    "answer": 0,
-    "explanation": "Correct answer: CK-MB.",
+    "answer": 1,
+    "explanation": "Cardiac muscle contains mainly CK-MM (about 70-85%), with CK-MB making up only about 15-30% (StatPearls). CK-MB is clinically useful because it is relatively enriched in heart compared with skeletal muscle, but it is not the most abundant CK isoform in cardiac muscle.",
     "subject": "Biochemistry",
     "source": "Block C Proff — Batch 29 PDF",
     "paper": "Block C Proff — Batch 29",
@@ -64700,8 +64700,8 @@ const MCQ_BANK = [
       "Reducing peripheral vascular resistance",
       "Increasing heart rate"
     ],
-    "answer": 0,
-    "explanation": "Correct answer: Reducing ventricular filling time.",
+    "answer": 1,
+    "explanation": "In a dilated failing ventricle digitalis improves emptying, withdraws sympathetic vasoconstriction and reduces peripheral vascular resistance/afterload (and slows heart rate), lowering wall tension and oxygen demand.",
     "subject": "Physiology",
     "source": "Block C Proff — Batch 29 PDF",
     "paper": "Block C Proff — Batch 29",
@@ -65100,8 +65100,8 @@ const PRACTICE_BANK = [
     "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
   },
   {
-    "answer": 1,
-    "explanation": "From lateral to medial the cubital fossa contains the biceps tendon, brachial artery and median nerve, so the artery lies medial to the tendon and lateral to the nerve, i.e. the nerve is medial to the artery. The bicipital aponeurosis passes superficial to both and separates them from the median cubital vein.",
+    "answer": 2,
+    "explanation": "From lateral to medial the cubital fossa contains the biceps tendon, brachial artery and median nerve, so the brachial artery lies medial to the tendon and lateral to the median nerve. The bicipital aponeurosis passes superficial to the artery and nerve, separating them from the median cubital vein.",
     "options": [
       "Deep to the radial nerve",
       "Medial to the median nerve",
@@ -65474,8 +65474,8 @@ const PRACTICE_BANK = [
     "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
   },
   {
-    "answer": 2,
-    "explanation": "The oesophagus has constrictions where it begins (cricopharyngeus), where it is crossed by the aortic arch and left main bronchus, and where it pierces the diaphragm at T10; swallowed foreign bodies commonly arrest at these narrowings, the diaphragmatic one being a classic site tested here. The cardiac orifice is distal to the diaphragmatic hiatus and is not a named constriction.",
+    "answer": 3,
+    "explanation": "The oesophagus is narrowest at its beginning, where cricopharyngeus forms the upper oesophageal sphincter at C6; a swallowed coin in a child most commonly lodges at this first constriction. Other constrictions are at the aortic arch/left main bronchus crossing and where it pierces the diaphragm at T10.",
     "options": [
       "Crossing of the aortic arch",
       "Cardiac orifice at T11",
