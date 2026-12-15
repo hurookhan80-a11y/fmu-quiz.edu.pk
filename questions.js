@@ -54012,8 +54012,8 @@ const MCQ_BANK = [
    "Fourth week",
    "Fifth week"
   ],
-  "answer": 2,
-  "explanation": "Correct answer: Third week.",
+  "answer": 3,
+  "explanation": "Correct answer: Fourth week. Primordial germ cells form in the epiblast during the second week and reside in the wall of the yolk sac by the third week. During the fourth week they migrate along the dorsal mesentery of the hindgut toward the developing gonads, arriving at the primitive gonads at the beginning of the fifth week (Langman, Ch. 2).",
   "subject": "Embryology",
   "source": "Block A Send-up — Batch 30 PDF",
   "paper": "Block A Send-up — Batch 30",
