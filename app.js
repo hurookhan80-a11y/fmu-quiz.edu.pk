@@ -139,7 +139,7 @@
         [
           "viewWelcome", "welcomeStep1", "welcomeStep2", "welcomeStep3", "welcomeNextOne", "welcomeNextTwo",
           "welcomeSkipOne", "welcomeSkipTwo", "welcomeSkipThree", "welcomeStartBtn", "viewHome", "viewTiming", "viewQuiz", "viewResult", "viewReview", "viewMistakes",
-          "viewStats", "viewSend", "homeBtn", "themeToggle", "themeLabel", "themeIcon", "searchInput", "searchResults",
+          "viewStats", "viewSend", "viewDashboard", "dashboardBody", "dashboardBtn", "dashboardHomeBtn", "homeBtn", "themeToggle", "themeLabel", "themeIcon", "searchInput", "searchResults",
           "timingQuizTitle", "timingImmediate", "timingEnd", "timingContinueBtn",
           "pastTotal", "pastList", "practiceTotal", "practiceList", "overviewQuestions", "overviewPapers",
           "paperSelect", "subjectSelect", "timerOptions", "filteredCount", "startFilteredBtn", "paperList", "paperBrowseCount",
@@ -161,7 +161,7 @@
           "copyEmailBtn", "emailCopyNote", "quizMateLauncher", "quizMatePanel", "quizMateClose", "quizMateMessages", "quizMateForm", "quizMateInput"
         ].forEach(function (id) { els[id] = document.getElementById(id); });
 
-        var VIEW_IDS = ["viewWelcome", "viewHome", "viewTiming", "viewQuiz", "viewResult", "viewReview", "viewMistakes", "viewStats", "viewSend"];
+        var VIEW_IDS = ["viewWelcome", "viewHome", "viewTiming", "viewQuiz", "viewResult", "viewReview", "viewMistakes", "viewStats", "viewSend", "viewDashboard"];
         var selectedSeconds = QUESTION_SECONDS;
         var selectedFeedbackMode = "immediate";
         var pendingQuiz = null;
@@ -193,6 +193,7 @@
           document.body.classList.toggle("welcome-mode", viewId === "viewWelcome");
           els.homeBtn.style.display = (viewId === "viewHome" || viewId === "viewWelcome") ? "none" : "block";
           if (viewId === "viewHome") refreshHomeCounts();
+          if (viewId === "viewDashboard") renderDashboard();
           window.scrollTo(0, 0);
         }
 
@@ -283,6 +284,16 @@
         var bookmarkSet = {};
         var refHashes = {};        // "b:i" -> stem hash, guards against bank edits
         var stats = freshStats();
+        /* Dashboard records (added 15 Dec 2026): per-question attempts,
+           per-day activity, finished sessions, Leitner revision queue.
+           Older saves simply have none of these; they are filled in as
+           the student answers, and nothing already saved is removed. */
+        var dashAttempts = {};   // "b:i" -> {seen,right,wrong,last}
+        var dashDays = {};       // "YYYY-MM-DD" -> {attempted,correct,seconds}
+        var dashSessions = [];   // newest first, capped at 50
+        var dashQueue = {};      // "b:i" -> {due:ms, box:0..3}
+        function dashToday() { return new Date().toISOString().slice(0, 10); }
+        function dashDayKey(offset) { return new Date(Date.now() - offset * 864e5).toISOString().slice(0, 10); }
 
         /* ---------------- persistence: bookmarks, mistakes, stats, theme ---------------- */
         /* Saved in localStorage under a versioned key. If storage is unavailable, blocked,
@@ -326,7 +337,7 @@
               bookmarks: bookmarkKeys,
               hashes: (function () {
                 var out = {};
-                mistakeKeys.concat(bookmarkKeys).forEach(function (k) {
+                mistakeKeys.concat(bookmarkKeys, Object.keys(dashAttempts), Object.keys(dashQueue)).forEach(function (k) {
                   var m = /^([mp]):(\d+)$/.exec(k);
                   if (!m) return;
                   var item = (m[1] === "p" ? PRACTICE_BANK : MCQ_BANK)[Number(m[2])];
@@ -336,6 +347,7 @@
                 return out;
               })(),
               stats: stats,
+              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue },
               theme: document.body.classList.contains("theme-dark")
             }));
           } catch (e) { /* storage blocked/full: quiz keeps working memory-only */ }
@@ -364,14 +376,41 @@
             s.attempted = data.stats.attempted; s.correct = data.stats.correct; s.wrong = data.stats.wrong;
             if (data.stats.bySubject && typeof data.stats.bySubject === "object") s.bySubject = data.stats.bySubject;
             if (data.stats.byPaper && typeof data.stats.byPaper === "object") s.byPaper = data.stats.byPaper;
+            if (data.stats.byChapter && typeof data.stats.byChapter === "object") s.byChapter = data.stats.byChapter;
             stats = s;
+          }
+          if (data.dash && typeof data.dash === "object") {
+            var dd = data.dash;
+            if (dd.attempts && typeof dd.attempts === "object") {
+              Object.keys(dd.attempts).forEach(function (k) {
+                var v = dd.attempts[k];
+                if (validSavedKey(k) && v && typeof v.seen === "number") dashAttempts[k] = v;
+              });
+            }
+            if (dd.queue && typeof dd.queue === "object") {
+              Object.keys(dd.queue).forEach(function (k) {
+                var v = dd.queue[k];
+                if (validSavedKey(k) && v && typeof v.due === "number") dashQueue[k] = v;
+              });
+            }
+            if (dd.days && typeof dd.days === "object") {
+              Object.keys(dd.days).forEach(function (k) {
+                var v = dd.days[k];
+                if (/^\d{4}-\d{2}-\d{2}$/.test(k) && v && typeof v.attempted === "number") dashDays[k] = v;
+              });
+            }
+            if (Array.isArray(dd.sessions)) {
+              dashSessions = dd.sessions.filter(function (v) {
+                return v && typeof v.title === "string" && typeof v.attempted === "number";
+              }).slice(0, 50);
+            }
           }
           if (data.theme === true) { setTheme(true); }
         })();
 
 
         function freshStats() {
-          var s = { attempted: 0, correct: 0, wrong: 0, bySubject: {}, byPaper: {} };
+          var s = { attempted: 0, correct: 0, wrong: 0, bySubject: {}, byPaper: {}, byChapter: {} };
           CHAPTER_SUBJECTS.forEach(function (sub) {
             s.bySubject[sub] = { attempted: 0, correct: 0, wrong: 0 };
           });
@@ -392,6 +431,27 @@
             ps.attempted++;
             if (ok) ps.correct++; else ps.wrong++;
           });
+          if (!stats.byChapter) stats.byChapter = {};
+          var chapterKey = item.subject + " · " + chapterLabel(item);
+          var cs = stats.byChapter[chapterKey] || (stats.byChapter[chapterKey] = { attempted: 0, correct: 0, wrong: 0 });
+          cs.attempted++;
+          if (ok) cs.correct++; else cs.wrong++;
+          var dKey = refKey(ref);
+          var at = dashAttempts[dKey] || (dashAttempts[dKey] = { seen: 0, right: 0, wrong: 0, last: "" });
+          at.seen++;
+          if (ok) at.right++; else at.wrong++;
+          at.last = dashToday();
+          var dy = dashDays[dashToday()] || (dashDays[dashToday()] = { attempted: 0, correct: 0, seconds: 0 });
+          dy.attempted++;
+          if (ok) dy.correct++;
+          /* Leitner revision queue: a wrong answer returns soon; each
+             correct answer pushes it further out (1, then 3, then 7 days). */
+          if (!ok) {
+            dashQueue[dKey] = { due: Date.now() + 10 * 60e3, box: 0 };
+          } else if (dashQueue[dKey]) {
+            var box = Math.min(3, (dashQueue[dKey].box || 0) + 1);
+            dashQueue[dKey] = { due: Date.now() + (box === 1 ? 1 : box === 2 ? 3 : 7) * 864e5, box: box };
+          }
           if (ok) {
             stats.correct++;
             ss.correct++;
@@ -1007,7 +1067,8 @@
             chosen: {},
             timeLeft: {},
             timerSeconds: selectedSeconds,
-            feedbackMode: selectedFeedbackMode
+            feedbackMode: selectedFeedbackMode,
+            startedAt: Date.now()
           };
           pendingQuiz = null;
           show("viewQuiz");
@@ -1037,6 +1098,7 @@
               timeLeft: quiz.timeLeft,
               timerSeconds: quiz.timerSeconds,
               feedbackMode: quiz.feedbackMode,
+              startedAt: quiz.startedAt || Date.now(),
               savedAt: Date.now()
             }));
           } catch (e) { /* storage blocked/full: quiz keeps working memory-only */ }
@@ -1085,7 +1147,8 @@
             return {
               title: d.title, order: order, pos: pos, chosen: chosen, timeLeft: timeLeft,
               timerSeconds: typeof d.timerSeconds === "number" ? d.timerSeconds : 0,
-              feedbackMode: d.feedbackMode === "end" ? "end" : "immediate"
+              feedbackMode: d.feedbackMode === "end" ? "end" : "immediate",
+              startedAt: typeof d.startedAt === "number" ? d.startedAt : Date.now()
             };
           } catch (e) { return null; }
         }
@@ -1572,7 +1635,8 @@
             chosen: {},
             timeLeft: {},
             timerSeconds: 0,
-            feedbackMode: "immediate"
+            feedbackMode: "immediate",
+            startedAt: Date.now()
           };
           pendingQuiz = null;
           show("viewQuiz");
@@ -1582,6 +1646,21 @@
 
         function showResults() {
           clearResume();
+          if (quiz && !quiz.sessionRecorded) {
+            quiz.sessionRecorded = true;
+            var sc = counts();
+            if (sc.attempted > 0) {
+              var secs = Math.max(0, Math.round((Date.now() - (quiz.startedAt || Date.now())) / 1000));
+              dashSessions.unshift({
+                ts: new Date().toISOString(), title: quiz.title,
+                total: quiz.order.length, attempted: sc.attempted, correct: sc.correct, seconds: secs
+              });
+              dashSessions = dashSessions.slice(0, 50);
+              var sdy = dashDays[dashToday()] || (dashDays[dashToday()] = { attempted: 0, correct: 0, seconds: 0 });
+              sdy.seconds = (sdy.seconds || 0) + secs;
+              saveProgress();
+            }
+          }
           var c = counts();
           var total = quiz.order.length;
           var pct = total ? Math.round((c.correct / total) * 100) : 0;
@@ -2471,6 +2550,345 @@
         document.addEventListener("visibilitychange", function () {
           if (document.hidden) persistResume();
         });
+
+
+        /* ---------------- student dashboard ----------------
+           Ported from the premium test site and adapted to this site's
+           data: stats by subject/paper/chapter, mistakes, bookmarks, plus
+           the dashAttempts/dashDays/dashSessions/dashQueue records above.
+           Every number shown comes from the student's own answers. */
+        var dashTab = "subject";
+        var DASH_GOAL = 20;
+        function dashEsc(s) {
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+          });
+        }
+        function dashFmtTime(sec) {
+          sec = sec || 0;
+          if (sec < 60) return sec + "s";
+          var m = Math.round(sec / 60);
+          return m < 60 ? m + " min" : Math.floor(m / 60) + "h " + (m % 60) + "m";
+        }
+        function dashRefOfKey(k) {
+          var m = /^([mp]):(\d+)$/.exec(String(k || ""));
+          return m ? { b: m[1], i: Number(m[2]) } : null;
+        }
+        function dashAllRefs() { return allRefs("m").concat(allRefs("p")); }
+        function dashWeakChapters() {
+          var out = [];
+          Object.keys(stats.byChapter || {}).forEach(function (k) {
+            var v = stats.byChapter[k];
+            if (v && v.attempted >= 5) {
+              out.push({ k: k, attempted: v.attempted, correct: v.correct, acc: Math.round(100 * v.correct / v.attempted) });
+            }
+          });
+          out.sort(function (a, b) { return a.acc - b.acc; });
+          return out;
+        }
+        function dashQueueEntries() {
+          var now = Date.now();
+          var seen = {};
+          var entries = [];
+          Object.keys(dashQueue).forEach(function (k) {
+            var ref = dashRefOfKey(k);
+            if (!ref || !itemOf(ref)) return;
+            seen[k] = true;
+            entries.push({ key: k, ref: ref, due: dashQueue[k].due || now });
+          });
+          /* Saved mistakes from before the queue existed are due now. */
+          mistakeKeys.forEach(function (k) {
+            if (seen[k]) return;
+            var ref = dashRefOfKey(k);
+            if (ref && itemOf(ref)) entries.push({ key: k, ref: ref, due: now });
+          });
+          entries.sort(function (a, b) { return a.due - b.due; });
+          return entries;
+        }
+        function dashDueRefs() {
+          var now = Date.now();
+          return dashQueueEntries().filter(function (e) { return e.due <= now; })
+            .map(function (e) { return e.ref; });
+        }
+        function dashDrillRefs(refs, n) {
+          var wrong = [], unseen = [], rest = [];
+          refs.forEach(function (ref) {
+            var k = refKey(ref);
+            if (mistakeSet[k]) wrong.push(ref);
+            else if (!dashAttempts[k]) unseen.push(ref);
+            else rest.push(ref);
+          });
+          return shuffle(wrong).concat(shuffle(unseen), shuffle(rest)).slice(0, n || 20);
+        }
+        function dashTodaysMix() {
+          var due = shuffle(dashDueRefs()).slice(0, 7);
+          var dueKeys = {};
+          due.forEach(function (r) { dueKeys[refKey(r)] = true; });
+          var weakKeys = dashWeakChapters().slice(0, 3).map(function (x) { return x.k; });
+          var weak = shuffle(dashAllRefs().filter(function (ref) {
+            var item = itemOf(ref);
+            return weakKeys.indexOf(item.subject + " · " + chapterLabel(item)) !== -1 && !dueKeys[refKey(ref)];
+          })).slice(0, 7);
+          var pickedKeys = {};
+          due.concat(weak).forEach(function (r) { pickedKeys[refKey(r)] = true; });
+          var unseen = shuffle(dashAllRefs().filter(function (ref) {
+            return !dashAttempts[refKey(ref)] && !pickedKeys[refKey(ref)];
+          }));
+          var picked = due.concat(weak, unseen).slice(0, DASH_GOAL);
+          if (picked.length < DASH_GOAL) {
+            var have = {};
+            picked.forEach(function (r) { have[refKey(r)] = true; });
+            picked = picked.concat(shuffle(dashAllRefs().filter(function (r) {
+              return !have[refKey(r)];
+            })).slice(0, DASH_GOAL - picked.length));
+          }
+          return picked;
+        }
+        function dashAccRow(label, sub, attempted, correct, drillKind, drillValue, subject) {
+          var p = attempted ? Math.round(100 * correct / attempted) : null;
+          return '<div class="dash-row"><div class="dash-row-main">'
+            + '<div class="dash-row-head"><strong>' + dashEsc(label) + '</strong>'
+            + '<span class="dash-acc">' + (p === null ? "Not started" : p + "%") + '</span></div>'
+            + '<div class="track"><div class="fill' + (subject ? " " + subjectClass(subject) : "") + '" style="width:' + (p || 0) + '%"></div></div>'
+            + '<span class="dash-sub">' + dashEsc(sub) + '</span></div>'
+            + '<button type="button" class="btn dash-drill" data-dash-drill="' + drillKind + '" data-dash-value="' + dashEsc(drillValue) + '">Drill 20</button></div>';
+        }
+        function renderDashboard() {
+          if (!els.dashboardBody) return;
+          var today = dashDays[dashToday()] || { attempted: 0, correct: 0, seconds: 0 };
+          var done = today.attempted || 0;
+          var acc = stats.attempted ? Math.round(100 * stats.correct / stats.attempted) : 0;
+          var totalSeconds = 0;
+          Object.keys(dashDays).forEach(function (k) { totalSeconds += dashDays[k].seconds || 0; });
+          var queue = dashQueueEntries();
+          var now = Date.now();
+          var dueNow = queue.filter(function (e) { return e.due <= now; }).length;
+          var dueTomorrow = queue.filter(function (e) { return e.due > now && e.due <= now + 864e5; }).length;
+          var dueLater = queue.length - dueNow - dueTomorrow;
+          var ringPct = Math.min(100, Math.round(100 * done / DASH_GOAL));
+          var ringC = 2 * Math.PI * 40;
+          var html = "";
+
+          /* Today */
+          html += '<section class="dash-sec dash-today"><h3>Today</h3>'
+            + '<p class="dash-note">Your daily goal is ' + DASH_GOAL + ' questions. Small daily practice beats one long session.</p>';
+          if (!stats.attempted) {
+            html += '<p>Start your first quiz and your accuracy, weak chapters and revision queue will appear here. Nothing is shown until it is real.</p>'
+              + '<div class="dash-actions"><button type="button" class="btn dash-gold" id="dashStart">Start today\'s ' + DASH_GOAL + '</button></div>';
+          } else {
+            html += '<div class="dash-flex"><div class="dash-ring" role="img" aria-label="' + done + ' of ' + DASH_GOAL + ' questions done today">'
+              + '<svg viewBox="0 0 96 96" width="96" height="96"><circle cx="48" cy="48" r="40" class="ring-bg"/>'
+              + '<circle cx="48" cy="48" r="40" class="ring-fg" stroke-dasharray="' + ringC.toFixed(1) + '" stroke-dashoffset="' + (ringC * (1 - ringPct / 100)).toFixed(1) + '"/></svg>'
+              + '<div class="dash-ring-text"><strong>' + done + ' / ' + DASH_GOAL + '</strong><span>today</span></div></div>'
+              + '<div class="dash-tiles">'
+              + '<div class="dash-tile t-teal"><strong>' + stats.attempted.toLocaleString() + '</strong><span>Attempted</span></div>'
+              + '<div class="dash-tile t-green"><strong>' + acc + '%</strong><span>Accuracy</span></div>'
+              + '<div class="dash-tile t-blue"><strong>' + dashFmtTime(totalSeconds) + '</strong><span>Practice time</span></div>'
+              + '</div></div>'
+              + '<div class="dash-actions">'
+              + '<button type="button" class="btn dash-gold" id="dashStart">Start today\'s ' + DASH_GOAL + '</button>'
+              + '<button type="button" class="btn dash-orange" id="dashDue"' + (dueNow ? "" : " disabled") + '>Revise due (' + dueNow + ')</button>'
+              + '</div>';
+          }
+          html += '</section>';
+
+          /* Where you stand */
+          html += '<section class="dash-sec dash-stand"><h3>Where you stand</h3>'
+            + '<p class="dash-note">Accuracy from your own answers. Use Drill 20 to practise any row.</p>'
+            + '<div class="dash-tabs" role="tablist">'
+            + [["subject", "By subject"], ["chapter", "Weakest chapters"], ["paper", "By paper"]].map(function (pair) {
+                return '<button type="button" role="tab" aria-selected="' + (dashTab === pair[0]) + '" class="' + (dashTab === pair[0] ? "active" : "") + '" data-dash-tab="' + pair[0] + '">' + pair[1] + '</button>';
+              }).join("")
+            + '</div>';
+          if (dashTab === "subject") {
+            CHAPTER_SUBJECTS.forEach(function (sub) {
+              var bank = 0, seen = 0;
+              dashAllRefs().forEach(function (ref) {
+                if (itemOf(ref).subject === sub) { bank++; if (dashAttempts[refKey(ref)]) seen++; }
+              });
+              if (!bank) return;
+              var v = stats.bySubject[sub] || { attempted: 0, correct: 0 };
+              html += dashAccRow(sub, v.attempted + " answered · " + seen + " of " + bank + " questions seen",
+                v.attempted, v.correct, "subject", sub, sub);
+            });
+          } else if (dashTab === "chapter") {
+            var weak = dashWeakChapters().slice(0, 5);
+            html += weak.length
+              ? weak.map(function (w) {
+                  return dashAccRow(w.k, w.attempted + " attempted · " + w.correct + " correct",
+                    w.attempted, w.correct, "chapter", w.k, w.k.split(" · ")[0]);
+                }).join("")
+              : '<p class="dash-note">Weak chapters appear after at least 5 attempts in a chapter.</p>';
+          } else {
+            groupedPaperNames().forEach(function (group) {
+              html += '<div class="dash-batch">' + dashEsc(group.batch) + ' Papers</div>';
+              group.papers.forEach(function (paper) {
+                var refs = paperRefs(paper, null);
+                var seen = refs.filter(function (r) { return dashAttempts[refKey(r)]; }).length;
+                var v = stats.byPaper[paper] || { attempted: 0, correct: 0 };
+                html += dashAccRow(paper, seen + " of " + refs.length + " questions seen · " + v.attempted + " answered",
+                  v.attempted, v.correct, "paper", paper, null);
+              });
+            });
+          }
+          html += '</section>';
+
+          /* Revision queue */
+          html += '<section class="dash-sec dash-queue"><h3>Revision queue</h3>'
+            + '<p class="dash-note">Wrong answers come back until you get them right. Correct answers return after 1, then 3, then 7 days.</p>'
+            + '<div class="dash-badges">'
+            + '<span class="dash-badge b-now">Due now: ' + dueNow + '</span>'
+            + '<span class="dash-badge b-tom">Due in 1 day: ' + dueTomorrow + '</span>'
+            + '<span class="dash-badge b-later">Later: ' + dueLater + '</span></div>'
+            + '<p>' + mistakeKeys.length + ' mistakes saved · ' + bookmarkKeys.length + ' bookmarks</p>';
+          queue.slice(0, 5).forEach(function (e) {
+            var item = itemOf(e.ref);
+            html += '<div class="dash-qrow"><span>' + dashEsc(item.subject) + ' — '
+              + dashEsc(item.q.slice(0, 90)) + (item.q.length > 90 ? "…" : "") + '</span>'
+              + '<span class="dash-badge ' + (e.due <= now ? "b-now" : "b-tom") + '">'
+              + (e.due <= now ? "due now" : "in " + Math.max(1, Math.ceil((e.due - now) / 864e5)) + "d") + '</span></div>';
+          });
+          html += '<div class="dash-actions">'
+            + '<button type="button" class="btn dash-orange" id="dashClear"' + (dueNow ? "" : " disabled") + '>Clear the queue (' + dueNow + ')</button>'
+            + '<button type="button" class="btn" id="dashMistakes">See my mistakes</button>'
+            + '</div></section>';
+
+          /* Last 14 days */
+          var last14 = [];
+          for (var i = 13; i >= 0; i--) {
+            var dk = dashDayKey(i);
+            var dv = dashDays[dk] || { attempted: 0, correct: 0 };
+            last14.push({ d: dk, attempted: dv.attempted || 0, correct: dv.correct || 0 });
+          }
+          var accDays = last14.filter(function (d) { return d.attempted > 0; });
+          html += '<section class="dash-sec dash-trend"><h3>Last 14 days</h3>';
+          if (accDays.length >= 3) {
+            var W = 320, H = 90, pad = 8;
+            var pts = last14.map(function (d, idx) {
+              return {
+                x: pad + idx * (W - 2 * pad) / 13,
+                a: d.attempted > 0 ? Math.round(100 * d.correct / d.attempted) : null,
+                d: d.d, attempted: d.attempted
+              };
+            });
+            var line = pts.filter(function (p) { return p.a !== null; }).map(function (p) {
+              return p.x.toFixed(1) + "," + (H - 10 - (p.a / 100) * (H - 24)).toFixed(1);
+            }).join(" ");
+            var best = accDays.reduce(function (b, d) {
+              var a = Math.round(100 * d.correct / d.attempted);
+              return a > b.a ? { d: d.d, a: a } : b;
+            }, { d: "", a: -1 });
+            html += '<p class="dash-note">Accuracy per day</p>'
+              + '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto" role="img" aria-label="Accuracy over the last 14 days. Best day ' + best.d + ' at ' + best.a + ' percent.">'
+              + '<polyline points="' + line + '" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>'
+              + pts.filter(function (p) { return p.a !== null; }).map(function (p) {
+                  return '<circle cx="' + p.x.toFixed(1) + '" cy="' + (H - 10 - (p.a / 100) * (H - 24)).toFixed(1) + '" r="3.5" fill="#f59e0b"><title>' + p.d + ': ' + p.a + '% · ' + p.attempted + ' attempted</title></circle>';
+                }).join("")
+              + '</svg>'
+              + '<div class="dash-row-head dash-sub"><span>' + last14[0].d + '</span><span>' + last14[13].d + '</span></div>'
+              + '<p>Best day: <strong>' + best.d + '</strong> (' + best.a + '% accuracy)</p>';
+          } else {
+            var total14 = last14.reduce(function (a, d) { return a + d.attempted; }, 0);
+            html += '<p class="dash-note">Your 14-day trend appears after 3 days of practice. Come back tomorrow — today counts.</p>'
+              + '<p>' + total14 + ' questions attempted in the last 14 days.</p>';
+          }
+          if (dashSessions.length) {
+            var ls = dashSessions[0];
+            html += '<p class="dash-note">Last session: ' + dashEsc(ls.title) + ' · ' + ls.correct + '/' + ls.attempted
+              + ' correct · ' + dashFmtTime(ls.seconds || 0) + '</p>';
+          }
+          html += '</section>';
+
+          /* Your data */
+          html += '<section class="dash-sec dash-data"><h3>Your data</h3>'
+            + '<p class="dash-note">Progress lives in this browser only. Clearing site data erases it, so keep a backup file if your progress matters to you.</p>'
+            + '<div class="dash-actions">'
+            + '<button type="button" class="btn dash-blue" id="dashExport">Export progress</button>'
+            + '<label class="btn dash-purple" for="dashImportFile" style="text-align:center;cursor:pointer">Import progress</label>'
+            + '<input type="file" id="dashImportFile" accept="application/json" hidden>'
+            + '<button type="button" class="btn dash-red" id="dashReset">Reset all progress</button>'
+            + '</div><p class="copy-note" id="dashDataNote" role="status" aria-live="polite"></p></section>';
+
+          els.dashboardBody.innerHTML = html;
+
+          var startBtn = document.getElementById("dashStart");
+          if (startBtn) startBtn.addEventListener("click", function () {
+            startQuiz("Today's " + DASH_GOAL, dashTodaysMix());
+          });
+          ["dashDue", "dashClear"].forEach(function (id) {
+            var b = document.getElementById(id);
+            if (b) b.addEventListener("click", function () { startQuiz("Due for Review", dashDueRefs()); });
+          });
+          var mistakesBtn = document.getElementById("dashMistakes");
+          if (mistakesBtn) mistakesBtn.addEventListener("click", function () {
+            renderMistakes();
+            show("viewMistakes");
+          });
+          Array.prototype.forEach.call(els.dashboardBody.querySelectorAll("[data-dash-tab]"), function (b) {
+            b.addEventListener("click", function () { dashTab = b.getAttribute("data-dash-tab"); renderDashboard(); });
+          });
+          Array.prototype.forEach.call(els.dashboardBody.querySelectorAll("[data-dash-drill]"), function (b) {
+            b.addEventListener("click", function () {
+              var kind = b.getAttribute("data-dash-drill");
+              var value = b.getAttribute("data-dash-value");
+              var refs;
+              if (kind === "subject") {
+                refs = dashAllRefs().filter(function (r) { return itemOf(r).subject === value; });
+              } else if (kind === "chapter") {
+                refs = dashAllRefs().filter(function (r) {
+                  var item = itemOf(r);
+                  return item.subject + " · " + chapterLabel(item) === value;
+                });
+              } else {
+                refs = paperRefs(value, null);
+              }
+              startQuiz("Drill · " + value, dashDrillRefs(refs));
+            });
+          });
+          var exportBtn = document.getElementById("dashExport");
+          if (exportBtn) exportBtn.addEventListener("click", function () {
+            var payload = {
+              bank: bankFingerprint(), mistakes: mistakeKeys, picks: mistakePicks,
+              bookmarks: bookmarkKeys, stats: stats,
+              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue },
+              theme: document.body.classList.contains("theme-dark")
+            };
+            var a = document.createElement("a");
+            a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
+            a.download = "fmu-quiz-progress.json";
+            a.click();
+            URL.revokeObjectURL(a.href);
+          });
+          var importFile = document.getElementById("dashImportFile");
+          if (importFile) importFile.addEventListener("change", function () {
+            var f = importFile.files && importFile.files[0];
+            if (!f) return;
+            f.text().then(function (text) {
+              try {
+                var data = JSON.parse(text);
+                if (!data || typeof data !== "object" || !data.stats) throw new Error("bad file");
+                window.localStorage.setItem(STORE_KEY, JSON.stringify(data));
+                window.location.reload();
+              } catch (e) {
+                var note = document.getElementById("dashDataNote");
+                if (note) note.textContent = "That file could not be imported.";
+              }
+            });
+          });
+          var resetBtn = document.getElementById("dashReset");
+          if (resetBtn) resetBtn.addEventListener("click", function () {
+            if (!window.confirm("Reset all progress on this device? Mistakes, bookmarks, stats and dashboard data will be erased. This cannot be undone.")) return;
+            mistakeKeys = []; mistakeSet = {}; mistakePicks = {};
+            bookmarkKeys = []; bookmarkSet = {}; refHashes = {};
+            stats = freshStats();
+            dashAttempts = {}; dashDays = {}; dashSessions = []; dashQueue = {};
+            saveProgress();
+            renderDashboard();
+            refreshHomeCounts();
+          });
+        }
+        if (els.dashboardBtn) els.dashboardBtn.addEventListener("click", function () { show("viewDashboard"); });
+        if (els.dashboardHomeBtn) els.dashboardHomeBtn.addEventListener("click", function () { show("viewHome"); });
 
         refreshHomeCounts();
       })();

@@ -177,6 +177,64 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
       .resume-text{flex:1 1 220px;display:flex;flex-direction:column;gap:3px;color:var(--ink)}
       .resume-text span{color:var(--muted,#5b6b76);font-size:.92rem}
       .resume-actions{display:flex;gap:8px}
+      .resume-card{border-left:6px solid #d97706;background:linear-gradient(180deg,#fff8e6,var(--surface))}
+      body.theme-dark .resume-card{background:linear-gradient(180deg,#3a2c10,var(--surface))}
+      .btn.resume-gold{background:#f59e0b;border-color:#d97706;color:#2c1a00;box-shadow:0 4px 14px rgba(217,119,6,.35)}
+      .btn.resume-gold:active{filter:brightness(.94)}
+      .dash-toggle{background:#f59e0b!important;border-color:#fbbf24!important;color:#2c1a00!important}
+      .dash-sec{border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow);padding:18px;margin:0 0 18px}
+      .dash-sec h3{margin:0 0 6px;font-size:20px}
+      .dash-sec .dash-note{color:var(--muted);font-size:14.5px;margin:0 0 12px}
+      .dash-today{border-top:6px solid #0d6467}
+      .dash-stand{border-top:6px solid #5665b3}
+      .dash-queue{border-top:6px solid #d97706}
+      .dash-trend{border-top:6px solid #2563eb}
+      .dash-data{border-top:6px solid #7c3aed}
+      .dash-flex{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+      .dash-ring{position:relative;width:96px;height:96px;flex:0 0 auto}
+      .dash-ring svg{transform:rotate(-90deg)}
+      .dash-ring .ring-bg{fill:none;stroke:var(--surface-2);stroke-width:10}
+      .dash-ring .ring-fg{fill:none;stroke:#f59e0b;stroke-width:10;stroke-linecap:round}
+      .dash-ring-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+      .dash-ring-text strong{font-size:19px;line-height:1.1}
+      .dash-ring-text span{font-size:12px;color:var(--muted)}
+      .dash-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;flex:1 1 260px}
+      .dash-tile{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--surface-2);text-align:center}
+      .dash-tile strong{display:block;font-size:23px;line-height:1.1}
+      .dash-tile span{font-size:12.5px;color:var(--muted)}
+      .dash-tile.t-teal strong{color:#0d6467}.dash-tile.t-green strong{color:#167447}.dash-tile.t-blue strong{color:#2563eb}
+      body.theme-dark .dash-tile.t-teal strong{color:#45b7b0}body.theme-dark .dash-tile.t-green strong{color:#62d592}body.theme-dark .dash-tile.t-blue strong{color:#7db3ff}
+      .dash-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+      .dash-actions .btn{width:100%}
+      .btn.dash-gold{background:#f59e0b;border-color:#d97706;color:#2c1a00}
+      .btn.dash-orange{background:#ea580c;border-color:#c2410c;color:#fff}
+      .btn.dash-blue{background:#2563eb;border-color:#1d4ed8;color:#fff}
+      .btn.dash-purple{background:#7c3aed;border-color:#6d28d9;color:#fff}
+      .btn.dash-red{background:transparent;border-color:var(--bad);color:var(--bad)}
+      .btn:disabled{opacity:.45}
+      .dash-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+      .dash-tabs button{border:1.5px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:999px;padding:9px 15px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+      .dash-tabs button.active{background:#5665b3;border-color:#5665b3;color:#fff}
+      .dash-row{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+      .dash-row:last-child{border-bottom:0}
+      .dash-row-main{flex:1;min-width:0}
+      .dash-row-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+      .dash-row-head strong{font-size:16px}
+      .dash-acc{font-weight:800;white-space:nowrap}
+      .dash-sub{color:var(--muted);font-size:13.5px}
+      .dash-drill{flex:0 0 auto;min-height:44px;padding:9px 14px;font-size:14.5px}
+      .dash-badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+      .dash-badge{border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:800}
+      .dash-badge.b-now{background:#fce9e7;color:#b6312d;border:1px solid #eca7a2}
+      .dash-badge.b-tom{background:#fff4cf;color:#8b5b00;border:1px solid #e1b243}
+      .dash-badge.b-later{background:var(--teal-soft);color:var(--teal);border:1px solid var(--line)}
+      body.theme-dark .dash-badge.b-now{background:#412321;color:#ff9188}
+      body.theme-dark .dash-badge.b-tom{background:#493a16;color:#ffd978}
+      .dash-qrow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+      .dash-qrow:last-of-type{border-bottom:0}
+      .dash-batch{font-weight:800;color:#5665b3;margin:16px 0 2px;font-size:15px}
+      body.theme-dark .dash-batch{color:#a7b3ff}
+      @media (max-width:560px){.dash-actions{grid-template-columns:1fr}.dash-tiles{grid-template-columns:repeat(3,1fr)}}
     </style>
   </head>
   <body class="theme-light welcome-mode">
@@ -197,6 +255,10 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
           <span>Past papers &amp; focused practice</span>
         </div>
         <div class="top-actions">
+          <button class="theme-toggle dash-toggle" id="dashboardBtn" type="button" title="Open your dashboard">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+            <span>Dashboard</span>
+          </button>
           <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" title="Switch to Dark mode">
             <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
             <span class="theme-label" id="themeLabel">Sunlight</span>
@@ -272,7 +334,7 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
             <span id="resumeMeta"></span>
           </div>
           <div class="resume-actions">
-            <button class="btn primary" id="resumeBtn" type="button">Resume quiz</button>
+            <button class="btn resume-gold" id="resumeBtn" type="button">Resume quiz</button>
             <button class="btn" id="resumeDiscardBtn" type="button">Discard</button>
           </div>
         </div>
@@ -618,6 +680,16 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
         </div>
       </section>
 
+      <!-- ============ STUDENT DASHBOARD ============ -->
+      <section class="view" id="viewDashboard">
+        <h2 class="review-head serif">My Dashboard</h2>
+        <p class="review-sub">Your progress, weak areas and revision queue — stored on this device only.</p>
+        <div id="dashboardBody"></div>
+        <div class="qnav">
+          <button class="btn primary" id="dashboardHomeBtn" type="button" style="flex:1">Back to home</button>
+        </div>
+      </section>
+
       <!-- ============ SEND A REVIEW ============ -->
       <section class="view" id="viewSend">
         <h2 class="review-head serif">Send a Review</h2>
@@ -677,9 +749,9 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
       </section>
     </div>
 
-    <script src="questions.js?v=20261215c" defer></script>
+    <script src="questions.js?v=20261215d" defer></script>
 
-    <script src="app.js?v=20261215c" defer></script>
+    <script src="app.js?v=20261215d" defer></script>
 
     
   </body>
