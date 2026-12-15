@@ -144,6 +144,7 @@
           "pastTotal", "pastList", "practiceTotal", "practiceList", "overviewQuestions", "overviewPapers",
           "paperSelect", "subjectSelect", "timerOptions", "filteredCount", "startFilteredBtn", "paperList", "paperBrowseCount",
           "chapterSubjects", "chapterPanel", "chapterSearchInput", "chapterSearchResults",
+          "resumeCard", "resumeTitle", "resumeMeta", "resumeBtn", "resumeDiscardBtn",
           "bookmarksCard", "bookmarksCount", "mistakesCard", "mistakesCount", "statsCard", "statsSummary", "reviewCard",
           "pillTimer", "timerText", "pillCorrect", "pillWrong", "pillAttempted",
           "progressFill", "finishEarly", "quizTopic", "qCard", "qTimeoutBanner", "qNum", "qText", "qOptions",
@@ -408,6 +409,7 @@
         }
 
         function refreshHomeCounts() {
+          renderResumeCard();
           var n = mistakeKeys.length;
           var b = bookmarkKeys.length;
           els.bookmarksCount.textContent = b === 0
@@ -1010,6 +1012,101 @@
           pendingQuiz = null;
           show("viewQuiz");
           renderQuestion();
+          persistResume();
+        }
+
+        /* ---------------- quiz resume ----------------
+           The in-progress quiz is saved on every answer/navigation so leaving
+           (back button, closing the tab, switching apps) never reshuffles or
+           loses it. Stored under its own key: bookmarks, mistakes, stats and
+           theme are never touched by resume save/clear. Each saved question
+           carries its stem hash; if the bank changed under a saved quiz, the
+           stale session is discarded gracefully instead of misaligning. */
+        var RESUME_KEY = "fmuQuizResumeV1";
+        function persistResume() {
+          try {
+            if (!quiz || typeof window === "undefined" || !window.localStorage) return;
+            syncTimer();
+            window.localStorage.setItem(RESUME_KEY, JSON.stringify({
+              v: 1,
+              title: quiz.title,
+              order: quiz.order.map(function (ref) { return refKey(ref); }),
+              hashes: quiz.order.map(function (ref) { return stemHash(itemOf(ref)); }),
+              pos: quiz.pos,
+              chosen: quiz.chosen,
+              timeLeft: quiz.timeLeft,
+              timerSeconds: quiz.timerSeconds,
+              feedbackMode: quiz.feedbackMode,
+              savedAt: Date.now()
+            }));
+          } catch (e) { /* storage blocked/full: quiz keeps working memory-only */ }
+        }
+        function clearResume() {
+          try {
+            if (typeof window !== "undefined" && window.localStorage) {
+              window.localStorage.removeItem(RESUME_KEY);
+            }
+          } catch (e) {}
+        }
+        function loadResume() {
+          try {
+            if (typeof window === "undefined" || !window.localStorage) return null;
+            var raw = window.localStorage.getItem(RESUME_KEY);
+            if (!raw) return null;
+            var d = JSON.parse(raw);
+            if (!d || d.v !== 1 || typeof d.title !== "string" ||
+                !Array.isArray(d.order) || !d.order.length ||
+                !Array.isArray(d.hashes) || d.hashes.length !== d.order.length) {
+              clearResume(); return null;
+            }
+            var order = [];
+            for (var i = 0; i < d.order.length; i++) {
+              var m = /^([mp]):(\d+)$/.exec(String(d.order[i] || ""));
+              var item = m ? (m[1] === "p" ? PRACTICE_BANK : MCQ_BANK)[Number(m[2])] : null;
+              if (!item || stemHash(item) !== d.hashes[i]) { clearResume(); return null; }
+              order.push({ b: m[1], i: Number(m[2]) });
+            }
+            var chosen = {};
+            if (d.chosen && typeof d.chosen === "object") {
+              Object.keys(d.chosen).forEach(function (k) {
+                var pos = Number(k), val = d.chosen[k];
+                if (pos >= 0 && pos < order.length && typeof val === "number" &&
+                    val >= -1 && val < itemOf(order[pos]).options.length) chosen[pos] = val;
+              });
+            }
+            var timeLeft = {};
+            if (d.timeLeft && typeof d.timeLeft === "object") {
+              Object.keys(d.timeLeft).forEach(function (k) {
+                var pos = Number(k), val = d.timeLeft[k];
+                if (pos >= 0 && pos < order.length && typeof val === "number" && val >= 0) timeLeft[pos] = val;
+              });
+            }
+            var pos = typeof d.pos === "number" ? Math.min(Math.max(0, d.pos), order.length - 1) : 0;
+            return {
+              title: d.title, order: order, pos: pos, chosen: chosen, timeLeft: timeLeft,
+              timerSeconds: typeof d.timerSeconds === "number" ? d.timerSeconds : 0,
+              feedbackMode: d.feedbackMode === "end" ? "end" : "immediate"
+            };
+          } catch (e) { return null; }
+        }
+        function renderResumeCard() {
+          if (!els.resumeCard) return;
+          var saved = loadResume();
+          if (!saved) { els.resumeCard.hidden = true; return; }
+          var answered = Object.keys(saved.chosen).length;
+          els.resumeTitle.textContent = "Continue where you left off";
+          els.resumeMeta.textContent = saved.title + " · Question " + (saved.pos + 1) + " of " +
+            saved.order.length + " · " + answered + " answered";
+          els.resumeCard.hidden = false;
+        }
+        function resumeQuiz() {
+          var saved = loadResume();
+          if (!saved) { renderResumeCard(); return; }
+          quiz = saved;
+          pendingQuiz = null;
+          show("viewQuiz");
+          renderQuestion();
+          persistResume();
         }
 
         els.timingImmediate.addEventListener("click", function () { chooseFeedbackMode("immediate"); });
@@ -1122,6 +1219,7 @@
             renderQuestion();
             renderScore();
           }
+          persistResume();
         }
 
         function renderQuestion() {
@@ -1187,6 +1285,7 @@
                   renderQuestion();
                   renderScore();
                 }
+                persistResume();
               });
             }
             els.qOptions.appendChild(btn);
@@ -1227,12 +1326,13 @@
         }
 
         els.prevBtn.addEventListener("click", function () {
-          if (quiz.pos > 0) { quiz.pos--; renderQuestion(); window.scrollTo(0, 0); }
+          if (quiz.pos > 0) { quiz.pos--; renderQuestion(); persistResume(); window.scrollTo(0, 0); }
         });
         els.nextBtn.addEventListener("click", function () {
           if (quiz.pos < quiz.order.length - 1) {
             quiz.pos++;
             renderQuestion();
+            persistResume();
             window.scrollTo(0, 0);
           } else {
             showResults();
@@ -1477,9 +1577,11 @@
           pendingQuiz = null;
           show("viewQuiz");
           renderQuestion();
+          persistResume();
         }
 
         function showResults() {
+          clearResume();
           var c = counts();
           var total = quiz.order.length;
           var pct = total ? Math.round((c.correct / total) * 100) : 0;
@@ -2354,10 +2456,20 @@
         els.welcomeSkipThree.addEventListener("click", enterQuizMenu);
         els.welcomeStartBtn.addEventListener("click", enterQuizMenu);
         els.homeBtn.addEventListener("click", function () {
+          persistResume();
           quiz = null;
           pendingQuiz = null;
           show("viewHome");
           armExitGuard();
+        });
+        if (els.resumeBtn) els.resumeBtn.addEventListener("click", resumeQuiz);
+        if (els.resumeDiscardBtn) els.resumeDiscardBtn.addEventListener("click", function () {
+          clearResume();
+          renderResumeCard();
+        });
+        window.addEventListener("pagehide", persistResume);
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden) persistResume();
         });
 
         refreshHomeCounts();
