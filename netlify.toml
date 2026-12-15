@@ -10,6 +10,11 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
+  for = "/*/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
   for = "/questions.js"
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"

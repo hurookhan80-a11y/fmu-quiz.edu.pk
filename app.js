@@ -223,7 +223,8 @@
           return out;
         }
         function subjectClass(subject) {
-          return "subject-" + String(subject || "").toLowerCase().replace(/[^a-z]+/g, "-");
+          if (subject === "Gross Anatomy" || subject === "General Anatomy") return "subject-anatomy";
+          return "subject-" + String(subject || "").toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
         }
         function paperNames(item) {
           return item.paper ? item.paper.split(" · ") : ["Other / Unlabeled"];
@@ -279,6 +280,7 @@
         var mistakePicks = {};     // key -> chosen option index (-1 = timed out / none)
         var bookmarkKeys = [];     // kept only for this open visit
         var bookmarkSet = {};
+        var refHashes = {};        // "b:i" -> stem hash, guards against bank edits
         var stats = freshStats();
 
         /* ---------------- persistence: bookmarks, mistakes, stats, theme ---------------- */
@@ -295,9 +297,23 @@
             if (!raw) return null;
             var data = JSON.parse(raw);
             if (!data || typeof data !== "object") return null;
-            if (data.bank !== bankFingerprint()) return null;
             return data;
           } catch (e) { return null; }
+        }
+        function stemHash(item) {
+          var text = String(item.q || "") + "|" + (item.options || []).join("|");
+          var h = 5381;
+          for (var i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) >>> 0;
+          return h.toString(36);
+        }
+        function validSavedKey(k) {
+          var m = /^([mp]):(\d+)$/.exec(String(k || ""));
+          if (!m) return false;
+          var bank = m[1] === "p" ? PRACTICE_BANK : MCQ_BANK;
+          var item = bank[Number(m[2])];
+          if (!item) return false;
+          if (refHashes[k] && refHashes[k] !== stemHash(item)) return false;
+          return true;
         }
         function saveProgress() {
           try {
@@ -307,6 +323,17 @@
               mistakes: mistakeKeys,
               picks: mistakePicks,
               bookmarks: bookmarkKeys,
+              hashes: (function () {
+                var out = {};
+                mistakeKeys.concat(bookmarkKeys).forEach(function (k) {
+                  var m = /^([mp]):(\d+)$/.exec(k);
+                  if (!m) return;
+                  var item = (m[1] === "p" ? PRACTICE_BANK : MCQ_BANK)[Number(m[2])];
+                  if (item) out[k] = stemHash(item);
+                });
+                refHashes = out;
+                return out;
+              })(),
               stats: stats,
               theme: document.body.classList.contains("theme-dark")
             }));
@@ -315,15 +342,20 @@
         (function restoreProgress() {
           var data = loadSaved();
           if (!data) return;
+          if (data.hashes && typeof data.hashes === "object") refHashes = data.hashes;
           if (Array.isArray(data.mistakes)) {
             data.mistakes.forEach(function (k) {
-              if (typeof k === "string" && !mistakeSet[k]) { mistakeSet[k] = true; mistakeKeys.push(k); }
+              if (typeof k === "string" && !mistakeSet[k] && validSavedKey(k)) { mistakeSet[k] = true; mistakeKeys.push(k); }
             });
           }
-          if (data.picks && typeof data.picks === "object") { mistakePicks = data.picks; }
+          if (data.picks && typeof data.picks === "object") {
+            Object.keys(data.picks).forEach(function (k) {
+              if (mistakeSet[k]) mistakePicks[k] = data.picks[k];
+            });
+          }
           if (Array.isArray(data.bookmarks)) {
             data.bookmarks.forEach(function (k) {
-              if (typeof k === "string" && !bookmarkSet[k]) { bookmarkSet[k] = true; bookmarkKeys.push(k); }
+              if (typeof k === "string" && !bookmarkSet[k] && validSavedKey(k)) { bookmarkSet[k] = true; bookmarkKeys.push(k); }
             });
           }
           if (data.stats && typeof data.stats.attempted === "number") {
@@ -339,7 +371,7 @@
 
         function freshStats() {
           var s = { attempted: 0, correct: 0, wrong: 0, bySubject: {}, byPaper: {} };
-          SUBJECTS.forEach(function (sub) {
+          CHAPTER_SUBJECTS.forEach(function (sub) {
             s.bySubject[sub] = { attempted: 0, correct: 0, wrong: 0 };
           });
           PAPER_NAMES.forEach(function (paper) {
@@ -394,7 +426,7 @@
         function makeTopicCard(name, count, goLabel, onClick) {
           var btn = document.createElement("button");
           btn.type = "button";
-          btn.className = "topic-card" + (SUBJECTS.indexOf(name) !== -1 ? " " + subjectClass(name) : "");
+          btn.className = "topic-card" + (CHAPTER_SUBJECTS.indexOf(name) !== -1 ? " " + subjectClass(name) : "");
           var left = document.createElement("span");
           var nm = document.createElement("span");
           nm.className = "tname";
@@ -528,12 +560,28 @@
             startQuiz("Past Papers · " + subject, refs);
           }));
         });
+        CHAPTER_SUBJECTS.forEach(function (subject) {
+          if (SUBJECTS.indexOf(subject) !== -1) return;
+          var refs = subjectRefs("m", subject);
+          if (!refs.length) return;
+          els.pastList.appendChild(makeTopicCard(subject, refs.length + " questions", "Start →", function () {
+            startQuiz("Past Papers · " + subject, refs);
+          }));
+        });
 
         els.practiceList.appendChild(makeTopicCard("All Practice MCQs", PRACTICE_BANK.length + " questions", "Start →", function () {
           startQuiz("Practice MCQs · All Subjects", allRefs("p"));
         }));
         SUBJECTS.forEach(function (subject) {
           var refs = subjectRefs("p", subject);
+          els.practiceList.appendChild(makeTopicCard(subject, refs.length + " questions", "Start →", function () {
+            startQuiz("Practice MCQs · " + subject, refs);
+          }));
+        });
+        CHAPTER_SUBJECTS.forEach(function (subject) {
+          if (SUBJECTS.indexOf(subject) !== -1) return;
+          var refs = subjectRefs("p", subject);
+          if (!refs.length) return;
           els.practiceList.appendChild(makeTopicCard(subject, refs.length + " questions", "Start →", function () {
             startQuiz("Practice MCQs · " + subject, refs);
           }));
@@ -1010,7 +1058,15 @@
           els.pillTimer.classList.toggle("low", left <= 10.5);
         }
 
+        var timerDeadline = 0;
+        var timerPos = -1;
+        function syncTimer() {
+          if (timerId !== null && quiz && timerPos === quiz.pos) {
+            quiz.timeLeft[quiz.pos] = Math.max(0, (timerDeadline - Date.now()) / 1000);
+          }
+        }
         function stopTimer() {
+          syncTimer();
           if (timerId !== null) {
             clearInterval(timerId);
             timerId = null;
@@ -1021,9 +1077,12 @@
           stopTimer();
           if (!quiz.timerSeconds || quiz.chosen[quiz.pos] !== undefined) return;
           if (quiz.timeLeft[quiz.pos] === undefined) quiz.timeLeft[quiz.pos] = quiz.timerSeconds;
+          timerPos = quiz.pos;
+          timerDeadline = Date.now() + quiz.timeLeft[quiz.pos] * 1000;
           renderTimer();
           timerId = setInterval(function () {
-            quiz.timeLeft[quiz.pos] -= 0.25;
+            if (!quiz || timerPos !== quiz.pos) { stopTimer(); return; }
+            quiz.timeLeft[quiz.pos] = (timerDeadline - Date.now()) / 1000;
             if (quiz.timeLeft[quiz.pos] <= 0) {
               quiz.timeLeft[quiz.pos] = 0;
               onTimeout();
@@ -1032,6 +1091,16 @@
             renderTimer();
           }, 250);
         }
+        document.addEventListener("visibilitychange", function () {
+          if (document.hidden || timerId === null || !quiz || timerPos !== quiz.pos) return;
+          quiz.timeLeft[quiz.pos] = (timerDeadline - Date.now()) / 1000;
+          if (quiz.timeLeft[quiz.pos] <= 0) {
+            quiz.timeLeft[quiz.pos] = 0;
+            onTimeout();
+          } else {
+            renderTimer();
+          }
+        });
 
         function advanceExamMode() {
           if (quiz.pos < quiz.order.length - 1) {
@@ -1443,14 +1512,15 @@
             els.resultBreakdown.innerHTML = "";
             els.fullReview.innerHTML = "";
           }
-          els.reviewBtn.disabled = c.wrong === 0;
-          els.reviewBtn.textContent = c.wrong === 0
+          var reviewable = mistakePositions().length;
+          els.reviewBtn.disabled = reviewable === 0;
+          els.reviewBtn.textContent = reviewable === 0
             ? "No mistakes to review"
-            : "Review my mistakes (" + c.wrong + ")";
-          els.retryResultMistakesBtn.disabled = c.wrong === 0;
-          els.retryResultMistakesBtn.textContent = c.wrong === 0
+            : "Review my mistakes (" + reviewable + ")";
+          els.retryResultMistakesBtn.disabled = reviewable === 0;
+          els.retryResultMistakesBtn.textContent = reviewable === 0
             ? "No mistakes to revise"
-            : "Revise my mistakes as a quiz (" + c.wrong + ")";
+            : "Revise my mistakes as a quiz (" + reviewable + ")";
           if (els.downloadResultMistakesBtn) {
             els.downloadResultMistakesBtn.textContent = mistakeKeys.length
               ? "Download My Mistakes (" + mistakeKeys.length + ")"
@@ -1460,12 +1530,21 @@
           show("viewResult");
         }
 
-        els.retryResultMistakesBtn.addEventListener("click", function () {
-          var refs = [];
+        function mistakePositions() {
+          var positions = [];
           quiz.order.forEach(function (ref, pos) {
             var chosen = quiz.chosen[pos];
-            if (chosen !== undefined && chosen !== -1 && chosen !== itemOf(ref).answer) refs.push(ref);
+            if (chosen === undefined) return;
+            if (chosen === -1) {
+              if (quiz.feedbackMode !== "end") positions.push(pos);
+            } else if (chosen !== itemOf(ref).answer) {
+              positions.push(pos);
+            }
           });
+          return positions;
+        }
+        els.retryResultMistakesBtn.addEventListener("click", function () {
+          var refs = mistakePositions().map(function (pos) { return quiz.order[pos]; });
           startQuiz("My mistakes · Revise", refs);
         });
         els.restartBtn.addEventListener("click", function () {
@@ -1481,13 +1560,7 @@
         var rPos = 0;
 
         els.reviewBtn.addEventListener("click", function () {
-          quizMistakes = [];
-          quiz.order.forEach(function (ref, pos) {
-            var chosen = quiz.chosen[pos];
-            if (chosen !== undefined && chosen !== -1 && chosen !== itemOf(ref).answer) {
-              quizMistakes.push(pos);
-            }
-          });
+          quizMistakes = mistakePositions();
           quizMistakes.sort(function (a, b) { return a - b; });
           rPos = 0;
           show("viewReview");
@@ -1530,6 +1603,7 @@
             els.rOptions.appendChild(btn);
           });
           els.rAns.textContent =
+            (chosen === -1 ? "Timed out. " : "") +
             "Correct answer: " + (LETTERS[item.answer] || "") + ". " + item.options[item.answer] + " —";
           els.rText2.textContent = item.explanation;
           els.rSource.innerHTML = "";
@@ -1880,7 +1954,7 @@
             ? Math.round((stats.correct / stats.attempted) * 100) + "%"
             : "0%";
           els.statsBySubject.innerHTML = "";
-          SUBJECTS.forEach(function (subject) {
+          CHAPTER_SUBJECTS.forEach(function (subject) {
             var s = stats.bySubject[subject] || { attempted: 0, correct: 0, wrong: 0 };
             var acc = s.attempted ? Math.round((s.correct / s.attempted) * 100) : 0;
             var row = document.createElement("div");
@@ -2227,18 +2301,36 @@
           }
         });
         window.addEventListener("beforeunload", function (event) {
-          if (currentViewId !== "viewHome" || farewellShown || leavingApproved) return;
-          farewellShown = true;
+          if (leavingApproved) return;
+          if (currentViewId !== "viewQuiz" || !quiz) return;
           event.preventDefault();
           event.returnValue = "";
         });
-        farewellReviewBtn.addEventListener("click", function () {
+        function closeFarewell() {
           farewellBackdrop.hidden = true;
-        });
+          farewellShown = false;
+        }
+        farewellReviewBtn.addEventListener("click", closeFarewell);
         farewellLeaveBtn.addEventListener("click", function () {
           leavingApproved = true;
           farewellBackdrop.hidden = true;
-          try { window.history.go(-2); } catch (e) { window.history.back(); }
+          farewellShown = false;
+          try {
+            if (exitGuardArmed) window.history.go(-2);
+            else window.history.back();
+          } catch (e) { window.history.back(); }
+        });
+        document.addEventListener("keydown", function (event) {
+          if (farewellBackdrop.hidden) return;
+          if (event.key === "Escape") { closeFarewell(); return; }
+          if (event.key !== "Tab") return;
+          var focusables = [farewellReviewBtn, farewellLeaveBtn];
+          var idx = focusables.indexOf(document.activeElement);
+          event.preventDefault();
+          var next = event.shiftKey
+            ? focusables[(idx <= 0 ? focusables.length : idx) - 1]
+            : focusables[(idx + 1) % focusables.length];
+          next.focus();
         });
 
         function setWelcomeStep(stepNumber) {
