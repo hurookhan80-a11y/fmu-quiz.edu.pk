@@ -19356,8 +19356,8 @@ const MCQ_BANK = [
    "Pulmonary arterial pressure increases more at the apex than at the base",
    "Alveolar ventilation is greater than perfusion at the apex"
   ],
-  "answer": 0,
-  "explanation": "In the upright lung, at the apex pulmonary arterial and venous pressures are low due to gravity and may both fall below alveolar pressure (Zone 1 conditions), so capillaries are compressed and perfusion is minimal relative to ventilation. At the base arterial and venous pressures exceed alveolar pressure (Zone 3) and flow is continuous. Low apex perfusion is therefore a hydrostatic pressure effect.",
+  "answer": 4,
+  "explanation": "At the apex of the upright lung, gravity lowers pulmonary arterial pressure, so blood flow is intermittent (zone 2: flow mainly in systole) and perfusion is relatively low while ventilation is better preserved. Alveolar ventilation therefore exceeds perfusion at the apex, giving a high ventilation-perfusion ratio. Zone 1, where alveolar pressure always exceeds arterial pressure, does not occur in the normal lung.",
   "subject": "Physiology",
   "source": "Guyton and Hall — Pulmonary Ventilation, Pulmonary Circulation, and Gas Exchange",
   "paper": "Block C — Batch 29",
@@ -27998,8 +27998,8 @@ const MCQ_BANK = [
    "Increasing arterial compliance",
    "Decreasing blood viscosity to zero"
   ],
-  "answer": 1,
-  "explanation": "Damping (progressive loss of pulsation) is reduced when peripheral resistance is high, because more of the pressure pulse is reflected/transmitted rather than absorbed. Greater compliance increases damping by absorbing the pulse.",
+  "answer": 0,
+  "explanation": "Guyton and Hall: the degree of damping of the pressure pulse is almost directly proportional to the product of resistance and compliance. Decreasing total peripheral resistance therefore decreases damping; increasing resistance increases damping.",
   "subject": "Physiology",
   "source": "Guyton and Hall — Ch. 14: Overview of the Circulation",
   "paper": "Block C Send-up",
@@ -47459,8 +47459,8 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
-  "answer": 0,
-  "explanation": "An active fibroblast is a plump ovoid cell with abundant rough ER and a rod-shaped/oval euchromatic nucleus, unlike the flattened, inactive fibrocyte.",
+  "answer": 1,
+  "explanation": "Inactive fibroblast (fibrocyte) is the small ovoid connective-tissue cell with a small condensed rod-shaped nucleus. The active fibroblast is larger and spindle-shaped, with a large pale ovoid nucleus, prominent nucleolus and abundant rough endoplasmic reticulum for collagen synthesis.",
   "options": [
    "Active fibroblast",
    "Inactive fibroblast",
@@ -50242,8 +50242,8 @@ const MCQ_BANK = [
    "Bicarbonate buffer",
    "Renal buffer"
   ],
-  "answer": 1,
-  "explanation": "The bicarbonate buffer system is the main buffer of blood and extracellular fluid and the first line of defence against an acid load such as lactate. Protein buffers work mainly inside cells, and the kidneys correct pH only slowly, over hours to days.",
+  "answer": 0,
+  "explanation": "Inside muscle cells, intracellular proteins provide most of the buffering of lactic acid. The bicarbonate buffer is the dominant buffer of blood and extracellular fluid, not of the intracellular fluid of muscle.",
   "subject": "Physiology",
   "source": "Guyton & Hall — Textbook of Medical Physiology, 14th ed.: Acid–Base Regulation",
   "paper": "Block B Send-up — Batch 27",
@@ -51301,8 +51301,8 @@ const MCQ_BANK = [
    "Popliteal",
    "Deep inguinal"
   ],
-  "answer": 4,
-  "explanation": "Exam pearl (Chaurasia): lymph from the nail bed of the big toe passes directly to the DEEP inguinal lymph nodes, bypassing the superficial groups. This is the exception — lymph from the rest of the medial foot follows the great saphenous vein to the lower vertical group of superficial inguinal nodes.",
+  "answer": 0,
+  "explanation": "Superficial lymphatics of the medial foot and great toe follow the great saphenous vein to the vertical (lower vertical) group of superficial inguinal lymph nodes. Deep inguinal nodes receive deep lymphatics, lymph from the glans penis or clitoris, and efferents from the superficial inguinal nodes.",
   "subject": "Gross Anatomy",
   "source": "B.D. Chaurasia — Human Anatomy, Vol. 2 — Lymphatic drainage of the lower limb",
   "paper": "Block B Proff — Batch 28",
@@ -61067,7 +61067,6 @@ const MCQ_BANK = [
   "chapter_guess": null
  }
 ];
-
 const PRACTICE_BANK = [
  {
   "answer": 1,
