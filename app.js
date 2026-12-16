@@ -292,6 +292,7 @@
         var dashDays = {};       // "YYYY-MM-DD" -> {attempted,correct,seconds}
         var dashSessions = [];   // newest first, capped at 50
         var dashQueue = {};      // "b:i" -> {due:ms, box:0..3}
+        var dashOpens = { total: 0, byDay: {}, last: "" }; // site opens record, this device only
         function dashToday() { return new Date().toISOString().slice(0, 10); }
         function dashDayKey(offset) { return new Date(Date.now() - offset * 864e5).toISOString().slice(0, 10); }
 
@@ -347,7 +348,7 @@
                 return out;
               })(),
               stats: stats,
-              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue },
+              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue, opens: dashOpens },
               theme: document.body.classList.contains("theme-dark")
             }));
           } catch (e) { /* storage blocked/full: quiz keeps working memory-only */ }
@@ -405,10 +406,23 @@
               }).slice(0, 50);
             }
           }
+          if (data.dash && data.dash.opens && typeof data.dash.opens.total === "number") {
+            dashOpens = { total: data.dash.opens.total, byDay: data.dash.opens.byDay || {}, last: data.dash.opens.last || "" };
+          }
           if (data.theme === true) { setTheme(true); }
         })();
 
 
+        /* Opens record: one visit = one open (session guard) */
+        try {
+          if (typeof window !== "undefined" && window.sessionStorage && !window.sessionStorage.getItem("fmuQuizOpened")) {
+            window.sessionStorage.setItem("fmuQuizOpened", "1");
+            dashOpens.total = (dashOpens.total || 0) + 1;
+            dashOpens.byDay[dashToday()] = (dashOpens.byDay[dashToday()] || 0) + 1;
+            dashOpens.last = dashToday();
+            saveProgress();
+          }
+        } catch (e) {}
         function freshStats() {
           var s = { attempted: 0, correct: 0, wrong: 0, bySubject: {}, byPaper: {}, byChapter: {} };
           CHAPTER_SUBJECTS.forEach(function (sub) {
@@ -975,6 +989,31 @@
             ? "No questions match “" + els.searchInput.value.trim() + "”. Try another keyword."
             : searchMatches.length + (searchMatches.length === 1 ? " question matches" : " questions match") + " — tap one to jump straight to it:";
           els.searchResults.appendChild(count);
+          /* Jarvis detail first: understand the topic, then practice MCQs */
+          (function () {
+            var box = document.createElement("div");
+            box.style.cssText = "background:var(--surface);border:1.5px solid var(--line);border-left:5px solid var(--good);border-radius:12px;padding:14px 16px;margin:0 0 12px";
+            if (!searchMatches.length) {
+              box.style.borderLeftColor = "var(--gold)";
+              box.innerHTML = "<strong>Not confirmed yet</strong><p style='margin:6px 0'>No matching detail was found in the question bank for this search. Nothing is guessed here.</p>"
+                + "<p style='margin:6px 0;color:var(--muted)'>Roman Urdu: Is topic ki detail abhi bank mein confirm nahi hai, is liye jawab guess nahi kiya gaya. Online Jarvis answers will cover every topic after approval.</p>";
+            } else {
+              var top = searchMatches.slice(0, 5).map(function (ref) { return itemOf(ref); });
+              var uniq = function (arr) { return arr.filter(function (v, i) { return v && arr.indexOf(v) === i; }); };
+              var subjects = uniq(top.map(function (it) { return it.subject; }));
+              var chapters = uniq(top.map(function (it) { return chapterLabel(it); })).slice(0, 3);
+              var sources = uniq(top.map(function (it) { return it.source || it.chapter_book; })).slice(0, 3);
+              var points = uniq(top.map(function (it) { return (it.explanation || "").trim(); })).slice(0, 3);
+              var escH = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+              box.innerHTML = "<strong>First understand</strong>"
+                + "<p style='margin:6px 0'><strong>Subject:</strong> " + escH(subjects.join(", ")) + "</p>"
+                + "<p style='margin:6px 0'><strong>Chapter:</strong> " + escH(chapters.join(" · ")) + "</p>"
+                + (points.length ? "<p style='margin:6px 0'><strong>Main points</strong></p><ul style='margin:6px 0;padding-left:20px'>" + points.map(function (pt) { return "<li>" + escH(pt) + "</li>"; }).join("") + "</ul>" : "")
+                + (sources.length ? "<p style='margin:6px 0;color:var(--muted)'><strong>Source:</strong> " + escH(sources.join(" · ")) + "</p>" : "")
+                + "<p style='margin:6px 0;color:var(--muted)'>Roman Urdu: Pehle ye main points samjho, phir neeche MCQs solve karo. Jawab recommended book ke source ke saath hai, guess nahi hai.</p>";
+            }
+            els.searchResults.appendChild(box);
+          })();
 
           if (searchMatches.length > 0) {
             var startBtn = document.createElement("button");
@@ -2668,7 +2707,13 @@
           var ringPct = Math.min(100, Math.round(100 * done / DASH_GOAL));
           var ringC = 2 * Math.PI * 40;
           var html = "";
-
+          /* Your record: opens + total practice */
+          html += '<section class="dash-sec dash-record"><h3>Your record</h3>'
+            + '<div class="dash-tiles">'
+            + '<div class="dash-tile t-green"><strong>' + (dashOpens.total || 0).toLocaleString() + '</strong><span>Times opened</span></div>'
+            + '<div class="dash-tile t-blue"><strong>' + (dashOpens.byDay[dashToday()] || 0) + '</strong><span>Opened today</span></div>'
+            + '<div class="dash-tile t-teal"><strong>' + stats.attempted.toLocaleString() + '</strong><span>Total MCQs practiced</span></div>'
+            + '</div><p class="dash-note">Last opened: ' + dashEsc(dashOpens.last || dashToday()) + ' · Record is stored on this device only.</p></section>';
           /* Today */
           html += '<section class="dash-sec dash-today"><h3>Today</h3>'
             + '<p class="dash-note">Your daily goal is ' + DASH_GOAL + ' questions. Small daily practice beats one long session.</p>';
@@ -2850,7 +2895,7 @@
             var payload = {
               bank: bankFingerprint(), mistakes: mistakeKeys, picks: mistakePicks,
               bookmarks: bookmarkKeys, stats: stats,
-              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue },
+              dash: { attempts: dashAttempts, days: dashDays, sessions: dashSessions, queue: dashQueue, opens: dashOpens },
               theme: document.body.classList.contains("theme-dark")
             };
             var a = document.createElement("a");
