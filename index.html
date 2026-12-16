@@ -249,7 +249,14 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
       .dash-batch{font-weight:800;color:#5665b3;margin:16px 0 2px;font-size:15px}
       body.theme-dark .dash-batch{color:#a7b3ff}
       @media (max-width:560px){.dash-actions{grid-template-columns:1fr}.dash-tiles{grid-template-columns:repeat(3,1fr)}}
-    </style>
+    .focus-btn{font:inherit;font-size:13.5px;font-weight:800;color:#fff;background:var(--teal);border:1.5px solid var(--teal);border-radius:999px;padding:7px 13px;cursor:pointer;min-height:36px;}
+.focus-btn:active{filter:brightness(.94);}
+body.focus-mode header.topbar,body.focus-mode footer.credit,body.focus-mode .qm-launcher,body.focus-mode .qm-panel{display:none!important;}
+body.focus-mode main{padding-top:14px;}
+body.focus-mode .scorebar{top:10px;}
+body.focus-mode .pill.good,body.focus-mode .pill.bad,body.focus-mode .quiz-topic{display:none!important;}
+body.focus-mode .focus-btn{background:var(--gold-bright);border-color:var(--gold-bright);color:#2c2003;}
+</style>
   </head>
   <body class="theme-light welcome-mode">
     <h1 class="seo-only">FMU Past Papers Quiz — Free 1st Year MBBS MCQs (Anatomy, Physiology, Biochemistry)</h1>
@@ -564,6 +571,7 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
               <span id="pillWrong">Wrong 0</span>
             </span>
             <span class="pill plain" id="pillAttempted">Attempted 0 / 0</span>
+            <button class="focus-btn" id="focusModeBtn" type="button" aria-pressed="false" title="Hide distractions and focus on the question">Focus Mode</button>
             <button class="finish-link" id="finishEarly" type="button">Finish</button>
           </div>
           <div class="track"><div class="fill" id="progressFill"></div></div>
@@ -766,7 +774,7 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
 
     <script src="questions.js?v=20261216a" defer></script>
 
-    <script src="app.js?v=20261216c" defer></script>
+    <script src="app.js?v=20261217a" defer></script>
 
     
   </body>

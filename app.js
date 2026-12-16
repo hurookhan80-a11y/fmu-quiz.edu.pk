@@ -147,7 +147,7 @@
           "resumeCard", "resumeTitle", "resumeMeta", "resumeBtn", "resumeDiscardBtn",
           "bookmarksCard", "bookmarksCount", "mistakesCard", "mistakesCount", "statsCard", "statsSummary", "reviewCard",
           "pillTimer", "timerText", "pillCorrect", "pillWrong", "pillAttempted",
-          "progressFill", "finishEarly", "quizTopic", "qCard", "qTimeoutBanner", "qNum", "qText", "qOptions",
+          "progressFill", "finishEarly", "focusModeBtn", "quizTopic", "qCard", "qTimeoutBanner", "qNum", "qText", "qOptions",
           "bookmarkBtn", "bookmarkLabel", "qExplain", "eAns", "eText", "qTimeout", "qSource", "qChapter", "qPaper", "prevBtn", "nextBtn",
           "resultTopic", "resultPct", "resultPctLabel", "statTotal", "statAttempted", "statCorrect",
           "statWrong", "statAccuracy", "statSkipped", "resultMsg", "resultBreakdown", "fullReview", "reviewBtn", "retryResultMistakesBtn",
@@ -184,7 +184,24 @@
         });
         setTheme(false);
 
+        function setFocusMode(on) {
+          document.body.classList.toggle("focus-mode", !!on);
+          if (els.focusModeBtn) {
+            els.focusModeBtn.setAttribute("aria-pressed", on ? "true" : "false");
+            els.focusModeBtn.textContent = on ? "Exit Focus Mode" : "Focus Mode";
+          }
+        }
+        if (els.focusModeBtn) {
+          els.focusModeBtn.addEventListener("click", function () {
+            setFocusMode(!document.body.classList.contains("focus-mode"));
+          });
+          document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && document.body.classList.contains("focus-mode")) setFocusMode(false);
+          });
+        }
+
         function show(viewId) {
+          if (viewId !== "viewQuiz") setFocusMode(false);
           stopTimer();
           currentViewId = viewId;
           VIEW_IDS.forEach(function (v) {
