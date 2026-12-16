@@ -185,6 +185,20 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
       .dash-sec{border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow);padding:18px;margin:0 0 18px}
       .dash-sec h3{margin:0 0 6px;font-size:20px}
       .dash-sec .dash-note{color:var(--muted);font-size:14.5px;margin:0 0 12px}
+      .dash-record{border-top:6px solid #167447}
+      .dash-streak{border-top:6px solid #ea580c}
+      .dash-streak .flame{font-size:34px;line-height:1}
+      .dash-tile.t-orange strong{color:#ea580c}.dash-tile.t-purple strong{color:#7c3aed}
+      body.theme-dark .dash-tile.t-orange strong{color:#ffb26b}body.theme-dark .dash-tile.t-purple strong{color:#c4a6ff}
+      .dash-ring.bank-ring .ring-fg{stroke:#7c3aed}
+      .dash-medals{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:10px}
+      .dash-medal{border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;background:var(--surface-2)}
+      .dash-medal .medal-icon{font-size:30px;line-height:1.15;display:block}
+      .dash-medal strong{display:block;font-size:15px;margin-top:4px}
+      .dash-medal span{font-size:12.5px;color:var(--muted)}
+      .dash-medal.earned{background:linear-gradient(180deg,#fff4cf,var(--surface));border-color:#e1b243}
+      body.theme-dark .dash-medal.earned{background:linear-gradient(180deg,#493a16,var(--surface))}
+      .dash-medal.locked{opacity:.45;filter:grayscale(1)}
       .dash-today{border-top:6px solid #0d6467}
       .dash-stand{border-top:6px solid #5665b3}
       .dash-queue{border-top:6px solid #d97706}
@@ -752,7 +766,7 @@ body.welcome-mode .qm-launcher,body.welcome-mode .qm-panel{display:none!importan
 
     <script src="questions.js?v=20261216a" defer></script>
 
-    <script src="app.js?v=20261216b" defer></script>
+    <script src="app.js?v=20261216c" defer></script>
 
     
   </body>

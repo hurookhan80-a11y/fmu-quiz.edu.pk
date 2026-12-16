@@ -434,6 +434,51 @@
           return s;
         }
 
+
+        /* Confetti celebration (16 Dec 2026): tiny canvas burst, no library,
+           pointer-events none so it never blocks answering. Skipped when the
+           student prefers reduced motion. No sound. */
+        function fireConfetti(big) {
+          try {
+            if (typeof window === "undefined" || !document.body) return;
+            if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+            var canvas = document.createElement("canvas");
+            canvas.setAttribute("aria-hidden", "true");
+            canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999";
+            canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+            document.body.appendChild(canvas);
+            var ctx = canvas.getContext("2d");
+            var colours = ["#f59e0b", "#167447", "#2563eb", "#7c3aed", "#ea580c", "#0d6467"];
+            var n = big ? 140 : 36;
+            var parts = [];
+            for (var i = 0; i < n; i++) {
+              parts.push({
+                x: canvas.width / 2 + (Math.random() - 0.5) * canvas.width * (big ? 0.9 : 0.35),
+                y: big ? -20 - Math.random() * canvas.height * 0.3 : canvas.height * 0.42,
+                vx: (Math.random() - 0.5) * (big ? 3 : 7),
+                vy: big ? 2 + Math.random() * 3.5 : -(4 + Math.random() * 5),
+                w: 6 + Math.random() * 6, h: 8 + Math.random() * 7,
+                rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3,
+                c: colours[i % colours.length]
+              });
+            }
+            var start = Date.now(), dur = big ? 2600 : 1100;
+            (function frame() {
+              var t = Date.now() - start;
+              ctx.clearRect(0, 0, canvas.width, canvas.height);
+              parts.forEach(function (p) {
+                p.x += p.vx; p.y += p.vy; p.vy += big ? 0.045 : 0.22; p.rot += p.vr;
+                ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+                ctx.globalAlpha = Math.max(0, 1 - t / dur);
+                ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                ctx.restore();
+              });
+              if (t < dur) window.requestAnimationFrame(frame);
+              else if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
+            })();
+          } catch (e) { /* celebration must never break the quiz */ }
+        }
+
         function recordResult(ref, ok, chosen) {
           var item = itemOf(ref);
           stats.attempted++;
@@ -1381,6 +1426,7 @@
                 stopTimer();
                 quiz.chosen[quiz.pos] = oi;
                 recordResult(quiz.order[quiz.pos], oi === item.answer, oi);
+                if (oi === item.answer && quiz.feedbackMode !== "end") fireConfetti(false);
                 if (quiz.feedbackMode === "end") {
                   advanceExamMode();
                 } else {
@@ -1748,6 +1794,7 @@
           }
           if (els.downloadNoteResult) els.downloadNoteResult.textContent = "";
           show("viewResult");
+          if (c.attempted > 0) fireConfetti(true);
         }
 
         function mistakePositions() {
@@ -2692,6 +2739,35 @@
             + '<span class="dash-sub">' + dashEsc(sub) + '</span></div>'
             + '<button type="button" class="btn dash-drill" data-dash-drill="' + drillKind + '" data-dash-value="' + dashEsc(drillValue) + '">Drill 20</button></div>';
         }
+
+        function dashStreak() {
+          /* Consecutive days with at least one attempted question, ending
+             today (or yesterday, so the streak is not lost before today's
+             practice). From dashDays only — real records, no fake numbers. */
+          function active(offset) {
+            var d = dashDays[dashDayKey(offset)];
+            return !!(d && d.attempted > 0);
+          }
+          var start = active(0) ? 0 : (active(1) ? 1 : -1);
+          if (start < 0) return 0;
+          var n = 0;
+          while (active(start + n)) n++;
+          return n;
+        }
+        function dashBestStreak() {
+          var days = Object.keys(dashDays).filter(function (k) {
+            return dashDays[k] && dashDays[k].attempted > 0;
+          }).sort();
+          var best = 0, run = 0, prev = null;
+          days.forEach(function (k) {
+            var t = Date.parse(k + "T00:00:00Z");
+            run = (prev !== null && t - prev === 864e5) ? run + 1 : 1;
+            if (run > best) best = run;
+            prev = t;
+          });
+          return best;
+        }
+
         function renderDashboard() {
           if (!els.dashboardBody) return;
           var today = dashDays[dashToday()] || { attempted: 0, correct: 0, seconds: 0 };
@@ -2714,6 +2790,48 @@
             + '<div class="dash-tile t-blue"><strong>' + (dashOpens.byDay[dashToday()] || 0) + '</strong><span>Opened today</span></div>'
             + '<div class="dash-tile t-teal"><strong>' + stats.attempted.toLocaleString() + '</strong><span>Total MCQs practiced</span></div>'
             + '</div><p class="dash-note">Last opened: ' + dashEsc(dashOpens.last || dashToday()) + ' · Record is stored on this device only.</p></section>';
+          /* Streak, bank progress ring and badges (16 Dec 2026).
+             All computed from the student's own saved records. */
+          var streak = dashStreak();
+          var bestStreak = dashBestStreak();
+          var bankTotal = MCQ_BANK.length + PRACTICE_BANK.length;
+          var seenCount = Object.keys(dashAttempts).length;
+          var bankPct = bankTotal ? Math.min(100, Math.round(1000 * seenCount / bankTotal) / 10) : 0;
+          var bankRingC = 2 * Math.PI * 40;
+          var fullPapers = dashSessions.filter(function (s) {
+            return s.total > 0 && s.attempted >= s.total;
+          }).length;
+          var perfectSessions = dashSessions.filter(function (s) {
+            return s.attempted >= 20 && s.correct === s.attempted;
+          }).length;
+          var medals = [
+            { icon: "🌱", name: "First steps", desc: "Practice 10 MCQs", earned: stats.attempted >= 10 },
+            { icon: "💯", name: "Century", desc: "Practice 100 MCQs", earned: stats.attempted >= 100 },
+            { icon: "🏅", name: "500 club", desc: "Practice 500 MCQs", earned: stats.attempted >= 500 },
+            { icon: "🏆", name: "1000 club", desc: "Practice 1,000 MCQs", earned: stats.attempted >= 1000 },
+            { icon: "🔥", name: "7 day streak", desc: "Practice 7 days in a row", earned: bestStreak >= 7 },
+            { icon: "📄", name: "Paper finisher", desc: "Finish a full paper", earned: fullPapers >= 1 },
+            { icon: "⭐", name: "Perfect score", desc: "20 of 20 correct in a quiz", earned: perfectSessions >= 1 },
+            { icon: "🎯", name: "Sharp aim", desc: "80% accuracy over 100 MCQs", earned: stats.attempted >= 100 && acc >= 80 }
+          ];
+          var earnedCount = medals.filter(function (m) { return m.earned; }).length;
+          html += '<section class="dash-sec dash-streak"><h3>Streak and badges</h3>'
+            + '<div class="dash-flex"><div class="dash-ring bank-ring" role="img" aria-label="' + bankPct + ' percent of the question bank practiced">'
+            + '<svg viewBox="0 0 96 96" width="96" height="96"><circle cx="48" cy="48" r="40" class="ring-bg"/>'
+            + '<circle cx="48" cy="48" r="40" class="ring-fg" stroke-dasharray="' + bankRingC.toFixed(1) + '" stroke-dashoffset="' + (bankRingC * (1 - bankPct / 100)).toFixed(1) + '"/></svg>'
+            + '<div class="dash-ring-text"><strong>' + bankPct + '%</strong><span>of bank</span></div></div>'
+            + '<div class="dash-tiles">'
+            + '<div class="dash-tile t-orange"><span class="flame" aria-hidden="true">🔥</span><strong>' + streak + ' day streak</strong><span>' + (streak ? "Keep it going" : "Practice today to start") + '</span></div>'
+            + '<div class="dash-tile t-purple"><strong>' + seenCount.toLocaleString() + ' / ' + bankTotal.toLocaleString() + '</strong><span>Questions seen</span></div>'
+            + '<div class="dash-tile t-green"><strong>' + earnedCount + ' / ' + medals.length + '</strong><span>Badges earned</span></div>'
+            + '</div></div>'
+            + '<div class="dash-medals" style="margin-top:14px">'
+            + medals.map(function (m) {
+                return '<div class="dash-medal ' + (m.earned ? "earned" : "locked") + '">'
+                  + '<span class="medal-icon" aria-hidden="true">' + m.icon + '</span>'
+                  + '<strong>' + dashEsc(m.name) + '</strong><span>' + dashEsc(m.desc) + (m.earned ? " · Earned" : "") + '</span></div>';
+              }).join("")
+            + '</div></section>';
           /* Today */
           html += '<section class="dash-sec dash-today"><h3>Today</h3>'
             + '<p class="dash-note">Your daily goal is ' + DASH_GOAL + ' questions. Small daily practice beats one long session.</p>';
