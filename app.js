@@ -174,7 +174,12 @@
         function referenceText(ref) {
           var parts = [ref.book, "Chapter " + ref.chapter + ": " + ref.chapterTitle];
           if (ref.section) parts.push("Section: " + ref.section);
-          if (ref.page) parts.push("Page " + ref.page);
+          if (ref.bdRef) {
+            parts.push("Also in " + ref.bdRef);
+            if (ref.bdPage) parts.push("BD Page " + ref.bdPage);
+          } else if (ref.page) {
+            parts.push("Page " + ref.page);
+          }
           return parts.join(" — ");
         }
         function renderReferenceKey(container, item) {
@@ -195,7 +200,7 @@
           detail.appendChild(document.createTextNode(referenceText(ref)));
           var note = document.createElement("div");
           note.className = "refkey-read";
-          note.textContent = ref.page ? "Open this chapter at the page shown and read the topic around it." : "Open this chapter in your book and read the topic of this question.";
+          note.textContent = (ref.page || ref.bdPage) ? "Open this chapter at the page shown and read the topic around it." : "Open this chapter in your book and read the topic of this question.";
           detail.appendChild(note);
           btn.addEventListener("click", function () {
             var open = detail.classList.toggle("open");
