@@ -148,18 +148,67 @@
           "bookmarksCard", "bookmarksCount", "mistakesCard", "mistakesCount", "statsCard", "statsSummary", "reviewCard",
           "pillTimer", "timerText", "pillCorrect", "pillWrong", "pillAttempted",
           "progressFill", "finishEarly", "focusModeBtn", "quizTopic", "qCard", "qTimeoutBanner", "qNum", "qText", "qOptions",
-          "bookmarkBtn", "bookmarkLabel", "qExplain", "eAns", "eText", "qTimeout", "qSource", "qChapter", "qPaper", "prevBtn", "nextBtn",
+          "bookmarkBtn", "bookmarkLabel", "qExplain", "eAns", "eText", "qTimeout", "qSource", "qChapter", "qRefKey", "qPaper", "prevBtn", "nextBtn",
           "resultTopic", "resultPct", "resultPctLabel", "statTotal", "statAttempted", "statCorrect",
           "statWrong", "statAccuracy", "statSkipped", "resultMsg", "resultBreakdown", "fullReview", "reviewBtn", "retryResultMistakesBtn",
           "downloadResultMistakesBtn", "downloadNoteResult",
           "restartBtn", "changeTopicBtn", "reviewSub", "rNum", "rText",
-          "rOptions", "rAns", "rText2", "rSource", "rChapter", "rPaper", "rPrevBtn", "rNextBtn",
+          "rOptions", "rAns", "rText2", "rSource", "rChapter", "rRefKey", "rPaper", "rPrevBtn", "rNextBtn",
           "backToResultBtn", "mistakesSub", "mistakesList", "retryMistakesBtn",
           "downloadMistakesBtn", "downloadNoteMistakes", "clearMistakesBtn", "mistakesHomeBtn", "stAttempted", "stCorrect",
           "stWrong", "stAccuracy", "statsBySubject", "statsByPaper", "resetStatsBtn", "statsHomeBtn",
           "reviewName", "reviewText", "copyReviewBtn", "copyNote", "sendHomeBtn",
           "copyEmailBtn", "emailCopyNote", "quizMateLauncher", "quizMatePanel", "quizMateClose", "quizMateMessages", "quizMateForm", "quizMateInput"
         ].forEach(function (id) { els[id] = document.getElementById(id); });
+
+        
+        // Reference Key (Deep-Link Textbook Index): verified book/chapter per permanent ID.
+        // No entry = nothing extra shown. Never invent a section or page number.
+        function referenceFor(item) {
+          try {
+            var data = (typeof REFERENCE_KEY !== "undefined") ? REFERENCE_KEY : window.REFERENCE_KEY;
+            if (!data || !data.entries || !item || !item.id) return null;
+            return data.entries[item.id] || null;
+          } catch (e) { return null; }
+        }
+        function referenceText(ref) {
+          var parts = [ref.book, "Chapter " + ref.chapter + ": " + ref.chapterTitle];
+          if (ref.section) parts.push("Section: " + ref.section);
+          if (ref.page) parts.push("Page " + ref.page);
+          return parts.join(" — ");
+        }
+        function renderReferenceKey(container, item) {
+          if (!container) return;
+          container.innerHTML = "";
+          var ref = referenceFor(item);
+          if (!ref) { container.hidden = true; return; }
+          container.hidden = false;
+          var btn = document.createElement("button");
+          btn.type = "button"; btn.className = "refkey-btn";
+          btn.textContent = "📖 Reference Key — where to read this";
+          btn.setAttribute("aria-expanded", "false");
+          var detail = document.createElement("div");
+          detail.className = "refkey-detail";
+          var strong = document.createElement("strong");
+          strong.textContent = "Read: ";
+          detail.appendChild(strong);
+          detail.appendChild(document.createTextNode(referenceText(ref)));
+          var note = document.createElement("div");
+          note.className = "refkey-read";
+          note.textContent = ref.page ? "Open this chapter at the page shown and read the topic around it." : "Open this chapter in your book and read the topic of this question.";
+          detail.appendChild(note);
+          btn.addEventListener("click", function () {
+            var open = detail.classList.toggle("open");
+            btn.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+          container.appendChild(btn);
+          container.appendChild(detail);
+        }
+        function referenceKeyHtml(item) {
+          var ref = referenceFor(item);
+          if (!ref) return "";
+          return '<div class="refkey"><div class="refkey-detail open"><strong>📖 Reference Key — Read:</strong> ' + escapeHtml(referenceText(ref)) + "</div></div>";
+        }
 
         var VIEW_IDS = ["viewWelcome", "viewHome", "viewTiming", "viewQuiz", "viewResult", "viewReview", "viewMistakes", "viewStats", "viewSend", "viewDashboard"];
         var selectedSeconds = QUESTION_SECONDS;
@@ -1525,6 +1574,7 @@
             qChStrong.textContent = "Chapter: ";
             els.qChapter.appendChild(qChStrong);
             els.qChapter.appendChild(document.createTextNode(chapterLabel(item)));
+            renderReferenceKey(els.qRefKey, item);
             els.qTimeout.hidden = chosen !== -1;
             els.qExplain.classList.add("show");
           } else {
@@ -1955,6 +2005,7 @@
           rChStrong.textContent = "Chapter: ";
           els.rChapter.appendChild(rChStrong);
           els.rChapter.appendChild(document.createTextNode(chapterLabel(item)));
+          renderReferenceKey(els.rRefKey, item);
           var reviewPaperText = paperLineText(ref, item, true);
           els.rPaper.textContent = reviewPaperText;
           els.rPaper.hidden = !reviewPaperText;
@@ -2055,7 +2106,7 @@
                 parts.push("<li" + (cls ? ' class="' + cls + '"' : "") + "><strong>" + escapeHtml(LETTERS[oi] || String(oi + 1)) + ".</strong> " + escapeHtml(optText) + badge + "</li>");
               });
               parts.push("</ul>");
-              parts.push('<div class="explain"><h3>Explanation</h3><p style="margin:0;"><strong>Correct answer: ' + escapeHtml((LETTERS[item.answer] || "") + ". " + (item.options[item.answer] || "")) + "</strong> &mdash; " + escapeHtml(item.explanation) + '</p><div class="source"><strong>Source:</strong> ' + escapeHtml(item.source) + "</div></div>");
+              parts.push('<div class="explain"><h3>Explanation</h3><p style="margin:0;"><strong>Correct answer: ' + escapeHtml((LETTERS[item.answer] || "") + ". " + (item.options[item.answer] || "")) + "</strong> &mdash; " + escapeHtml(item.explanation) + '</p><div class="source"><strong>Source:</strong> ' + escapeHtml(item.source) + "</div>" + referenceKeyHtml(item) + "</div>");
               var fromText = paperLineText(ref, item, false);
               if (fromText) parts.push('<div class="from">' + escapeHtml(fromText) + "</div>");
               parts.push("</div>");
@@ -2081,7 +2132,7 @@
                 parts.push("<li" + (cls ? ' class="' + cls + '"' : "") + "><strong>" + escapeHtml(LETTERS[oi] || String(oi + 1)) + ".</strong> " + escapeHtml(optText) + badge + "</li>");
               });
               parts.push("</ul>");
-              parts.push('<div class="explain"><h3>Explanation</h3><p style="margin:0;"><strong>Correct answer: ' + escapeHtml((LETTERS[item.answer] || "") + ". " + (item.options[item.answer] || "")) + "</strong> &mdash; " + escapeHtml(item.explanation) + '</p><div class="source"><strong>Source:</strong> ' + escapeHtml(item.source) + "</div></div>");
+              parts.push('<div class="explain"><h3>Explanation</h3><p style="margin:0;"><strong>Correct answer: ' + escapeHtml((LETTERS[item.answer] || "") + ". " + (item.options[item.answer] || "")) + "</strong> &mdash; " + escapeHtml(item.explanation) + '</p><div class="source"><strong>Source:</strong> ' + escapeHtml(item.source) + "</div>" + referenceKeyHtml(item) + "</div>");
               var fromText = paperLineText(ref, item, false);
               if (fromText) parts.push('<div class="from">' + escapeHtml(fromText) + "</div>");
               parts.push("</div>");
