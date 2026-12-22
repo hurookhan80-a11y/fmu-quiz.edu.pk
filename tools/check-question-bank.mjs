@@ -21,7 +21,13 @@ const norm = (t) => String(t || "").toLowerCase().replace(/<[^>]+>/g, " ")
   .replace(/[^a-z0-9]+/g, " ").trim();
 
 const stems = new Map();
+const seenIds = new Map();
 for (const { q, ref } of bank) {
+  // Permanent IDs (22 Dec 2026): present on every question, fmu-XXXXXX,
+  // unique, never reused (a deleted question retires its number).
+  if (!q.id || !/^fmu-\d{6}$/.test(q.id)) err(`${ref} missing/invalid permanent id "${q.id}"`);
+  else if (seenIds.has(q.id)) err(`${ref} duplicate permanent id ${q.id} (also ${seenIds.get(q.id)})`);
+  else seenIds.set(q.id, ref);
   if (!q.q || !String(q.q).trim()) err(`${ref} empty stem`);
   if (!Array.isArray(q.options) || q.options.length < 2) err(`${ref} fewer than 2 options`);
   else if (q.options.length < 4) warn(`${ref} only ${q.options.length} options`);

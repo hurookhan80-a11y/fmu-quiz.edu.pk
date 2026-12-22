@@ -217,7 +217,28 @@
         /* ---------------- item access ---------------- */
         function bankOf(ref) { return ref.b === "p" ? PRACTICE_BANK : MCQ_BANK; }
         function itemOf(ref) { return bankOf(ref)[ref.i]; }
-        function refKey(ref) { return ref.b + ":" + ref.i; }
+        /* Permanent question IDs (22 Dec 2026): every saved key (mistakes,
+           bookmarks, attempts, revision queue, resume order) is the question's
+           immutable id (fmu-000001 ...), never its position, so adding,
+           removing or reordering questions cannot break a student's history.
+           Legacy positional keys ("m:<index>" / "p:<index>") are translated
+           on load (see migrateSavedKey) and the pre-ID store is kept untouched
+           under a backup key. Design and features are unchanged. */
+        function refKey(ref) {
+          var item = itemOf(ref);
+          return item && item.id ? item.id : ref.b + ":" + ref.i;
+        }
+        var REF_BY_ID = {};
+        [["m", MCQ_BANK], ["p", PRACTICE_BANK]].forEach(function (pair) {
+          pair[1].forEach(function (item, i) {
+            if (item.id) REF_BY_ID[item.id] = { b: pair[0], i: i };
+          });
+        });
+        function refFromKey(key) {
+          if (REF_BY_ID[key]) return REF_BY_ID[key];
+          var m = /^([mp]):(\d+)$/.exec(String(key || ""));
+          return m ? { b: m[1], i: Number(m[2]) } : null;
+        }
         function paperLineText(ref, item, full) {
           if (item.paper) {
             return full ? "\uD83D\uDCC4 This MCQ is from: " + item.paper : "From: " + item.paper;
@@ -294,21 +315,21 @@
         }
 
         /* ---------------- progress store (this visit) ---------------- */
-        var mistakeKeys = [];      // ordered unique "b:i" keys
+        var mistakeKeys = [];      // ordered unique permanent-ID keys
         var mistakeSet = {};       // key -> true
         var mistakePicks = {};     // key -> chosen option index (-1 = timed out / none)
         var bookmarkKeys = [];     // kept only for this open visit
         var bookmarkSet = {};
-        var refHashes = {};        // "b:i" -> stem hash, guards against bank edits
+        var refHashes = {};        // permanent ID -> stem hash, guards against bank edits
         var stats = freshStats();
         /* Dashboard records (added 15 Dec 2026): per-question attempts,
            per-day activity, finished sessions, Leitner revision queue.
            Older saves simply have none of these; they are filled in as
            the student answers, and nothing already saved is removed. */
-        var dashAttempts = {};   // "b:i" -> {seen,right,wrong,last}
+        var dashAttempts = {};   // permanent ID -> {seen,right,wrong,last}
         var dashDays = {};       // "YYYY-MM-DD" -> {attempted,correct,seconds}
         var dashSessions = [];   // newest first, capped at 50
-        var dashQueue = {};      // "b:i" -> {due:ms, box:0..3}
+        var dashQueue = {};      // permanent ID -> {due:ms, box:0..3}
         var dashOpens = { total: 0, byDay: {}, last: "" }; // site opens record, this device only
         function dashToday() { return new Date().toISOString().slice(0, 10); }
         function dashDayKey(offset) { return new Date(Date.now() - offset * 864e5).toISOString().slice(0, 10); }
@@ -319,11 +340,13 @@
            working memory-only. Nothing sensitive is stored: only question keys, picks,
            aggregate stats, and the theme choice. No login, no server. */
         var STORE_KEY = "fmuQuizV1";
+        var rawSavedStore = null; // untouched pre-migration copy, for backup
         function bankFingerprint() { return MCQ_BANK.length + ":" + PRACTICE_BANK.length; }
         function loadSaved() {
           try {
             if (typeof window === "undefined" || !window.localStorage) return null;
             var raw = window.localStorage.getItem(STORE_KEY);
+            rawSavedStore = raw;
             if (!raw) return null;
             var data = JSON.parse(raw);
             if (!data || typeof data !== "object") return null;
@@ -336,14 +359,22 @@
           for (var i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) >>> 0;
           return h.toString(36);
         }
-        function validSavedKey(k) {
-          var m = /^([mp]):(\d+)$/.exec(String(k || ""));
-          if (!m) return false;
-          var bank = m[1] === "p" ? PRACTICE_BANK : MCQ_BANK;
-          var item = bank[Number(m[2])];
-          if (!item) return false;
-          if (refHashes[k] && refHashes[k] !== stemHash(item)) return false;
-          return true;
+        /* Dual-read migration: a permanent-ID key is kept as-is (wording
+           corrections must not orphan history); a legacy positional key is
+           translated to the ID only when the stem hash still matches, so a
+           changed bank can never silently attach history to the wrong
+           question. Returns the ID key, or null to drop the entry. */
+        var migratedLegacyKeys = false;
+        function migrateSavedKey(k) {
+          k = String(k || "");
+          if (REF_BY_ID[k]) return k;
+          var ref = refFromKey(k);
+          if (!ref) return null;
+          var item = itemOf(ref);
+          if (!item) return null;
+          if (refHashes[k] && refHashes[k] !== stemHash(item)) return null;
+          migratedLegacyKeys = true;
+          return refKey(ref);
         }
         function saveProgress() {
           try {
@@ -356,9 +387,8 @@
               hashes: (function () {
                 var out = {};
                 mistakeKeys.concat(bookmarkKeys, Object.keys(dashAttempts), Object.keys(dashQueue)).forEach(function (k) {
-                  var m = /^([mp]):(\d+)$/.exec(k);
-                  if (!m) return;
-                  var item = (m[1] === "p" ? PRACTICE_BANK : MCQ_BANK)[Number(m[2])];
+                  var ref = refFromKey(k);
+                  var item = ref ? itemOf(ref) : null;
                   if (item) out[k] = stemHash(item);
                 });
                 refHashes = out;
@@ -376,17 +406,20 @@
           if (data.hashes && typeof data.hashes === "object") refHashes = data.hashes;
           if (Array.isArray(data.mistakes)) {
             data.mistakes.forEach(function (k) {
-              if (typeof k === "string" && !mistakeSet[k] && validSavedKey(k)) { mistakeSet[k] = true; mistakeKeys.push(k); }
+              var id = typeof k === "string" ? migrateSavedKey(k) : null;
+              if (id && !mistakeSet[id]) { mistakeSet[id] = true; mistakeKeys.push(id); }
             });
           }
           if (data.picks && typeof data.picks === "object") {
             Object.keys(data.picks).forEach(function (k) {
-              if (mistakeSet[k]) mistakePicks[k] = data.picks[k];
+              var id = migrateSavedKey(k);
+              if (id && mistakeSet[id] && mistakePicks[id] === undefined) mistakePicks[id] = data.picks[k];
             });
           }
           if (Array.isArray(data.bookmarks)) {
             data.bookmarks.forEach(function (k) {
-              if (typeof k === "string" && !bookmarkSet[k] && validSavedKey(k)) { bookmarkSet[k] = true; bookmarkKeys.push(k); }
+              var id = typeof k === "string" ? migrateSavedKey(k) : null;
+              if (id && !bookmarkSet[id]) { bookmarkSet[id] = true; bookmarkKeys.push(id); }
             });
           }
           if (data.stats && typeof data.stats.attempted === "number") {
@@ -402,13 +435,20 @@
             if (dd.attempts && typeof dd.attempts === "object") {
               Object.keys(dd.attempts).forEach(function (k) {
                 var v = dd.attempts[k];
-                if (validSavedKey(k) && v && typeof v.seen === "number") dashAttempts[k] = v;
+                var id = migrateSavedKey(k);
+                if (!id || !v || typeof v.seen !== "number") return;
+                if (dashAttempts[id]) {
+                  var cur = dashAttempts[id];
+                  cur.seen += v.seen; cur.right += v.right || 0; cur.wrong += v.wrong || 0;
+                  if (String(v.last || "") > String(cur.last || "")) cur.last = v.last;
+                } else dashAttempts[id] = v;
               });
             }
             if (dd.queue && typeof dd.queue === "object") {
               Object.keys(dd.queue).forEach(function (k) {
                 var v = dd.queue[k];
-                if (validSavedKey(k) && v && typeof v.due === "number") dashQueue[k] = v;
+                var id = migrateSavedKey(k);
+                if (id && v && typeof v.due === "number" && !dashQueue[id]) dashQueue[id] = v;
               });
             }
             if (dd.days && typeof dd.days === "object") {
@@ -427,6 +467,15 @@
             dashOpens = { total: data.dash.opens.total, byDay: data.dash.opens.byDay || {}, last: data.dash.opens.last || "" };
           }
           if (data.theme === true) { setTheme(true); }
+          if (migratedLegacyKeys) {
+            try {
+              if (rawSavedStore && typeof window !== "undefined" && window.localStorage &&
+                  !window.localStorage.getItem(STORE_KEY + "BackupPreId")) {
+                window.localStorage.setItem(STORE_KEY + "BackupPreId", rawSavedStore);
+              }
+            } catch (e) { /* backup is best-effort; migrated store still saves below */ }
+            saveProgress();
+          }
         })();
 
 
@@ -1006,10 +1055,7 @@
         }
 
         els.bookmarksCard.addEventListener("click", function () {
-          var refs = bookmarkKeys.map(function (key) {
-            var parts = key.split(":");
-            return { b: parts[0], i: Number(parts[1]) };
-          });
+          var refs = bookmarkKeys.map(refFromKey).filter(Boolean);
           startQuiz("Bookmarked questions", refs);
         });
         els.mistakesCard.addEventListener("click", function () {
@@ -1223,11 +1269,20 @@
               clearResume(); return null;
             }
             var order = [];
+            var legacyOrder = false;
             for (var i = 0; i < d.order.length; i++) {
-              var m = /^([mp]):(\d+)$/.exec(String(d.order[i] || ""));
-              var item = m ? (m[1] === "p" ? PRACTICE_BANK : MCQ_BANK)[Number(m[2])] : null;
+              var ref = refFromKey(d.order[i]);
+              var item = ref ? itemOf(ref) : null;
               if (!item || stemHash(item) !== d.hashes[i]) { clearResume(); return null; }
-              order.push({ b: m[1], i: Number(m[2]) });
+              if (!REF_BY_ID[d.order[i]]) legacyOrder = true;
+              order.push(ref);
+            }
+            if (legacyOrder) {
+              try {
+                if (!window.localStorage.getItem(RESUME_KEY + "BackupPreId")) {
+                  window.localStorage.setItem(RESUME_KEY + "BackupPreId", raw);
+                }
+              } catch (e) { /* best-effort backup; resume itself still loads */ }
             }
             var chosen = {};
             if (d.chosen && typeof d.chosen === "object") {
@@ -1929,8 +1984,8 @@
 
         function refsFromMistakeKeys() {
           return mistakeKeys.map(function (key) {
-            var parts = key.split(":");
-            return { b: parts[0], i: Number(parts[1]), key: key };
+            var ref = refFromKey(key);
+            return { b: ref.b, i: ref.i, key: key };
           });
         }
 
@@ -2082,10 +2137,7 @@
 
         /* ---------------- my mistakes ---------------- */
         function renderMistakes() {
-          var refs = mistakeKeys.map(function (key) {
-            var parts = key.split(":");
-            return { b: parts[0], i: Number(parts[1]) };
-          });
+          var refs = mistakeKeys.map(refFromKey).filter(Boolean);
           els.mistakesSub.textContent = refs.length === 0
             ? "Questions you answer wrong — or run out of time on — collect here, grouped by subject, so you can focus on exactly what tripped you up."
             : refs.length + (refs.length === 1 ? " question" : " questions") + " saved from your quizzes, grouped by subject.";
@@ -2201,10 +2253,7 @@
         }
 
         els.retryMistakesBtn.addEventListener("click", function () {
-          var refs = mistakeKeys.map(function (key) {
-            var parts = key.split(":");
-            return { b: parts[0], i: Number(parts[1]) };
-          });
+          var refs = mistakeKeys.map(refFromKey).filter(Boolean);
           startQuiz("My Mistakes · Retry", refs);
         });
 
@@ -2461,8 +2510,7 @@
           if (subjects.length) parts.push("Weakest subject: " + subjects[0].subject + " (" + subjects[0].acc + "% correct, " + subjects[0].wrong + " wrong).");
           var chapterCounts = {};
           mistakeKeys.forEach(function (key) {
-            var partsKey = key.split(":");
-            var item = itemOf({ b: partsKey[0], i: Number(partsKey[1]) });
+            var item = itemOf(refFromKey(key));
             var label = item.subject + " · " + chapterLabel(item);
             chapterCounts[label] = (chapterCounts[label] || 0) + 1;
           });
@@ -2502,7 +2550,7 @@
             return;
           }
           if (/bookmark/.test(q)) {
-            var bookmarkRefs = Object.keys(bookmarkSet).map(function (key) { var p = key.split(":"); return { b: p[0], i: Number(p[1]) }; });
+            var bookmarkRefs = Object.keys(bookmarkSet).map(refFromKey).filter(Boolean);
             qmAddMessage(bookmarkRefs.length ? "You have " + bookmarkRefs.length + " bookmarked question(s). You can revise them as a quiz." : "No bookmarks yet. During a quiz, tap Bookmark on any question to save it for revision.", "bot", bookmarkRefs.length ? [{ label: "Revise bookmarks", run: function () { startQuiz("Bookmarks · Revise", bookmarkRefs); } }] : [{ label: "Go home", run: qmGoHome }]);
             return;
           }
@@ -2673,10 +2721,7 @@
           var m = Math.round(sec / 60);
           return m < 60 ? m + " min" : Math.floor(m / 60) + "h " + (m % 60) + "m";
         }
-        function dashRefOfKey(k) {
-          var m = /^([mp]):(\d+)$/.exec(String(k || ""));
-          return m ? { b: m[1], i: Number(m[2]) } : null;
-        }
+        function dashRefOfKey(k) { return refFromKey(k); }
         function dashAllRefs() { return allRefs("m").concat(allRefs("p")); }
         function dashWeakChapters() {
           var out = [];

@@ -1,5 +1,6 @@
 const MCQ_BANK = [
  {
+  "id": "fmu-000001",
   "q": "A 45 year old man got a fracture in skull. X-ray is done they found a diploe structure in the bone . Which kind of bone can it be ?",
   "options": [
    "flat",
@@ -24,6 +25,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000002",
   "q": "A person is rushed to the hospital after he was stung by a bee in the arm. After a while his skin start to rash and he feels severe pain. Which of the following cells is responsible for the general release of histamine, heparin and leukotrienes related substances??",
   "options": [
    "plasma cells",
@@ -48,6 +50,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000003",
   "q": "A tumour in the posterior mediastinum compresses which structure:",
   "options": [
    "Esophagus",
@@ -72,6 +75,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-000004",
   "q": "Damage to which muscle causes loss of flexion at distal interphalangeal joint?",
   "options": [
    "Dorsal interosseous",
@@ -96,6 +100,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-000005",
   "q": "Dense irregular connective tissue is present in:",
   "options": [
    "Dermis",
@@ -119,6 +124,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000006",
   "q": "Fibrous sheet or band under the skin that also invests muscles is called:",
   "options": [
    "Fascia",
@@ -141,6 +147,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000007",
   "q": "fracture of sustantaculum talli .which of the following movements will be lost. ?",
   "options": [
    "dorsiflexion",
@@ -164,6 +171,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000008",
   "q": "Hyatidiform moles is due to:",
   "options": [
    "Genetic imprinting",
@@ -186,6 +194,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000009",
   "q": "If a person is not able to separate his thumb from index finger in plane of palm which muscle is defective",
   "options": [
    "Abductor Pollicis longus",
@@ -209,6 +218,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000010",
   "q": "If tumour is in breast it most likely to teach vertebral column by",
   "options": [
    "Lymph vessel",
@@ -232,6 +242,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 14: Walls of Thorax"
  },
  {
+  "id": "fmu-000011",
   "q": "Jumping is done by",
   "options": [
    "gastrocnemius",
@@ -256,6 +267,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-000012",
   "q": "Medial side of foot par sensory loss ho to nerve affected",
   "options": [
    "Sural",
@@ -279,6 +291,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 11: Venous and Lymphatic Drainage; Segmental and Sympathetic Innervation; and Comparison of Lower and Upper Limbs"
  },
  {
+  "id": "fmu-000013",
   "q": "person was injured in an accident and it affected its swimming abilities which of the following muscle is damaged?",
   "options": [
    "trapezius",
@@ -302,6 +315,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000014",
   "q": "Replacement of esophageal epithelium (becomes same as stomach epithelium), process is called",
   "options": [
    "Atrophy",
@@ -326,6 +340,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000015",
   "q": "Synapses are normally absent on which of the following?",
   "options": [
    "Dorsal root ganglia",
@@ -349,6 +364,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000016",
   "q": "The protein on surface of blastocyst that help in it's capture to endometrium .",
   "options": [
    "fimbrin",
@@ -372,6 +388,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000017",
   "q": "Transitional epithelium in urinary bladder and bronchi epithelium is replaced to which epithelium:",
   "options": [
    "Stratified squamous",
@@ -395,6 +412,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000018",
   "q": "which cell enter from blood to bone",
   "options": [
    "osteoblast",
@@ -417,6 +435,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000019",
   "q": "Which collagen fibers are found in endometrium of skeletal muscle",
   "options": [
    "1",
@@ -441,6 +460,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000020",
   "q": "Which of the following statements is true?",
   "options": [
    "Exocrine glands lack ducts",
@@ -463,6 +483,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000021",
   "q": "Which of the following tissue is involved in formation of architecture of Lymphoid organs?",
   "options": [
    "Reticular tissue",
@@ -487,6 +508,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000022",
   "q": "while performing drawer's test, knee is in flexed position. If it moves anteriorly by applying force in anterior direction, which ligament is damaged",
   "options": [
    "Anterior cruciate",
@@ -511,6 +533,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000023",
   "q": "Women is in third trimester and she went for checkup, the fetus is diagnosed to have saccrococcygeal teratoma. This tumer is derived is from embryonic structure:",
   "options": [
    "Amnioblast",
@@ -534,6 +557,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000024",
   "q": "\"Weaver's bottom\" is inflammation of the bursa between which structures?",
   "options": [
    "Adductor magnus and ischial tuberosity",
@@ -558,6 +582,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000025",
   "q": "A 10-year-old falls from a tree house, compressing the sole and fracturing the head of the talus. Which structure cannot function normally?",
   "options": [
    "Medial longitudinal arch",
@@ -582,6 +607,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 13: Arches of Foot"
  },
  {
+  "id": "fmu-000026",
   "q": "A 17-year-old boy with a stab wound received multiple injuries on the upper part of the arm. If the brachial artery were ligated at its origin, which of the following arteries would supply blood to the profunda brachii artery?",
   "options": [
    "Lateral thoracic",
@@ -606,6 +632,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000027",
   "q": "A 20-year-old boy was thrown from his motorcycle. His radial nerve was damaged because of fracture of midshaft of humerus. Which of the following conditions would result from this accident?",
   "options": [
    "Loss of extension of wrist",
@@ -630,6 +657,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000028",
   "q": "A 20-year-old cannot abduct and medially rotate the thigh while running and climbing. Which muscles are most likely damaged?",
   "options": [
    "Biceps femoris",
@@ -654,6 +682,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000029",
   "q": "A 27-year-old patient presents with an inability to draw the scapula forward and downward because of paralysis of the pectoralis minor. Which of the following would most likely be a cause of his condition?",
   "options": [
    "Fracture of clavicle",
@@ -678,6 +707,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000030",
   "q": "A 31-year-old roofer walks in with tenosynovitis resulting from a deep penetrating wound in the palm by a big nail. Examination indicates infection in the ulnar bursa. This infection most likely resulted in necrosis of which of the following tendons?",
   "options": [
    "Tendon of flexor carpi ulnaris",
@@ -702,6 +732,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000031",
   "q": "A 35-year-old male weight lifter presented with dull posterior shoulder pain and fatigue with overhead activities. On examination he has unduly prominent medial border of scapula. Damage to which of the following nerve is the potential cause of his pathology?",
   "options": [
    "Axillary",
@@ -726,6 +757,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000032",
   "q": "A 35-year-old man came with a stab wound to the most medial side of the proximal portion of the cubital fossa. Which of the following structures is most likely to be damaged?",
   "options": [
    "Radial nerve",
@@ -749,6 +781,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000033",
   "q": "A 40-year-old weight lifter has pain and a bulge in the arm labelled 'Popeye deformity'. This is due to rupture of which tendon?",
   "options": [
    "Biceps brachii (long head)",
@@ -773,6 +806,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000034",
   "q": "A 52-year-old woman slipped and fell and now cannot extend her leg at the knee joint. Which muscle is paralysed?",
   "options": [
    "Gracilis",
@@ -797,6 +831,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000035",
   "q": "A 60-year-old falls at home; the right leg is shortened and laterally rotated. Most likely cause?",
   "options": [
    "Dislocation of head of femur",
@@ -821,6 +856,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000036",
   "q": "A boy falls from a height and fractures the talus. Which ligament supporting the head of talus is likely damaged?",
   "options": [
    "Long plantar ligament",
@@ -845,6 +881,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-000037",
   "q": "A boy fell from a bicycle and has sensory loss over the lateral aspect of the upper arm. Which nerve is damaged?",
   "options": [
    "Axillary nerve",
@@ -869,6 +906,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000038",
   "q": "A boy jumps from a height and fractures the talus. Which arch of the foot will be affected?",
   "options": [
    "Cruciate ligament region",
@@ -893,6 +931,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 13: Arches of Foot"
  },
  {
+  "id": "fmu-000039",
   "q": "A boy's leg is pulled and laterally rotated; medial meniscus injury is found and the knee is unstable. Which other structure is likely injured?",
   "options": [
    "Anterior cruciate ligament",
@@ -917,6 +956,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000040",
   "q": "A child has difficulty in abduction of the arm since a forceps delivery. The injury is most likely to which part?",
   "options": [
    "Upper trunk of brachial plexus",
@@ -941,6 +981,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000041",
   "q": "A child presents with syndactyly of both hands. The mechanism responsible is:",
   "options": [
    "Defective chondrification",
@@ -965,6 +1006,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000042",
   "q": "A child supports the elbow with the opposite arm and has pain from subluxation (pulled elbow). Which bone is subluxed?",
   "options": [
    "Ulna",
@@ -989,6 +1031,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000043",
   "q": "A dashboard injury causing posterior cruciate ligament damage: the primary function of the PCL is to:",
   "options": [
    "Prevent anterior displacement of tibia on femur",
@@ -1013,6 +1056,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000044",
   "q": "A definitive vertebra is formed by:",
   "options": [
    "Condensation of the caudal half of one sclerotome fusing with the cranial half of the subjacent sclerotome",
@@ -1037,6 +1081,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000045",
   "q": "A female obese patient is presented with thenar muscle weakness and sensory deficit of three and a half fingers. The likely cause is:",
   "options": [
    "Carpal tunnel syndrome",
@@ -1061,6 +1106,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000046",
   "q": "A femoral hernia sac lies immediately lateral to which structure (its medial boundary)?",
   "options": [
    "Femoral nerve",
@@ -1085,6 +1131,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 16: Anterior Abdominal Wall"
  },
  {
+  "id": "fmu-000047",
   "q": "A girl wearing high heels falls and twists (inverts) her ankle. Which ligament is stretched/injured?",
   "options": [
    "Deltoid ligament",
@@ -1109,6 +1156,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000048",
   "q": "A histological section contains concentric lamellae surrounding a central canal with blood vessels. This structure is an:",
   "options": [
    "Osteon (Haversian system)",
@@ -1133,6 +1181,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000049",
   "q": "A labourer has shoulder pain with a crackling sound due to tendinitis from to-and-fro movement of which muscle tendon in the bicipital groove?",
   "options": [
    "Biceps brachii",
@@ -1157,6 +1206,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000050",
   "q": "A line drawn between the tips of both scapulae will pass through which vertebral level?",
   "options": [
    "T10",
@@ -1181,6 +1231,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000051",
   "q": "A line drawn joining the tips of both scapulae passes at which vertebral level?",
   "options": [
    "T10",
@@ -1205,6 +1256,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000052",
   "q": "A motorcycle accident destroys the groove on the lower surface of the cuboid bone. Which tendon is most likely damaged?",
   "options": [
    "Flexor hallucis longus",
@@ -1229,6 +1281,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000053",
   "q": "A myocardial biopsy shows branched fibres with dark transverse lines. These dark lines are:",
   "options": [
    "Myocardium",
@@ -1253,6 +1306,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000054",
   "q": "A nerve that traverses the adductor canal and then pierces the medial intermuscular septum to become superficial near the knee is the:",
   "options": [
    "Femoral nerve",
@@ -1277,6 +1331,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 11: Venous and Lymphatic Drainage; Segmental and Sympathetic Innervation; and Comparison of Lower and Upper Limbs"
  },
  {
+  "id": "fmu-000055",
   "q": "A patient came to the laboratory for a complete blood examination. The vein of choice is:",
   "options": [
    "Axillary vein",
@@ -1301,6 +1356,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000056",
   "q": "A patient cannot prevent posterior displacement of the femur on the tibia (anterior tibial translation). Which ligament is damaged?",
   "options": [
    "Oblique popliteal ligament",
@@ -1325,6 +1381,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000057",
   "q": "A patient complains of numbness on the medial side of the leg after thigh surgery. Which nerve was likely injured?",
   "options": [
    "Common peroneal nerve",
@@ -1349,6 +1406,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 4: Medial Side of Thigh"
  },
  {
+  "id": "fmu-000058",
   "q": "A patient has a torn rotator cuff of the shoulder joint as a result of an automobile accident. Which of the following muscle tendons is intact and has normal function?",
   "options": [
    "Supraspinatus",
@@ -1373,6 +1431,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000059",
   "q": "A patient has difficulty in medial rotation and adduction of the arm after injury to the pectoral region. Which muscle is mainly affected?",
   "options": [
    "Pectoralis major",
@@ -1397,6 +1456,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000060",
   "q": "A patient has difficulty rising from a sitting position but flexion of the leg (knee) is normal. Which muscle is involved?",
   "options": [
    "Gluteus maximus",
@@ -1421,6 +1481,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000061",
   "q": "A patient has torn rotator cuff of shoulder joint after an accident. Which of the following muscle tendon will remain intact?",
   "options": [
    "Supraspinatus",
@@ -1445,6 +1506,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000062",
   "q": "A patient presented in emergency with a fall and pain over the left side of arm and back. On examination the medial border of the left scapula is winged out. Which of the following nerves is damaged?",
   "options": [
    "Lateral pectoral",
@@ -1469,6 +1531,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000063",
   "q": "A patient presents with difficulty INITIATING abduction of the arm (first 15 degrees). Which nerve is most likely damaged?",
   "options": [
    "Axillary nerve",
@@ -1493,6 +1556,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000064",
   "q": "A patient with a stab wound receives a laceration of the musculocutaneous nerve. Which of the following conditions is most likely to have occurred?",
   "options": [
    "Lack of sweating on the lateral side of the forearm",
@@ -1517,6 +1581,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000065",
   "q": "A person falls on the outstretched hand with tenderness and pain in the anatomical snuffbox. Which bone is most likely fractured?",
   "options": [
    "Scaphoid",
@@ -1541,6 +1606,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000066",
   "q": "A person has 'waiter's tip' deformity — arm adducted and medially rotated. Which nerve roots are affected?",
   "options": [
    "C7, C8",
@@ -1565,6 +1631,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000067",
   "q": "A person has a problem in climbing and swimming due to weakness of a muscle. It is due to lesion of which nerve?",
   "options": [
    "Subscapular nerve",
@@ -1589,6 +1656,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000068",
   "q": "A person sustains a stab wound to the upper arm and floor of the axilla. Which structure can be damaged in this injury?",
   "options": [
    "Axillary nerve",
@@ -1613,6 +1681,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000069",
   "q": "A person unable to flex and radially deviate (abduct) the wrist due to median nerve injury has paralysis of:",
   "options": [
    "Extensor carpi ulnaris",
@@ -1637,6 +1706,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000070",
   "q": "A person with rickets has bowed legs. Bone histology in rickets shows:",
   "options": [
    "Failure of osteoid calcification (mineralisation)",
@@ -1661,6 +1731,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000071",
   "q": "A rock climber falls on his shoulder, resulting in chipping off of the lesser tubercle of the humerus. Which of the following would most likely have structural and functional damage?",
   "options": [
    "Supraspinatus",
@@ -1685,6 +1756,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000072",
   "q": "A surgeon accidentally ligates the artery that runs with the axillary nerve through the quadrangular space (deep to teres minor, below the shoulder joint). Which artery is compromised?",
   "options": [
    "Axillary artery",
@@ -1709,6 +1781,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000073",
   "q": "A surgeon harvesting the great saphenous vein notes that in the leg/thigh it runs:",
   "options": [
    "With the popliteal vein throughout",
@@ -1733,6 +1806,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000074",
   "q": "After hip dislocation and recovery, a patient cannot extend the thigh at the hip joint. Which muscle is solely responsible for this loss?",
   "options": [
    "Gluteus medius",
@@ -1757,6 +1831,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000075",
   "q": "After pelvic surgery a patient develops a Trendelenburg gait. Which nerve is most likely damaged?",
   "options": [
    "Superior gluteal nerve",
@@ -1781,6 +1856,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000076",
   "q": "After whiplash injury damaging C5 and C6 roots, which movement is lost?",
   "options": [
    "Flexion of forearm",
@@ -1805,6 +1881,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000077",
   "q": "Amelia (complete absence of a limb) is due to abnormality at which stage of limb development?",
   "options": [
    "Formation of the limb bud",
@@ -1829,6 +1906,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000078",
   "q": "An athlete has difficulty with flexion of the knee and extension of the hip. Which muscles are likely paralysed?",
   "options": [
    "Rectus femoris",
@@ -1853,6 +1931,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 7: Back of Thigh"
  },
  {
+  "id": "fmu-000079",
   "q": "An automobile body shop worker has his middle finger crushed while working on a transmission. Which of the following muscles is most likely to retain function?",
   "options": [
    "Flexor digitorum profundus",
@@ -1877,6 +1956,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000080",
   "q": "An elderly woman fractures the greater trochanter of the femur. Which muscle would continue to function normally?",
   "options": [
    "Gluteus medius",
@@ -1901,6 +1981,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000081",
   "q": "Anastomosis around scapula connect subclavian artery to which of the following artery?",
   "options": [
    "1st part of axillary artery",
@@ -1925,6 +2006,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000082",
   "q": "Anastomosis around the scapula connects the subclavian artery with which one of the following arteries?",
   "options": [
    "1st part of axillary",
@@ -1949,6 +2031,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000083",
   "q": "Anterior and posterior wall of Axilla converge and attach to which structure?",
   "options": [
    "Intertubercular Sulcus",
@@ -1973,6 +2056,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000084",
   "q": "Anterior wall of axilla is formed by all of the following EXCEPT:",
   "options": [
    "Pectoralis major",
@@ -1997,6 +2081,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000085",
   "q": "As a result of injury to the ulnar nerve at the wrist:",
   "options": [
    "Marked atrophy of thenar eminence",
@@ -2021,6 +2106,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000086",
   "q": "Axillary artery is divided into three parts by one of the following muscles:",
   "options": [
    "Coracobrachialis",
@@ -2045,6 +2131,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000087",
   "q": "Axillary artery pulsation in the axilla is best felt in:",
   "options": [
    "Upper medial wall",
@@ -2069,6 +2156,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000088",
   "q": "Axillary sheath is derived from which fascia?",
   "options": [
    "Superficial fascia of neck",
@@ -2093,6 +2181,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000089",
   "q": "Bicipital aponeurosis passes obliquely deep to the:",
   "options": [
    "Brachial artery",
@@ -2117,6 +2206,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000090",
   "q": "Cells of the dorsolateral wall of the somite (dermatome) form which structure?",
   "options": [
    "Bones of the vertebrae",
@@ -2141,6 +2231,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000091",
   "q": "Cephalic vein terminates by draining into which one of the following structure?",
   "options": [
    "Basilic",
@@ -2165,6 +2256,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000092",
   "q": "Clavipectoral fascia is pierced by which vein?",
   "options": [
    "Basilic vein",
@@ -2189,6 +2281,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000093",
   "q": "Clawing of the 4th and 5th digits from an ulnar nerve lesion at the wrist is due to paralysis of:",
   "options": [
    "Medial two lumbricals (and interossei)",
@@ -2213,6 +2306,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000094",
   "q": "Damage around the greater trochanter affecting abduction of the hip most likely involves which muscle?",
   "options": [
    "Gluteus medius",
@@ -2237,6 +2331,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000095",
   "q": "Damage to the pectoralis major near its insertion affects which movements?",
   "options": [
    "Adduction and medial rotation of arm",
@@ -2261,6 +2356,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000096",
   "q": "Difficulty in climbing (hip extension) due to gluteus maximus paralysis indicates injury to which nerve?",
   "options": [
    "Inferior gluteal nerve",
@@ -2285,6 +2381,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000097",
   "q": "During axillary surgery the long thoracic nerve is damaged causing winging of the scapula. Which muscle is paralysed?",
   "options": [
    "Pectoralis major",
@@ -2309,6 +2406,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000098",
   "q": "During dissection of the dorsum of the foot, the artery seen between extensor hallucis longus and extensor digitorum longus is the:",
   "options": [
    "Dorsalis pedis artery",
@@ -2333,6 +2431,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000099",
   "q": "During endoscopic repair of a femoral hernia, the surgeon must be careful of injury to which artery crossing near the lacunar ligament?",
   "options": [
    "Accessory obturator artery",
@@ -2357,6 +2456,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 16: Anterior Abdominal Wall"
  },
  {
+  "id": "fmu-000100",
   "q": "During femoral catheterisation behind the inguinal ligament, the femoral artery is the continuation of which artery?",
   "options": [
    "Common iliac artery",
@@ -2381,6 +2481,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000101",
   "q": "During surgery, a structure is found between the supinator and extensor digitorum muscles. Which structure is it?",
   "options": [
    "Anterior interosseous nerve",
@@ -2405,6 +2506,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000102",
   "q": "Felon is an infection of which one of the following?",
   "options": [
    "Pulp space of fingers",
@@ -2429,6 +2531,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000103",
   "q": "Felon is infection of which one of the following space?",
   "options": [
    "Pulp space of fingers",
@@ -2453,6 +2556,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000104",
   "q": "Finger drop without wrist drop is caused by lesion of which nerve?",
   "options": [
    "Radial nerve in the radial groove",
@@ -2477,6 +2581,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000105",
   "q": "Flexion deformity of the ring and little fingers due to thickening/inflammation of the palmar fascia is:",
   "options": [
    "Trigger finger",
@@ -2501,6 +2606,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000106",
   "q": "Flexion of the distal interphalangeal joints (after forearm injury) is produced by which muscle?",
   "options": [
    "Flexor digitorum superficialis",
@@ -2525,6 +2631,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000107",
   "q": "Following a gunshot to the shoulder, a patient is unable to abduct the arm between 0 and 15 degrees, with reduced lateral rotation of the humerus. Which muscle is going to be paralyzed?",
   "options": [
    "Deltoid",
@@ -2549,6 +2656,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000108",
   "q": "Fracture of the hook of hamate damages which nerve?",
   "options": [
    "Ulnar nerve",
@@ -2573,6 +2681,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000109",
   "q": "Fracture of the neck of femur causes avascular necrosis of the femoral head mainly due to loss of supply from which artery?",
   "options": [
    "Inferior gluteal artery",
@@ -2597,6 +2706,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000110",
   "q": "Fracture of the surgical neck of the humerus damages which nerve?",
   "options": [
    "Axillary nerve",
@@ -2621,6 +2731,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000111",
   "q": "Fracture of the sustentaculum tali may affect the tendon passing directly inferior to it, which is:",
   "options": [
    "Tibialis anterior",
@@ -2645,6 +2756,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-000112",
   "q": "Gunshot injury to the lateral side of the upper leg causes inability to dorsiflex the foot. Which fracture is responsible?",
   "options": [
    "Head of fibula",
@@ -2669,6 +2781,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000113",
   "q": "In a distal femoral fracture, the fragment enters the popliteal fossa. Which structure, being deepest in the fossa, is most likely injured?",
   "options": [
    "Tibial nerve",
@@ -2693,6 +2806,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 6: Popliteal Fossa"
  },
  {
+  "id": "fmu-000114",
   "q": "In a supracondylar fracture of the humerus, which artery is likely to be affected?",
   "options": [
    "Radial artery",
@@ -2717,6 +2831,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000115",
   "q": "In congenital hip dislocation, which structure deepens the acetabulum and stabilises the hip joint?",
   "options": [
    "Ligamentum teres",
@@ -2741,6 +2856,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000116",
   "q": "In congenital talipes equinovarus (clubfoot), the foot is typically:",
   "options": [
    "Dorsiflexed and inverted",
@@ -2765,6 +2881,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 31: Female Reproductive Organs"
  },
  {
+  "id": "fmu-000117",
   "q": "In erect posture, the line of gravity falling slightly behind the hip joints is resisted (posture maintained) mainly by which structure?",
   "options": [
    "Ischiofemoral ligament",
@@ -2789,6 +2906,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000118",
   "q": "In hook grip which of the following muscle is in action:",
   "options": [
    "Long flexors of arm",
@@ -2813,6 +2931,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000119",
   "q": "In osteoporosis, the most characteristic histological change on bone biopsy is:",
   "options": [
    "Increased osteoid formation",
@@ -2837,6 +2956,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000120",
   "q": "In the 'unhappy triad' injury of the knee (medial meniscus + medial collateral ligament injured), which other ligament is damaged?",
   "options": [
    "Patellar ligament",
@@ -2861,6 +2981,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000121",
   "q": "In thoracic outlet syndrome, which structures are most likely compressed?",
   "options": [
    "Subclavian artery and vein together",
@@ -2885,6 +3006,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000122",
   "q": "In which gestational week do the upper and lower limb buds rotate in opposite directions?",
   "options": [
    "3rd week",
@@ -2909,6 +3031,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000123",
   "q": "In which position of the arm is the axillary vein most exposed and liable to profuse bleeding when injured?",
   "options": [
    "Adduction",
@@ -2933,6 +3056,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000124",
   "q": "Inability to abduct and adduct the fingers after a deep hand injury indicates damage to which nerve?",
   "options": [
    "Ulnar nerve",
@@ -2957,6 +3081,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000125",
   "q": "Infection of the hand spaces can be transmitted upward into the forearm through which space?",
   "options": [
    "Hypothenar space",
@@ -2981,6 +3106,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000126",
   "q": "Inflammation involving the superior aspect of the patella (suprapatellar region) is most closely related to which structure?",
   "options": [
    "Patellar ligament",
@@ -3005,6 +3131,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000127",
   "q": "Injury to the nerve passing through the quadrangular space causes loss of abduction of the arm. Which nerve is affected?",
   "options": [
    "Axillary nerve",
@@ -3029,6 +3156,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000128",
   "q": "Injury to which nerve results in wrist drop?",
   "options": [
    "Median nerve",
@@ -3053,6 +3181,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000129",
   "q": "Intramuscular injection in the inferomedial quadrant of the gluteal region causing foot drop is due to damage of:",
   "options": [
    "Obturator nerve",
@@ -3077,6 +3206,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000130",
   "q": "Ischaemia from injury to the third part of the axillary artery is compensated by the scapular anastomosis. Which branch is affected/contributes?",
   "options": [
    "Circumflex scapular artery",
@@ -3101,6 +3231,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000131",
   "q": "Ligation/injury of the posterior cord of the brachial plexus in the axilla injures which nerve?",
   "options": [
    "Ulnar nerve",
@@ -3125,6 +3256,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000132",
   "q": "Loss of adductor longus function during sport results in loss of which thigh movement?",
   "options": [
    "Adduction of thigh",
@@ -3149,6 +3281,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 4: Medial Side of Thigh"
  },
  {
+  "id": "fmu-000133",
   "q": "Loss of foot eversion after injury to the lateral compartment of the leg indicates damage to which nerve?",
   "options": [
    "Superficial peroneal (fibular) nerve",
@@ -3173,6 +3306,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000134",
   "q": "Lymphatics accompanying the cephalic vein drain into which axillary lymph node group?",
   "options": [
    "Apical group",
@@ -3197,6 +3331,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000135",
   "q": "Most smooth muscle and cardiac muscle fibres are derived from which germ layer region?",
   "options": [
    "Neural crest",
@@ -3221,6 +3356,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000136",
   "q": "Multinucleated giant cells in Howship's lacunae on microscopic examination of bone have which function?",
   "options": [
    "Collagen synthesis",
@@ -3245,6 +3381,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000137",
   "q": "Myoblasts of the epimere (epaxial myotome) form which muscles?",
   "options": [
    "Extensor muscles of the vertebral column",
@@ -3269,6 +3406,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000138",
   "q": "Numbness over the lateral palm and lateral three and a half fingers from compression under the flexor retinaculum indicates damage to:",
   "options": [
    "Ulnar nerve",
@@ -3293,6 +3431,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000139",
   "q": "Paralysis of abduction and extension of the thumb and index finger with NO sensory loss, with weakness on the posterolateral forearm, indicates lesion of which nerve?",
   "options": [
    "Superficial branch of radial nerve",
@@ -3317,6 +3456,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000140",
   "q": "Pott's fracture (fibular fracture with avulsion of medial malleolus) is caused by which forceful movement?",
   "options": [
    "Dorsiflexion",
@@ -3341,6 +3481,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000141",
   "q": "Pronator syndrome is due to compression of one of the following nerves between the heads of pronator teres:",
   "options": [
    "Anterior interosseous",
@@ -3365,6 +3506,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000142",
   "q": "Sensory loss over the lateral palmar surface of the hand with inability to flex the index finger indicates damage to which nerve?",
   "options": [
    "Axillary nerve",
@@ -3389,6 +3531,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000143",
   "q": "Spina bifida occulta is due to a defect in which embryological structure?",
   "options": [
    "Neural (vertebral) arches",
@@ -3413,6 +3556,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000144",
   "q": "Spindle-shaped cells with a single central nucleus and no striations are characteristic of:",
   "options": [
    "Smooth muscle",
@@ -3435,6 +3579,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000145",
   "q": "Structure crossing superficial to the flexor retinaculum is:",
   "options": [
    "Median nerve",
@@ -3459,6 +3604,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000146",
   "q": "Suprascapular nerve is a branch from the:",
   "options": [
    "Roots of brachial plexus",
@@ -3483,6 +3629,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000147",
   "q": "Tenderness over the lateral epicondyle from repetitive wrist extension is called:",
   "options": [
    "Nursemaid's elbow",
@@ -3507,6 +3654,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000148",
   "q": "The anatomical snuff box is bounded laterally by tendons of abductor pollicis longus and extensor pollicis brevis and medially by:",
   "options": [
    "Abductor pollicis brevis",
@@ -3531,6 +3679,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000149",
   "q": "The back of the medial epicondyle is related to which of the following nerves?",
   "options": [
    "Radial nerve",
@@ -3555,6 +3704,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000150",
   "q": "The bicipital groove of the humerus lodges:",
   "options": [
    "Axillary artery",
@@ -3579,6 +3729,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000151",
   "q": "The cephalic vein passes through the deltopectoral groove and drains into which vein?",
   "options": [
    "Axillary vein",
@@ -3603,6 +3754,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000152",
   "q": "The clavipectoral (deep pectoral) fascia is pierced by which of the following?",
   "options": [
    "It invests the subclavius muscle only",
@@ -3627,6 +3779,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000153",
   "q": "The cubital fossa is bounded laterally by:",
   "options": [
    "Pronator quadratus",
@@ -3651,6 +3804,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000154",
   "q": "The deepest structure in the popliteal fossa is the:",
   "options": [
    "Tibial nerve",
@@ -3675,6 +3829,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 6: Popliteal Fossa"
  },
  {
+  "id": "fmu-000155",
   "q": "The deltopectoral groove contains:",
   "options": [
    "Lateral thoracic artery",
@@ -3699,6 +3854,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000156",
   "q": "The dorsal scapular nerve mainly supplies which muscles?",
   "options": [
    "Rhomboids and levator scapulae",
@@ -3723,6 +3879,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000157",
   "q": "The flexor retinaculum (roof of carpal tunnel) is attached radially to which carpal bones?",
   "options": [
    "Scaphoid and trapezoid",
@@ -3747,6 +3904,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000158",
   "q": "The glenoid cavity articulates with the head of the humerus by which one of the following articulations?",
   "options": [
    "Fibrous",
@@ -3771,6 +3929,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000159",
   "q": "The lateral boundary of the femoral triangle is formed by:",
   "options": [
    "Sartorius",
@@ -3795,6 +3954,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000160",
   "q": "The lateral cord of the brachial plexus is formed by:",
   "options": [
    "Anterior divisions of upper and middle trunks",
@@ -3819,6 +3979,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000161",
   "q": "The lateral plantar nerve supplies which muscle of the great toe responsible for its adduction?",
   "options": [
    "Abductor hallucis",
@@ -3842,6 +4003,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-000162",
   "q": "The most common site of fracture of the clavicle is:",
   "options": [
    "Medial end",
@@ -3866,6 +4028,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000163",
   "q": "The musculocutaneous nerve pierces which muscle of the arm?",
   "options": [
    "Biceps brachii",
@@ -3890,6 +4053,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000164",
   "q": "The nerve supplying skin of the first interdigital cleft (between great and second toes) is the:",
   "options": [
    "Sural nerve",
@@ -3914,6 +4078,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000165",
   "q": "The nerve that pierces the coracobrachialis muscle is:",
   "options": [
    "Axillary",
@@ -3938,6 +4103,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000166",
   "q": "The obturator nerve and the tibial portion of the sciatic nerve are transected. Which muscle is completely paralysed (dual supply lost)?",
   "options": [
    "Adductor magnus",
@@ -3962,6 +4128,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000167",
   "q": "The palmar cutaneous branch of the median nerve supplies which area of the hand?",
   "options": [
    "Centre of palm",
@@ -3986,6 +4153,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000168",
   "q": "The sesamoid bones under the first metatarsal head develop within the tendon of which muscle?",
   "options": [
    "Adductor hallucis",
@@ -4010,6 +4178,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000169",
   "q": "The structures passing through the lower triangular space (triangular interval) in the scapular region include the following:",
   "options": [
    "Axillary nerve and posterior circumflex humeral vessels",
@@ -4034,6 +4203,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000170",
   "q": "The superficial vein most commonly used for venepuncture in the cubital fossa is the:",
   "options": [
    "Subclavian vein",
@@ -4058,6 +4228,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000171",
   "q": "The surgical neck of humerus is related to which one of the following nerves?",
   "options": [
    "Radial",
@@ -4082,6 +4253,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000172",
   "q": "The thoracoacromial artery is a branch of which one of the following arteries?",
   "options": [
    "Subclavian artery",
@@ -4106,6 +4278,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000173",
   "q": "The transverse arch of the foot is maintained mainly by the tendon of which muscle?",
   "options": [
    "Tibialis anterior",
@@ -4130,6 +4303,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 13: Arches of Foot"
  },
  {
+  "id": "fmu-000174",
   "q": "The victim of an automobile accident has a destructive injury of the proximal row of carpal bones. Which of the following bones is most likely damaged?",
   "options": [
    "Capitate",
@@ -4154,6 +4328,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000175",
   "q": "This nerve is subject to injury as a result of fractures at the mid-shaft of the humerus:",
   "options": [
    "Axillary",
@@ -4178,6 +4353,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000176",
   "q": "Tingling between the first and second toes after wearing tight shoes is due to compression of which nerve?",
   "options": [
    "Common peroneal nerve",
@@ -4202,6 +4378,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000177",
   "q": "Waddling gait results from which condition?",
   "options": [
    "Bilateral paralysis of gluteus medius and minimus",
@@ -4226,6 +4403,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000178",
   "q": "What type of synovial joint is the shoulder (glenohumeral) joint?",
   "options": [
    "Hinge joint",
@@ -4250,6 +4428,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-000179",
   "q": "When palpating the brachial artery in the cubital fossa, what is the most medial structure to it?",
   "options": [
    "Median nerve",
@@ -4274,6 +4453,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000180",
   "q": "Which artery accompanies the radial nerve in the radial (spiral) groove of the humerus?",
   "options": [
    "Profunda brachii artery",
@@ -4298,6 +4478,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000181",
   "q": "Which artery accompanies the radial nerve into the posterior compartment of the arm?",
   "options": [
    "Anterior circumflex humeral",
@@ -4322,6 +4503,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000182",
   "q": "Which artery passes behind the medial malleolus under the flexor retinaculum into the foot?",
   "options": [
    "Anterior tibial artery",
@@ -4346,6 +4528,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000183",
   "q": "Which is the most commonly fractured bone of the lower limb?",
   "options": [
    "Femur",
@@ -4370,6 +4553,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000184",
   "q": "Which is the most commonly fractured long bone of the upper limb?",
   "options": [
    "Humerus",
@@ -4394,6 +4578,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000185",
   "q": "Which ligament primarily prevents hyperextension of the hip joint?",
   "options": [
    "Pubofemoral ligament",
@@ -4418,6 +4603,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000186",
   "q": "Which ligament provides major support to the medial longitudinal arch of the foot?",
   "options": [
    "Long plantar ligament",
@@ -4442,6 +4628,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-000187",
   "q": "Which muscle group is responsible for maintaining knee extension in the standing posture?",
   "options": [
    "Biceps femoris",
@@ -4466,6 +4653,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-000188",
   "q": "Which muscle is inserted into the lesser trochanter of the femur?",
   "options": [
    "Gluteus maximus",
@@ -4490,6 +4678,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000189",
   "q": "Which muscle is responsible for abduction of the arm from 15 to 90 degrees?",
   "options": [
    "Deltoid",
@@ -4514,6 +4703,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000190",
   "q": "Which muscle performs BOTH abduction and medial rotation of the thigh (and flexes the hip)?",
   "options": [
    "Gluteus maximus",
@@ -4538,6 +4728,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 4: Medial Side of Thigh"
  },
  {
+  "id": "fmu-000191",
   "q": "Which muscle unlocks the knee joint to initiate flexion from the extended position?",
   "options": [
    "Popliteus",
@@ -4562,6 +4753,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000192",
   "q": "Which nerve is affected in cubital tunnel syndrome?",
   "options": [
    "Radial nerve",
@@ -4586,6 +4778,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000193",
   "q": "Which nerve passes behind the medial epicondyle of the humerus?",
   "options": [
    "Median nerve",
@@ -4610,6 +4803,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000194",
   "q": "Which nerve passes superior to piriformis through the greater sciatic foramen?",
   "options": [
    "Inferior gluteal nerve",
@@ -4634,6 +4828,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-000195",
   "q": "Which nerve passes through the quadrangular space?",
   "options": [
    "Axillary nerve",
@@ -4658,6 +4853,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000196",
   "q": "Which of the following muscles takes origin from the clavicle?",
   "options": [
    "Subclavius",
@@ -4682,6 +4878,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-000197",
   "q": "Which one of the following is a branch of the second part of the axillary artery?",
   "options": [
    "Lateral thoracic artery",
@@ -4705,6 +4902,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000198",
   "q": "Which one of the following is a feature of Klumpke's paralysis?",
   "options": [
    "Winging of scapula",
@@ -4729,6 +4927,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-000199",
   "q": "Which one of the following is the type of 1st carpometacarpal joint?",
   "options": [
    "Saddle",
@@ -4753,6 +4952,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-000200",
   "q": "Which one of the following movements is brought about by the clavicular part of deltoid?",
   "options": [
    "Lateral rotation",
@@ -4777,6 +4977,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000201",
   "q": "Which process of the scapula articulates with the clavicle?",
   "options": [
    "Acromion process",
@@ -4801,6 +5002,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000202",
   "q": "Which statement about muscle development is TRUE: muscles of the tongue are derived from?",
   "options": [
    "First pharyngeal arch mesoderm",
@@ -4825,6 +5027,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000203",
   "q": "Which structure in compact bone is responsible for longitudinal transport of nutrients and waste?",
   "options": [
    "Canaliculi",
@@ -4849,6 +5052,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000204",
   "q": "Which structure lies MEDIAL to the brachial artery in the cubital fossa?",
   "options": [
    "Radial nerve",
@@ -4873,6 +5077,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-000205",
   "q": "Which structure passes SUPERFICIAL to the flexor retinaculum?",
   "options": [
    "Median nerve",
@@ -4897,6 +5102,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-000206",
   "q": "Which type of cartilage is NOT covered by perichondrium?",
   "options": [
    "Hyaline cartilage",
@@ -4920,6 +5126,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000207",
   "q": "Which type of lamella is present within an osteon?",
   "options": [
    "Trabecular lamellae",
@@ -4944,6 +5151,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000208",
   "q": "Whole movement of abduction of the arm is lost. This indicates injury to which combination?",
   "options": [
    "Upper trunk + posterior cord",
@@ -4968,6 +5176,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-000209",
   "q": "With forceful inversion sprain of the ankle, which ligament is most commonly injured?",
   "options": [
    "Calcaneofibular ligament",
@@ -4992,6 +5201,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-000210",
   "q": "A 37-year-old patient with palpitations was examined by her physician, and one of the diagnostic records included a posterior-anterior chest radiograph. Which of the sternocostal surfaces of the heart is seen on the radiograph?",
   "options": [
    "Left atrium",
@@ -5016,6 +5226,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000211",
   "q": "A 70 year old man presents with cardiac effusion in his pericardial cavity. For aspiration the needle should be injected through which intercostal space during pericardiocentesis?",
   "options": [
    "Right 3rd intercostal space",
@@ -5040,6 +5251,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000212",
   "q": "A 78 year old man had a tumour lodged in his posterior mediastinum. Doctors were worried on how to remove it. Which of the following structures do you think are the most damaged?",
   "options": [
    "Arch of azygous vein",
@@ -5062,6 +5274,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-000213",
   "q": "A cancer of the posterior mediastinum is most likely to damage which structure?",
   "options": [
    "Trachea",
@@ -5085,6 +5298,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-000214",
   "q": "A medical student is unable to find the apex of the heart. Which part of the heart is normally found at the apex?",
   "options": [
    "Right atrium",
@@ -5107,6 +5321,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000215",
   "q": "A peanut inhaled by a patient is most likely to lodge in the:",
   "options": [
    "Left lower lobar bronchus",
@@ -5131,6 +5346,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000216",
   "q": "A postmortem was performed on a person who died suddenly in a cardiac anomaly. Ischemic death of heart tissue is suspected. What is the prominent feature showing the ischemia of the tissue?",
   "options": [
    "Thrombosis of coronary artery",
@@ -5153,6 +5369,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000217",
   "q": "A surgeon removed the middle (right) lung lobe of a patient following lung cancer. Which bronchopulmonary segments were cancerous?",
   "options": [
    "Medial and lateral",
@@ -5177,6 +5394,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000218",
   "q": "A vessel with a large lumen, thin wall and valves is a:",
   "options": [
    "Artery",
@@ -5201,6 +5419,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000219",
   "q": "An 83-year-old man has normal coronary circulation but has thrombosis of the left circumflex artery. Which part of the heart will suffer ischemia as a result of this thrombotic occlusion?",
   "options": [
    "Anterior part of right ventricle",
@@ -5225,6 +5444,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000220",
   "q": "An infant gags and chokes after swallowing milk, with excessive saliva and air in the stomach. The most likely diagnosis is:",
   "options": [
    "Pyloric stenosis",
@@ -5249,6 +5469,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000221",
   "q": "Continuous capillaries differ from fenestrated capillaries by having",
   "options": [
    "Gaps between endothelial cells",
@@ -5273,6 +5494,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000222",
   "q": "Crista Terminalis marks the junction between?",
   "options": [
    "Smooth and rough part of right atrium",
@@ -5295,6 +5517,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000223",
   "q": "CT scan showed a tumor in the superior part of the root of the right lung. Which vein is most likely blocked?",
   "options": [
    "Arch of azygos vein",
@@ -5317,6 +5540,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000224",
   "q": "Cuboidal cells with lamellar bodies seen in alveoli function in:",
   "options": [
    "Formation of the blood-air barrier",
@@ -5341,6 +5565,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000225",
   "q": "Damage to which type of cell affects the mucociliary clearance mechanism?",
   "options": [
    "Goblet cells",
@@ -5365,6 +5590,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000226",
   "q": "Diaphragm receives motor supply from:",
   "options": [
    "Intercostal nerve",
@@ -5389,6 +5615,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 26: Diaphragm"
  },
  {
+  "id": "fmu-000227",
   "q": "Double inferior vena cava is formed by persistence of the:",
   "options": [
    "Common cardinal vein",
@@ -5413,6 +5640,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000228",
   "q": "During cardiac looping, the ventral part of the heart tube moves:",
   "options": [
    "Ventromedial and to the right",
@@ -5436,6 +5664,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000229",
   "q": "If a 1st year MBBS student observes Clara cells in a histology slide which type of bronchiole it is?",
   "options": [
    "Primary bronchiole",
@@ -5460,6 +5689,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000230",
   "q": "In a right-dominant heart, the posterior interventricular artery is a branch of:",
   "options": [
    "Left coronary artery",
@@ -5484,6 +5714,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000231",
   "q": "In newborn respiratory distress syndrome, the cells responsible for surfactant production are:",
   "options": [
    "Alveolar macrophages",
@@ -5508,6 +5739,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000232",
   "q": "It stated that Type 2 pneumocytes are responsible for:",
   "options": [
    "Gas exchange",
@@ -5532,6 +5764,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000233",
   "q": "Ligamentum arteriosum connects:",
   "options": [
    "Aortic arch to pulmonary trunk",
@@ -5556,6 +5789,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000234",
   "q": "On histology a vessel shows a thick tunica media with a prominent elastic lamina. It is most likely a:",
   "options": [
    "Elastic artery",
@@ -5580,6 +5814,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000235",
   "q": "Pain of aortic dissection in the thoracic region is typically referred to:",
   "options": [
    "Left upper limb",
@@ -5604,6 +5839,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-000236",
   "q": "Parasympathetic supply to the lungs is carried by which nerve?",
   "options": [
    "Vagus nerve",
@@ -5627,6 +5863,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000237",
   "q": "Pericardiocentesis through the 5th/6th intercostal space is planned mainly to avoid injury to the:",
   "options": [
    "Coronary vessels",
@@ -5651,6 +5888,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000238",
   "q": "Smooth muscle, cartilage and connective tissue of the principal bronchi are derived from:",
   "options": [
    "Neuroectoderm",
@@ -5675,6 +5913,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000239",
   "q": "Terminal sacs analogous to alveoli are well established by which week of gestation?",
   "options": [
    "30th",
@@ -5699,6 +5938,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000240",
   "q": "The bundle of His originates from which structure?",
   "options": [
    "SA node",
@@ -5722,6 +5962,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000241",
   "q": "The central part of the parietal diaphragmatic pleura is supplied by which nerve?",
   "options": [
    "Intercostal nerve",
@@ -5746,6 +5987,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-000242",
   "q": "The great cardiac vein is accompanied by which artery?",
   "options": [
    "Anterior interventricular artery",
@@ -5769,6 +6011,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000243",
   "q": "The large opening between the free edge of the septum primum and the endocardial cushions is called:",
   "options": [
    "Foramen ovale",
@@ -5793,6 +6036,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000244",
   "q": "The layer of vessel responsible for vasodilation and vasoconstriction is:",
   "options": [
    "Tunica intima",
@@ -5816,6 +6060,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000245",
   "q": "The lumen of the trachea does not collapse when there is no airflow because of the:",
   "options": [
    "C-shaped hyaline cartilages",
@@ -5839,6 +6084,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000246",
   "q": "The oesophageal opening of the diaphragm transmits the:",
   "options": [
    "Azygos vein",
@@ -5863,6 +6109,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-000247",
   "q": "The posterior interventricular artery supplies which structure?",
   "options": [
    "AV node",
@@ -5887,6 +6134,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000248",
   "q": "The reflection of serous pericardium around pulmonary veins and vena cavae forms:",
   "options": [
    "Transverse sinus",
@@ -5911,6 +6159,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000249",
   "q": "The sinoatrial (SA) node is most commonly supplied by which artery?",
   "options": [
    "Circumflex artery",
@@ -5933,6 +6182,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000250",
   "q": "The thoracic outlet (superior thoracic aperture) is at the level of:",
   "options": [
    "T5",
@@ -5955,6 +6205,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-000251",
   "q": "The transverse pericardial sinus separates which parts of the heart?",
   "options": [
    "Right atrium and right ventricle",
@@ -5977,6 +6228,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000252",
   "q": "The xiphoid process lies at the level of which vertebra?",
   "options": [
    "T8",
@@ -5999,6 +6251,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-000253",
   "q": "Tracheobronchial nodes press upon which nerve?",
   "options": [
    "Left recurrent laryngeal nerve",
@@ -6022,6 +6275,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-000254",
   "q": "Under light microscope examination, prominent internal elastic lamina and circular smooth muscle are found in:",
   "options": [
    "Vein",
@@ -6046,6 +6300,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000255",
   "q": "Vitelline veins develop in which part of the embryo?",
   "options": [
    "Yolk sac",
@@ -6068,6 +6323,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000256",
   "q": "When the apical segment of R lung grows superiorly, medial to the arch of Azygous vein, it will produce:",
   "options": [
    "Accessory lung",
@@ -6092,6 +6348,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000257",
   "q": "Which one of the following is involved in lengthening of the outflow tract?",
   "options": [
    "Epiblast",
@@ -6116,6 +6373,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000258",
   "q": "\"Euchromatin\" and \"heterochromatin\" represent different states of DNA organization. Which feature is characteristic of euchromatin compared to heterochromatin?",
   "options": [
    "It is highly condensed and transcriptionally inactive.",
@@ -6138,6 +6396,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000259",
   "q": "A \"suicide inhibitor\" is a type of irreversible inhibitor that:",
   "options": [
    "Binds noncovalently to the allosteric site.",
@@ -6160,6 +6419,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000260",
   "q": "A 12-year-old child exhibits signs of accelerated aging and severe atherosclerosis. Genetic testing confirms a mutation in the LMNA gene leading to an unstable nuclear envelope. Which abnormal protein is accumulating in this child's cells?",
   "options": [
    "Phytanoyl-CoA hydroxylase",
@@ -6182,6 +6442,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000261",
   "q": "A 15-year-old patient presents with jerking muscle spasms and a biopsy shows \"ragged red fibers\" in skeletal muscle. This disorder is most likely caused by a mutation in which specific RNA species?",
   "options": [
    "Messenger RNA (mRNA)",
@@ -6204,6 +6465,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000262",
   "q": "A 2-year-old child presents with a severe \"whooping\" cough. The bacterial toxin inactivates the Gi protein in respiratory cells. Which enzyme's activity is inappropriately high as a result?",
   "options": [
    "Phospholipase C",
@@ -6226,6 +6488,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000263",
   "q": "A 22-year-old with joint hypermobility, thin translucent skin and recurrent vascular ruptures has a mutation affecting proline hydroxylation in collagen. Which step is most directly impaired?",
   "options": [
    "Cross-linking of lysine by lysyl oxidase",
@@ -6248,6 +6511,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000264",
   "q": "A 24-year-old female is prescribed an antibiotic that specifically targets ribosomes located free in the cytoplasm of a bacterial pathogen. Which characteristic of this pathogen's cellular structure distinguishes it from the patient’s own eukaryotic cells?",
   "options": [
    "Presence of mitochondria",
@@ -6270,6 +6534,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000265",
   "q": "A 25-year-old female with sickle cell anemia is treated with hydroxyurea. In addition to its effects on gene expression, this drug acts as an inhibitor of which enzyme?",
   "options": [
    "Dihydrofolate reductase",
@@ -6292,6 +6557,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000266",
   "q": "A 28-year-old female with hemolytic anemia is found to have a deficiency in glycosyl phosphatidylinositol (GPI) anchor synthesis. This leads to the loss of surface proteins on her red blood cells. What is the role of this anchor?",
   "options": [
    "To block ion channels",
@@ -6314,6 +6580,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000267",
   "q": "A 3-day-old neonate on phototherapy for physiological jaundice becomes irritable and feeds poorly; a light-sensitive vitamin is deficient. Which vitamin?",
   "options": [
    "Thiamine, B1",
@@ -6336,6 +6603,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000268",
   "q": "A 3-year-old boy presents with skeletal abnormalities, coarse facial features, and severe psychomotor impairment. Lab tests show highly elevated levels of lysosomal enzymes in the plasma. Which biochemical process is most likely deficient in this patient?",
   "options": [
    "Protein synthesis",
@@ -6358,6 +6626,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000269",
   "q": "A 30-year-old female presents with a butterfly rash and joint pain. Laboratory tests detect antibodies against small nuclear ribonucleoprotein particles (snRNPs). What is the primary function of these particles?",
   "options": [
    "Adding the 3′ poly-A tail",
@@ -6380,6 +6649,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000270",
   "q": "A 30-year-old male presents with night blindness, cerebellar ataxia, and scaly skin. Biochemical analysis reveals a massive accumulation of phytanic acid in his blood. Which organelle is primarily affected in this disorder?",
   "options": [
    "Lysosome",
@@ -6402,6 +6672,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000271",
   "q": "A 30-year-old male with night blindness and ataxia presents with ichthyosis. Laboratory analysis reveals a defect in alpha-oxidation. Which specific structural feature of the accumulating metabolite prevents normal beta-oxidation?",
   "options": [
    "Presence of a methyl group on the alpha carbon",
@@ -6424,6 +6695,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000272",
   "q": "A 30-year-old traveler develops severe watery diarrhea. The causative toxin inhibits the GTPase activity of the Gs-alpha subunit in intestinal cells. Which intracellular messenger is most likely elevated?",
   "options": [
    "Diacylglycerol (DAG)",
@@ -6446,6 +6718,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000273",
   "q": "A 4-year-old boy presents in the OPD with coarse facial features, skeletal abnormalities, and mental retardation. Hematological results show large amounts of lysosomal enzymes in the blood and urine. What is the most likely diagnosis?",
   "options": [
    "Hunter syndrome",
@@ -6468,6 +6741,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000274",
   "q": "A 45-year-old farmer has chronic diarrhea, hyperpigmented scaly rash over sun-exposed areas and memory disturbances. This is most consistent with deficiency of:",
   "options": [
    "Ascorbic acid (Vitamin C)",
@@ -6490,6 +6764,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000275",
   "q": "A 45-year-old male with diabetes receives an insulin injection. This hormone travels through the bloodstream to act on distant muscle and adipose tissues. This mode of signaling is best described as:",
   "options": [
    "Autocrine signaling",
@@ -6512,6 +6787,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000276",
   "q": "A 50-year-old male is fasting with elevated glucagon. Glucagon binds hepatic receptors, activating Protein Kinase A. Which amino acid residues of target enzymes are typically phosphorylated?",
   "options": [
    "Leucine and Valine",
@@ -6534,6 +6810,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000277",
   "q": "A 50-year-old male with chronic liver disease undergoes a biopsy. Histological analysis shows damage to the functional units organized from collections of hepatocytes. Which level of biological organization is formed by these specialized cells?",
   "options": [
    "Organelle",
@@ -6556,6 +6833,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000278",
   "q": "A 55-year-old female is prescribed a medication that binds to hormone receptors spanning the entire breadth of the plasma membrane. These specific membrane components are known as:",
   "options": [
    "Peripheral proteins",
@@ -6578,6 +6856,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000279",
   "q": "A 55-year-old with crushing chest pain shows a rise in the CK dimer of B and M subunits. Why is CK-MB a marker of myocardial damage?",
   "options": [
    "It is the only enzyme that phosphorylates creatine",
@@ -6600,6 +6879,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000280",
   "q": "A 55-year-old woman with community-acquired pneumonia is prescribed erythromycin. How does erythromycin inhibit bacterial spread?",
   "options": [
    "Resembles aminoacyl-tRNA and accepts peptide from the P site",
@@ -6622,6 +6902,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000281",
   "q": "A 60-year-old male presents with severe chest pain starting 2 hours ago and radiates to the left shoulder. ECG revealed an attack of MI. Which of the following is the most likely lab finding to confirm the MI:",
   "options": [
    "Elevated CPK-BB",
@@ -6644,6 +6925,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000282",
   "q": "A 60-year-old male with colon cancer receives 5-fluorouracil, a drug that is metabolically converted to a suicide inhibitor of thymidylate synthase. Which nucleotide product is directly inhibited?",
   "options": [
    "dAMP",
@@ -6666,6 +6948,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000283",
   "q": "A 62-year-old man with colorectal carcinoma is prescribed 5-fluorouracil. 5-Fluorouracil interferes with incorporation of which base into DNA?",
   "options": [
    "Adenine",
@@ -6688,6 +6971,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000284",
   "q": "A 7-month-old infant has multiple fractures since early infancy with thin bones and cortices, no abuse history. The most likely defect is in:",
   "options": [
    "Type I collagen",
@@ -6710,6 +6994,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000285",
   "q": "A 7-year-old from a mountainous region has short stature, delayed teeth, coarse facies, poor school performance and low thyroxine. These relate to iodine's role in:",
   "options": [
    "Facilitating calcium absorption via calcitriol",
@@ -6732,6 +7017,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000286",
   "q": "A cancer patient is treated with Dactinomycin (Actinomycin D). The drug exerts its cytotoxic effect by intercalating into which specific structural feature of the DNA double helix?",
   "options": [
    "Major groove",
@@ -6754,6 +7040,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000287",
   "q": "A cell is observed undergoing division via a process usually described as fission. This observation, combined with the absence of a cytoskeleton, identifies the cell as:",
   "options": [
    "Multicellular",
@@ -6776,6 +7063,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000288",
   "q": "A child is diagnosed with I-cell disease, a rare inherited disorder that the physician explains affects multiple organ systems throughout the body. In the hierarchy of biological organization, what level is represented by these integrated groups of organs?",
   "options": [
    "Cell",
@@ -6798,6 +7086,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000289",
   "q": "A child with a suspected mitochondrial disorder has their DNA analyzed. Unlike the linear DNA in the nucleus, the DNA found in this patient's mitochondria is:",
   "options": [
    "Single-stranded linear",
@@ -6820,6 +7109,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000290",
   "q": "A child with Hutchinson-Gilford syndrome exhibits accelerated aging due to nuclear instability. This instability is caused by the failure of which process during Lamin A maturation?",
   "options": [
    "Phosphorylation by nuclear kinases",
@@ -6842,6 +7132,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000291",
   "q": "A child with von Gierke disease cannot maintain fasting glucose due to glucose-6-phosphatase deficiency. This enzyme is essential because it:",
   "options": [
    "Cleaves alpha(1-4) bonds in glycogen",
@@ -6864,6 +7155,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000292",
   "q": "A clinician compares a large, multicellular eukaryotic parasite to a smaller, unicellular prokaryotic bacterium isolated from a patient. Which feature would be uniquely present in the parasite's cells but absent in the bacterial cells?",
   "options": [
    "Rigid cell wall",
@@ -6886,6 +7178,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000293",
   "q": "A clinician explains to a patient that cardiac cells coordinate their contractions by allowing the direct flow of ions between the cytoplasms of adjacent cells. Which structure mediates this communication?",
   "options": [
    "Tight junctions",
@@ -6908,6 +7201,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000294",
   "q": "A clinician explains to a patient that their DNA is stabilized by base pairing and the stacking of hydrophobic bases inside the molecule. Stacking primarily serves to:",
   "options": [
    "Increase water interaction",
@@ -6930,6 +7224,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000295",
   "q": "A competitive inhibitor has what effect on the kinetic parameters of an enzyme-catalyzed reaction?",
   "options": [
    "Increases Vmax and increases Km",
@@ -6952,6 +7247,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000296",
   "q": "A DNA molecule in which both strands have radioactive thymidine is permitted to replicate in environment that contains non-radioactive thymidine. What is the right number of DNA molecules which possess some radioactive thymidine post three duplications?",
   "options": [
    "Four such molecules",
@@ -6974,6 +7270,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000297",
   "q": "A DNA solution is heated until it denatures. When the solution is cooled, the complementary strands reform a double helix. This is called:",
   "options": [
    "Transcription",
@@ -6996,6 +7293,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000298",
   "q": "A fetus is identified with a mutation in the AAUAAA consensus sequence near the 3′ end of a specific gene. Which process in the maturation of the patient’s messenger RNA will be most directly affected?",
   "options": [
    "Splicing of the first intron",
@@ -7018,6 +7316,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000299",
   "q": "A forensic DNA sample from a patient is analyzed for base composition. If the sample contains 20% Adenine, what is the expected percentage of Cytosine in this double-stranded DNA?",
   "options": [
    "20%",
@@ -7040,6 +7339,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000300",
   "q": "A fundamental distinction between purine and pyrimidine biosynthesis is the timing of attachment to PRPP. How is the pyrimidine ring initially processed?",
   "options": [
    "Built atom-by-atom directly on PRPP",
@@ -7062,6 +7362,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000301",
   "q": "A heterotrimeric G-protein is composed of which specific subunits?",
   "options": [
    "Alpha, beta, and delta",
@@ -7084,6 +7385,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000302",
   "q": "A laboratory assay of a patient's plasma shows extremely high levels of beta-glucuronidase and other acid hydrolases. This finding is most diagnostic for:",
   "options": [
    "Parkinsonism",
@@ -7106,6 +7408,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000303",
   "q": "A laboratory technician distinguishes a patient's RNA sample from a DNA sample by its susceptibility to alkaline hydrolysis. This chemical property of RNA is due to the presence of which functional group?",
   "options": [
    "5′-phosphate",
@@ -7128,6 +7431,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000304",
   "q": "A laboratory technician examines a sample from a patient's abscess and identifies a microorganism where RNA and protein synthesis occur in the same compartment. Which type of cell is the technician most likely observing?",
   "options": [
    "Fungal cell",
@@ -7150,6 +7454,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000305",
   "q": "A laboratory technician is calculating the melting temperature (Tm) of DNA isolated from a patient's blood sample. They observe that regions rich in Guanine and Cytosine require more heat to denature because these bases are joined by how many hydrogen bonds?",
   "options": [
    "One",
@@ -7172,6 +7477,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000306",
   "q": "A male patient is diagnosed with Lesch-Nyhan syndrome, leading to an overproduction of double-ringed purine bases. During the de novo synthesis of these purines, which amino acid provides the C4, C5, and N7 atoms to the heterocyclic skeleton?",
   "options": [
    "Aspartate",
@@ -7194,6 +7500,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000307",
   "q": "A man with loose teeth and bleeding gums has failure of prolyl hydroxylase. Vitamin C's role classifies it as:",
   "options": [
    "A prosthetic group",
@@ -7216,6 +7523,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000308",
   "q": "A medical student examines a space-filling model of the DNA double helix typically found in a patient's chromosomes. This right-handed helix with 10 base pairs per turn is the:",
   "options": [
    "A-form",
@@ -7238,6 +7546,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000309",
   "q": "A medical student is asked to identify the location of the hydrophilic deoxyribose-phosphate backbone in a patient's DNA model. It is positioned on the:",
   "options": [
    "Interior of molecule",
@@ -7260,6 +7569,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000310",
   "q": "A methotrexate-resistant tumor shows increased dihydrofolate reductase amount. This is an example of:",
   "options": [
    "Covalent modification by phosphorylation",
@@ -7282,6 +7592,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000311",
   "q": "A modified base, dihydrouridine, is often found in tRNA at:",
   "options": [
    "Acceptor arm",
@@ -7304,6 +7615,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000312",
   "q": "A mutation in the LMNA gene at position 1824 results in the production of progerin. This mutant protein remains anchored to which specific cellular component?",
   "options": [
    "Outer mitochondrial membrane",
@@ -7326,6 +7638,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000313",
   "q": "A mutation that alters the invariant GU or AG sequences at the ends of an intron is most likely to interfere with which process?",
   "options": [
    "Transcription initiation",
@@ -7348,6 +7661,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000314",
   "q": "A particular enzyme requires pyridoxal phosphate (derived from Vitamin B6) for its activity. In this context, pyridoxal phosphate is a:",
   "options": [
    "Metal cofactor",
@@ -7370,6 +7684,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000315",
   "q": "A patient has a mutation in a DNA region containing alternating purine and pyrimidine sequences. This region can adopt a left-handed helical structure with a zigzag backbone called:",
   "options": [
    "A-form",
@@ -7392,6 +7707,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000316",
   "q": "A patient is administered a drug that acts as an agonist for alpha-1 adrenergic receptors. This leads to the activation of Phospholipase C and the cleavage of PIP₂. Which product triggers the release of sequestered calcium?",
   "options": [
    "Diacylglycerol (DAG)",
@@ -7414,6 +7730,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000317",
   "q": "A patient is pale yellow came to doctor. Examination is increased bilirubin, increased conjugated bilirubin and increased alkaline phosphatase, but urine has bilirubin with negative urobilin. He has which type of jaundice",
   "options": [
    "sickle cell anaemia",
@@ -7436,6 +7753,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000318",
   "q": "A patient is treated with a nucleoside analog that interferes with DNA synthesis. In the patient's normal cells, the pentose sugar found in DNA molecules is chemically distinguished from the sugar in RNA by the absence of a hydroxyl group at which carbon position?",
   "options": [
    "Carbon 1'",
@@ -7458,6 +7776,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000319",
   "q": "A patient is undergoing genetic screening for a hereditary condition. The technician observes that the two strands of the DNA double helix run in opposite directions. This feature is known as:",
   "options": [
    "Parallelism",
@@ -7480,6 +7799,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000320",
   "q": "A patient on anti-tuberculous therapy for 5 months is most at risk of deficiency of which vitamin?",
   "options": [
    "Thiamine, B1",
@@ -7502,6 +7822,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000321",
   "q": "A patient with a bacterial infection is treated with an antibiotic that targets the ribozyme activity of the large ribosomal subunit. Which RNA species in prokaryotes possesses this catalytic peptidyl transferase activity?",
   "options": [
    "5S rRNA",
@@ -7524,6 +7845,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000322",
   "q": "A patient with a chronic inflammatory condition has a significantly thinned glycocalyx on their vascular endothelial cells. Which component of the cell membrane is primarily responsible for forming this protective hydrophilic layer?",
   "options": [
    "Cholesterol",
@@ -7546,6 +7868,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000323",
   "q": "A patient with a herpes simplex virus infection is treated with acyclovir. once activated by viral and cellular kinases, this purine analog specifically inhibits which process?",
   "options": [
    "Viral protein translation",
@@ -7568,6 +7891,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000324",
   "q": "A patient with a metabolic disorder has a high ratio of saturated to unsaturated fatty acids in their cell membranes, leading to decreased fluidity. Which structural feature of cis-unsaturated fatty acids normally prevents tight packing?",
   "options": [
    "Long straight tails",
@@ -7590,6 +7914,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000325",
   "q": "A patient with a neurological disorder is treated with a drug that modifies signal transmission at specialized junctions between nerve cells and their target cells. This form of intercellular communication is known as:",
   "options": [
    "Endocrine signaling",
@@ -7612,6 +7937,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000326",
   "q": "A patient with cancer is treated with 5-fluorouracil, which inhibits the conversion of dUMP to dTMP. This enzymatic step involves adding a methyl group to the number 5 carbon of the pyrimidine ring. Which base is the methylated product?",
   "options": [
    "Adenine",
@@ -7634,6 +7960,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000327",
   "q": "A patient with coarse facial features and psychomotor impairment shows massive elevation of several hydrolases in the blood. What is the fundamental biochemical defect leading to this extracellular targeting?",
   "options": [
    "Defective synthesis of enzyme protein",
@@ -7656,6 +7983,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000328",
   "q": "A patient with HIV is treated with AZT (Zidovudine). This pyrimidine analog arrests viral replication because its structure specifically lacks which functional group required for DNA chain elongation?",
   "options": [
    "5′-phosphate group",
@@ -7678,6 +8006,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000329",
   "q": "A patient with jaundice and RUQ pain has highly elevated ALT. ALT catalyzes:",
   "options": [
    "Oxidative deamination of glutamate",
@@ -7700,6 +8029,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000330",
   "q": "A patient with leukemia is treated with methotrexate to limit the amount of THF available for purine synthesis. This drug acts as a structural analog of which essential vitamin?",
   "options": [
    "Vitamin B12 (Cobalamin)",
@@ -7722,6 +8052,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000331",
   "q": "A patient with painful joints, kidney stones and self-mutilation (lip/finger biting) has high uric acid and complete HGPRT deficiency. The diagnosis is:",
   "options": [
    "Adrenoleukodystrophy",
@@ -7744,6 +8075,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000332",
   "q": "A patient with Refsum disease cannot metabolize phytanic acid due to a methyl group on the beta carbon. This structural feature specifically prevents which of the following metabolic processes?",
   "options": [
    "Alpha-oxidation",
@@ -7766,6 +8098,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000333",
   "q": "A patient's double-stranded DNA is analyzed for purine content (A+G). According to Chargaff's rule, this amount must be equal to the total amount of:",
   "options": [
    "Adenine plus Thymine",
@@ -7788,6 +8121,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000334",
   "q": "A pharmacology student is researching a new drug that targets a receptor characterized by seven transmembrane alpha-helices. Which type of receptor is the primary target of this research?",
   "options": [
    "Tyrosine kinase receptor",
@@ -7810,6 +8144,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000335",
   "q": "A polycistronic messenger RNA is a characteristic feature of which of the following biological systems?",
   "options": [
    "Eukaryotic nuclear genome",
@@ -7832,6 +8167,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000336",
   "q": "A pregnant woman prescribed isotretinoin delivers an infant with cleft palate and congenital heart defects. Teratogenicity is best explained by:",
   "options": [
    "Competitive inhibition of retinal dehydrogenase",
@@ -7854,6 +8190,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000337",
   "q": "A prosthetic group is distinguished from a coenzyme/cosubstrate by its:",
   "options": [
    "Metallic nature",
@@ -7876,6 +8213,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000338",
   "q": "A researcher discovers a microscopic organism that lacks a defined nucleus and instead contains only a nuclear zone with DNA. This organism should be classified as which of the following?",
   "options": [
    "Protist",
@@ -7898,6 +8236,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000339",
   "q": "A researcher examines the lipid profile of a patient and notes the production of apolipoprotein B-48 in the intestine. This shorter protein isoform is the result of which posttranscriptional process?",
   "options": [
    "Alternative polyadenylation",
@@ -7920,6 +8259,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000340",
   "q": "A researcher finds that a patient’s gene is silenced due to high histone deacetylase activity. Removing the acetyl group from the N-terminal lysine residues causes which of the following?",
   "options": [
    "Immediate degradation of the DNA strand",
@@ -7942,6 +8282,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000341",
   "q": "A researcher identifies a DNA–RNA hybrid while studying a patient's viral infection. The conformation of the DNA in this specific hybrid region most closely resembles which structural form?",
   "options": [
    "A-DNA",
@@ -7964,6 +8305,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000342",
   "q": "A researcher identifying a ribozyme that catalyzes peptide bond formation during translation in a prokaryote is most likely studying which specific RNA species?",
   "options": [
    "16S rRNA",
@@ -7986,6 +8328,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000343",
   "q": "A researcher is studying a DNA sample from a patient with a skin disorder. He notes the covalent linkage between the 3′-hydroxyl of one deoxyribose and the 5′-hydroxyl of the next. This linkage is a:",
   "options": [
    "Hydrogen bond",
@@ -8008,6 +8351,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000344",
   "q": "A researcher is studying a multi-subunit enzyme that requires a nonprotein organic molecule to function. If this molecule is permanently associated with the enzyme and returned to its original form after the reaction, it is classified as a:",
   "options": [
    "Co-substrate",
@@ -8030,6 +8374,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000345",
   "q": "A researcher is studying a patient's messenger RNA stability. They observe a structural modification at the 5′ end consisting of 7-methylguanosine. Which unusual linkage connects this molecule to the transcript?",
   "options": [
    "3′-to-5′ phosphodiester bond",
@@ -8052,6 +8397,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000346",
   "q": "A researcher studying a patient's DNA replication identifies an enzyme that cleaves the covalent linkage between the 3′-hydroxyl group of one deoxyribose and the 5′-hydroxyl group of the adjacent one. What is the name of this specific chemical linkage?",
   "options": [
    "N-glycosidic bond",
@@ -8074,6 +8420,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000347",
   "q": "A scientist investigating a patient's nucleolar function identifies small nucleolar RNA (snoRNA). What is the primary role of these molecules in the maturation of ribosomal RNA?",
   "options": [
    "Removing the 5' cap",
@@ -8096,6 +8443,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000348",
   "q": "A scientist monitors the denaturation of a patient's DNA sample using a spectrophotometer. He observes an increase in light absorbance at 260 nm as the helix separates. This is used to find the:",
   "options": [
    "Primary sequence",
@@ -8118,6 +8466,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000349",
   "q": "A small numerical value for Km indicates that the enzyme has:",
   "options": [
    "Low affinity for the substrate",
@@ -8140,6 +8489,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000350",
   "q": "A student uses an electron microscope to examine a patient's biopsy and identifies stacked nucleosomes forming a coil-shaped structure. This level of DNA organization is called the:",
   "options": [
    "Primary structure",
@@ -8162,6 +8512,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000351",
   "q": "A woman with MODY type 2 has a glucokinase mutation. Glucokinase's high Km allows it to:",
   "options": [
    "Work at maximal velocity at very low glucose",
@@ -8184,6 +8535,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000352",
   "q": "According to Chargaff’s rules, if a sample of double-stranded DNA contains 30% Adenine, what is the expected percentage of Guanine?",
   "options": [
    "20%",
@@ -8206,6 +8558,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000353",
   "q": "Acyclovir is a synthetic analog used to treat herpes simplex virus infections. What is its mechanism of action once it is converted to its active form?",
   "options": [
    "Inhibition of the viral RNA polymerase",
@@ -8228,6 +8581,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000354",
   "q": "Age-related neurodegeneration involves mitochondrial damage and the aggregation of specific proteins. Which protein's misfolding and subsequent accumulation into Lewy bodies is a central hallmark of this pathology?",
   "options": [
    "Beta-amyloid",
@@ -8250,6 +8604,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000355",
   "q": "All animal tissues, including those in humans, are organized from collections of cells, which represent the fundamental unit of life. Which of the following best describes the hierarchical level immediately following the coordination of different specialized tissues",
   "options": [
    "Organelle",
@@ -8272,6 +8627,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000356",
   "q": "Allopurinol is putinol analog what is metabolism of allopurinol",
   "options": [
    "competitive inhibitor of xanthine oxidase",
@@ -8293,6 +8649,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000357",
   "q": "Allopurinol lowers urate by inhibiting xanthine oxidase. How does it affect the enzyme?",
   "options": [
    "Binds an allosteric site to decrease Vmax",
@@ -8315,6 +8672,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000358",
   "q": "Allosteric enzymes typically show a curve of which shape when reaction velocity is plotted against substrate concentration?",
   "options": [
    "Hyperbolic",
@@ -8337,6 +8695,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000359",
   "q": "Amino acids having both gluccogenic and ketogenic prop .",
   "options": [
    "Phenylalanine",
@@ -8357,6 +8716,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000360",
   "q": "An 8-month-old with coarse facies and skeletal abnormalities has elevated blood acid hydrolases. Lysosomal enzymes lack which modification required for correct targeting?",
   "options": [
    "Addition of a 3'-poly-A tail",
@@ -8379,6 +8739,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000361",
   "q": "An elderly patient with resting tremors and muscular rigidity is diagnosed with Parkinson's disease. The clinician explains that the condition is linked to the aggregation of alpha-synuclein. These aggregates are known as which of the following?",
   "options": [
    "Inclusion bodies",
@@ -8401,6 +8762,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000362",
   "q": "An enzyme that catalyzes the cleavage of C–C, C–S, or certain C–N bonds without the addition of water or the transfer of electrons is known as a:",
   "options": [
    "Hydrolase",
@@ -8423,6 +8785,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000363",
   "q": "An enzyme that catalyzes the transfer of a phosphate group from ATP to a specific substrate is classified under which major category?",
   "options": [
    "Oxidoreductases",
@@ -8445,6 +8808,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000364",
   "q": "An enzyme that rearranges the structure of its substrate without changing its molecular formula is an:",
   "options": [
    "Isomerase",
@@ -8467,6 +8831,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000365",
   "q": "An enzyme's \"Turnover Number\" is also known as:",
   "options": [
    "Km",
@@ -8489,6 +8854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000366",
   "q": "An inactive enzyme protein that lacks its required nonprotein component is referred to as which of the following?",
   "options": [
    "Holoenzyme",
@@ -8511,6 +8877,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000367",
   "q": "An inhibitor that binds only to the enzyme-substrate (ES) complex and not to the free enzyme is classified as:",
   "options": [
    "Competitive",
@@ -8533,6 +8900,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000368",
   "q": "Animal membrane lipids predominantly contain unsaturated fatty acids in the cis configuration. What is the biochemical significance of this specific geometric isomerism for membrane function?",
   "options": [
    "It allows for tighter packing and higher gel-state stability",
@@ -8555,6 +8923,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000369",
   "q": "Arsenic poisoning inhibits the pyruvate dehydrogenase complex via lipoic acid. Lipoic acid serves as:",
   "options": [
    "A transiently associated coenzyme-cosubstrate",
@@ -8577,6 +8946,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000370",
   "q": "Asparaginase is an example of an enzyme used therapeutically. Its primary clinical application is in the treatment of:",
   "options": [
    "Blood clots",
@@ -8599,6 +8969,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000371",
   "q": "At a pH below its isoelectric point (pI), an amino acid exists predominantly as:",
   "options": [
    "A cation (positively charged)",
@@ -8621,6 +8992,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000372",
   "q": "At very high substrate concentrations ([S] >> Km), the reaction velocity becomes independent of [S]. This state is described as:",
   "options": [
    "First order",
@@ -8643,6 +9015,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000373",
   "q": "Atorvastatin is a structural analog of HMG-CoA. Its primary mechanism is:",
   "options": [
    "Irreversible covalent modification of HMG-CoA reductase",
@@ -8665,6 +9038,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000374",
   "q": "Bacterial DNA gyrase is a type II topoisomerase that is uniquely targeted by which group of antimicrobial agents?",
   "options": [
    "Penicillins",
@@ -8687,6 +9061,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000375",
   "q": "Binding of Gs to adenylyl cyclase results in:",
   "options": [
    "Increase ATP production",
@@ -8709,6 +9084,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000376",
   "q": "Biological membranes are described as a \"fluid mosaic\" where proteins float in a lipid sea. Which factor is primarily responsible for the \"fluid\" quality of these membranes at a physiological temperature?",
   "options": [
    "Rigid association with the cytoskeleton",
@@ -8731,6 +9107,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000377",
   "q": "Biological membranes exhibit a significant transverse asymmetry regarding their phospholipid distribution. Which phospholipid is preferentially located in the inner leaflet of the plasma membrane?",
   "options": [
    "Phosphatidylcholine",
@@ -8753,6 +9130,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000378",
   "q": "Biotin acts as a co-enzyme in which reaction?",
   "options": [
    "Carboxylation",
@@ -8775,6 +9153,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000379",
   "q": "Calcium mobility from intracellular sources is increased by:",
   "options": [
    "GP3",
@@ -8797,6 +9176,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000380",
   "q": "Cardiolipin is present in:",
   "options": [
    "Inner mitochondrial mem",
@@ -8818,6 +9198,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000381",
   "q": "Certain nucleoside analogs like AZT (Zidovudine) and dideoxyinosine (ddI) are used to treat viral infections. How do these analogs specifically arrest the process of viral replication?",
   "options": [
    "By inhibiting the synthesis of the 5' cap",
@@ -8840,6 +9221,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000382",
   "q": "Chemically, the pyrimidine thymine differs from uracil by the presence of a specific functional group at the number 5 carbon. Which of the following identifies this group?",
   "options": [
    "Hydroxyl group",
@@ -8862,6 +9244,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000383",
   "q": "Children with progeria typically die in their teens. What is the most common clinical cause of death associated with this accelerated aging syndrome?",
   "options": [
    "Respiratory failure due to muscular rigidity",
@@ -8884,6 +9267,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000384",
   "q": "Creatine Kinase (CK) exists as three isoenzymes. Which isoform is specifically found in high proportions in the myocardium?",
   "options": [
    "CK1 (BB)",
@@ -8906,6 +9290,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000385",
   "q": "Cyclic nucleotides like cAMP and cGMP play critical roles in cellular physiology. What is their primary function in the context of cell signaling?",
   "options": [
    "Acting as structural components of the ribosome",
@@ -8928,6 +9313,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000386",
   "q": "Digestive enzymes like pepsin and trypsin are synthesized as larger, inactive precursors that must be proteolytically cleaved to become active. These precursors are called:",
   "options": [
    "Apoenzymes",
@@ -8950,6 +9336,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000387",
   "q": "DNA analysis of a 17-year-old boy showed accumulation of thymine dimers. He had a history of sensitivity to sunlight and was diagnosed with skin cancer. What defect in the repair of DNA is seen in such patients?",
   "options": [
    "Base excision repair",
@@ -8972,6 +9359,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000388",
   "q": "DNA is a polymer of deoxyribonucleoside monophosphates (dNMP). Which specific chemical group is typically found at the 3' end of a mature DNA strand?",
   "options": [
    "Free phosphate group",
@@ -8994,6 +9382,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000389",
   "q": "DNA is made of two linked strands that wind around each other to resemble a twisted ladder. In a double- stranded DNA molecule, the following base pair is seen:",
   "options": [
    "Adenine and Cytosine",
@@ -9016,6 +9405,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000390",
   "q": "DNA stability is maintained by specific base-pairing rules and hydrogen bonding. Which of the following base pairs requires the highest energy to disrupt due to the number of bonds formed?",
   "options": [
    "Adenine and Thymine",
@@ -9038,6 +9428,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000391",
   "q": "Dracula who killed 100000 people is afraid to go out in sunlight because his skin gets damaged, it is due to deficiency or defect in which of the following",
   "options": [
    "melanocyte",
@@ -9060,6 +9451,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000392",
   "q": "During a laboratory experiment, a patient's DNA sample is moderately dehydrated. The helix remains right- handed but the base pairs tilt 20 degrees away from the perpendicular. This describes:",
   "options": [
    "A-DNA",
@@ -9082,6 +9474,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000393",
   "q": "During a laboratory study of a patient's protein synthesis, a specific amino acid is observed attaching to a tRNA. To which sequence at the 3′ end of the tRNA is the amino acid covalently linked?",
   "options": [
    "AAUAAA",
@@ -9104,6 +9497,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000394",
   "q": "During a laboratory study, a patient's hepatocytes are treated with epinephrine, which binds to alpha-1 receptors. Activation of Protein Kinase C (PKC) is observed. Which membrane-associated molecule directly assists in activating PKC?",
   "options": [
    "Inositol trisphosphate (IP₃)",
@@ -9126,6 +9520,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000395",
   "q": "During DNA replication, what is the immediate fate of the parental nucleosomes to allow access for the replication machinery?",
   "options": [
    "They are permanently degraded by proteasomes.",
@@ -9148,6 +9543,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000396",
   "q": "During DNA replication, which strand is synthesized discontinuously in short Lagging strand fragments?",
   "options": [
    "Leading strand",
@@ -9170,6 +9566,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000397",
   "q": "During laboratory analysis, the loss of helical structure (denaturation) can be monitored by measuring absorbance at which wavelength?",
   "options": [
    "210 nm",
@@ -9192,6 +9589,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000398",
   "q": "During the de novo synthesis of the purine ring, multiple components contribute individual atoms. Which of the following molecules provides the largest single contribution to the purine skeleton?",
   "options": [
    "Aspartate",
@@ -9214,6 +9612,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000399",
   "q": "During the process of chromatin remodeling, histone acetyltransferases (HATs) modify lysine residues. What is the primary biochemical consequence of this acetylation on the histone-DNA interaction?",
   "options": [
    "It increases the positive charge, tightening the bond.",
@@ -9236,6 +9635,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000400",
   "q": "During the synthesis of the 3′ poly-A tail of eukaryotic mRNA, which enzyme is responsible for adding the adenine nucleotides, and what is the template used?",
   "options": [
    "RNA polymerase II using a DNA template",
@@ -9258,6 +9658,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000401",
   "q": "Elevated levels of Alanine Aminotransferase (ALT) in the blood plasma are most indicative of damage to which organ?",
   "options": [
    "Heart",
@@ -9280,6 +9681,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000402",
   "q": "Enzymes belonging to the class \"Ligases\" are characterized by their ability to:",
   "options": [
    "Cleave bonds by adding water",
@@ -9302,6 +9704,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000403",
   "q": "Epigenetics involves heritable changes in gene expression without altering the nucleotide sequence. Which of the following is an example of an epigenetic modification mentioned in higher DNA organization?",
   "options": [
    "Phosphodiester bond cleavage",
@@ -9324,6 +9727,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000404",
   "q": "Ethylene glycol poisoning is treated with ethanol. What is ethanol's kinetic effect on alcohol dehydrogenase acting on ethylene glycol?",
   "options": [
    "Decreases Vmax, Km unchanged",
@@ -9346,6 +9750,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000405",
   "q": "Eukaryotic cells exhibit a high degree of compartmentalization. Which of the following processes is spatially separated in eukaryotes but occurs in the same compartment in prokaryotes?",
   "options": [
    "DNA replication and coiling",
@@ -9368,6 +9773,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000406",
   "q": "Eukaryotic DNA is distinct from prokaryotic DNA because it is coiled and associated with specific proteins that are characteristically absent in prokaryotes. These proteins are:",
   "options": [
    "Porins",
@@ -9390,6 +9796,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000407",
   "q": "Eukaryotic DNA is packaged with such high efficiency that the final mitotic chromosome represents a linear compaction of approximately how many times compared to naked DNA?",
   "options": [
    "10-fold",
@@ -9412,6 +9819,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000408",
   "q": "Following a kidney transplant, a patient is prescribed mycophenolic acid to prevent graft rejection. Which enzyme does this drug inhibit to deprive proliferating T cells of GMP?",
   "options": [
    "PRPP synthetase",
@@ -9434,6 +9842,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000409",
   "q": "G-protein coupled receptors (GPCR). are bound to G-proteins on the cytoplasmic aspect of the cell membrane. What binds with G protein after interaction with GPCR, leading to dissociation of the α subunit from the βγ subunit?",
   "options": [
    "ADP",
@@ -9456,6 +9865,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000410",
   "q": "G-Protein coupled receptors:",
   "options": [
    "Have seven transmembrane domains",
@@ -9478,6 +9888,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000411",
   "q": "Glycosaminoglycans form a gel-like substance in the ECM because of:",
   "options": [
    "Charge attraction between GAG chains",
@@ -9500,6 +9911,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000412",
   "q": "High-energy ionizing radiation or free radicals can cause which of the following lethal types of damage to the DNA organization?",
   "options": [
    "Formation of T-dimers",
@@ -9522,6 +9934,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000413",
   "q": "Histones are able to form strong ionic bonds with DNA because they contain a high concentration of which amino acids?",
   "options": [
    "Glutamate and Aspartate",
@@ -9544,6 +9957,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000414",
   "q": "Hormones and neurotransmitters are often referred to as \"signals\", while their membrane-bound detectors are called:",
   "options": [
    "Effectors",
@@ -9566,6 +9980,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000415",
   "q": "Hormones secreted into the blood to integrate metabolism in distant tissues represent which form of communication?",
   "options": [
    "Synaptic signaling",
@@ -9588,6 +10003,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000416",
   "q": "How can the effects of a competitive inhibitor be overcome in an experimental setting?",
   "options": [
    "By decreasing the temperature",
@@ -9610,6 +10026,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000417",
   "q": "How do enzymes increase the rate of a chemical reaction without altering the equilibrium constant?",
   "options": [
    "By increasing the free energy of the reactants",
@@ -9632,6 +10049,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000418",
   "q": "How does a noncompetitive inhibitor affect the X-intercept of a Lineweaver-Burk plot?",
   "options": [
    "It shifts it to the right toward zero.",
@@ -9654,6 +10072,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000419",
   "q": "How does cyclic AMP (cAMP) activate Protein Kinase A (PKA)?",
   "options": [
    "By phosphorylating the catalytic subunits",
@@ -9676,6 +10095,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000420",
   "q": "How many hydrogen bonds are formed between an Adenine-Thymine base pair?",
   "options": [
    "One",
@@ -9698,6 +10118,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000421",
   "q": "I-cell disease is so-named due to the appearance of large inclusion bodies in the patient's cells. These bodies represent the accumulation of which of the following?",
   "options": [
    "Farnesylated proteins",
@@ -9720,6 +10141,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000422",
   "q": "If a DNA sample is composed of 20% Cytosine, what is the total percentage of purines in that sample?",
   "options": [
    "20%",
@@ -9742,6 +10164,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000423",
   "q": "If a double-stranded DNA molecule has a Tm of 85°C, what would happen if the temperature were raised to 95°C?",
   "options": [
    "The DNA would form Z-DNA",
@@ -9764,6 +10187,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000424",
   "q": "If a section of DNA has 13% thymine, then how much adenine is there?",
   "options": [
    "13%",
@@ -9786,6 +10210,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000425",
   "q": "If a segment of DNA is written as 5'-TAGC-3', what is the sequence of the complementary strand written in the standard 5' to 3' convention?",
   "options": [
    "5'-TAGC-3'",
@@ -9808,6 +10233,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000426",
   "q": "If an enzyme follows Michaelis-Menten kinetics, what happens to the velocity (v) if the substrate concentration [S] is tripled while [S] is still much less than Km?",
   "options": [
    "Velocity is unchanged.",
@@ -9830,6 +10256,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000427",
   "q": "If an enzyme is inhibited by its own reaction product, this phenomenon is called:",
   "options": [
    "Cooperative binding",
@@ -9852,6 +10279,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000428",
   "q": "If an enzyme name ends in the suffix \"-ase\" and includes the name of the substrate, such as \"urease,\" it follows which naming convention?",
   "options": [
    "Systematic name",
@@ -9874,6 +10302,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000429",
   "q": "In a cell, DNA replication starts from a single unique sequence and continues along two replication forks moving away from the origin in opposite directions. What type of cell will this kind of DNA replication be taking place in?",
   "options": [
    "Algae",
@@ -9896,6 +10325,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000430",
   "q": "In a diagnostic laboratory, a patient’s DNA is heated to determine its melting temperature (Tm). A region rich in Guanine and Cytosine requires more heat to denature because these bases are held by:",
   "options": [
    "Two hydrogen bonds",
@@ -9918,6 +10348,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000431",
   "q": "In a Lineweaver-Burk plot (double-reciprocal plot), the Y-intercept is equal to:",
   "options": [
    "-1/Km",
@@ -9940,6 +10371,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000432",
   "q": "In a patient with a rare cytoskeleton defect, certain membrane proteins that are usually fixed begin to diffuse laterally within the lipid sea. This lateral mobility is a core tenet of which membrane model?",
   "options": [
    "Rigid lattice",
@@ -9962,6 +10394,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000433",
   "q": "In a patient with dysregulated cell proliferation, a specific micro-RNA (miRNA) is found to repress the translation of a target messenger RNA. Where does the guide strand of this miRNA typically hybridize?",
   "options": [
    "5′ 7-methylguanosine cap",
@@ -9984,6 +10417,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000434",
   "q": "In a prenatal screening, a clinician identifies a replicated chromosome consisting of two identical DNA molecules associated with histones and joined at a centromere. Each identical copy is a:",
   "options": [
    "Nucleosome",
@@ -10006,6 +10440,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000435",
   "q": "In acute pancreatitis, prematurely activated trypsin initiates a cascade by proteolytically cleaving which of the following into its active form?",
   "options": [
    "Enteropeptidase",
@@ -10028,6 +10463,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000436",
   "q": "In any dsDNA sample, why does the ratio of (A+G)/(T+C) always equal 1?",
   "options": [
    "All bases are the same size",
@@ -10050,6 +10486,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000437",
   "q": "In DNA replication, what enzyme is responsible for filling the gaps between Okazaki fragments on the lagging strand?",
   "options": [
    "Amylase",
@@ -10072,6 +10509,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000438",
   "q": "In E. coli, methylation of adenine in GATC sequences is used to distinguish between:",
   "options": [
    "DNA and RNA",
@@ -10094,6 +10532,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000439",
   "q": "In general acid-base catalysis, which amino acid residue in the active site often gains or loses protons at physiological pH?",
   "options": [
    "Leucine",
@@ -10116,6 +10555,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000440",
   "q": "In nucleic acids, the sugar incorporated in the structure is:",
   "options": [
    "Pentose",
@@ -10138,6 +10578,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000441",
   "q": "In prokaryotes, the 16S rRNA of the small ribosomal subunit facilitates translation initiation by base-pairing with which mRNA sequence?",
   "options": [
    "TATA box",
@@ -10160,6 +10601,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000442",
   "q": "In prokaryotes, which group of synthetic analogs inhibits bacterial growth by competing with para- aminobenzoic acid (PABA) during folic acid synthesis?",
   "options": [
    "Aminoglycosides",
@@ -10182,6 +10624,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000443",
   "q": "In prokaryotic organisms, how is the genomic DNA typically organized?",
   "options": [
    "Multiple linear chromosomes",
@@ -10204,6 +10647,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000444",
   "q": "In the context of cell surface recognition, which component acts as the \"antigenic determinant\" in a glycolipid?",
   "options": [
    "The fatty acid tail",
@@ -10226,6 +10670,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000445",
   "q": "In the DNA sequence convention, if no direction is indicated, in which direction is the sequence assumed to be written?",
   "options": [
    "3' → 5'",
@@ -10248,6 +10693,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000446",
   "q": "In the double helix model proposed by Watson and Crick, the two polynucleotide chains are described as being antiparallel. This means that:",
   "options": [
    "Both strands run in the 5' to 3' direction",
@@ -10270,6 +10716,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000447",
   "q": "In the formation of a nucleoside, the nitrogenous base is covalently linked to the pentose sugar. Which specific bond and attachment points are involved in this linkage?",
   "options": [
    "O-glycosidic bond at carbon 5'",
@@ -10292,6 +10739,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000448",
   "q": "In the Gq signaling pathway, which molecule diffuses through the cytosol to trigger the release of calcium from the endoplasmic reticulum?",
   "options": [
    "Diacylglycerol (DAG)",
@@ -10314,6 +10762,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000449",
   "q": "In the hierarchical organization of multicellular organisms, how are the various membrane complexes and organelles involved in protein synthesis and secretion categorized?",
   "options": [
    "They represent the \"System\" level",
@@ -10336,6 +10785,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000450",
   "q": "In the intestine, the transcript for apolipoprotein B undergoes a specific posttranscriptional modification where a C is deaminated to a U. This process is known as:",
   "options": [
    "Alternative splicing",
@@ -10358,6 +10808,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000451",
   "q": "In the liver, the phosphorylation of glycogen synthase results in:",
   "options": [
    "Activation of the enzyme.",
@@ -10380,6 +10831,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000452",
   "q": "In the pharmacological management of Parkinson’s disease, carbidopa is co-administered with L-dopa. What is the primary biochemical rationale for using this dopa analog?",
   "options": [
    "It facilitates L-dopa transport across the blood-brain barrier",
@@ -10402,6 +10854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000453",
   "q": "In the presence of a noncompetitive inhibitor, the Lineweaver-Burk plot will show:",
   "options": [
    "Lines that intersect on the Y-axis",
@@ -10424,6 +10877,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000454",
   "q": "In the structural hierarchy of a mitotic chromosome, the 30-nm fibers are organized into large loops. These loops are physically anchored to which specific cellular component?",
   "options": [
    "The nucleolus",
@@ -10446,6 +10900,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000455",
   "q": "In the structural organization of transfer RNA (tRNA), where is the specific amino acid covalently attached, and what is the nature of the chemical linkage?",
   "options": [
    "5′ terminus via a phosphodiester bond",
@@ -10468,6 +10923,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000456",
   "q": "In the structure of a typical G protein–coupled receptor (GPCR), how many transmembrane alpha-helices are present?",
   "options": [
    "One",
@@ -10490,6 +10946,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000457",
   "q": "In the tricarboxylic acid (TCA) cycle, certain enzymes are located specifically within the mitochondrial matrix. This is an example of:",
   "options": [
    "Enzyme specificity",
@@ -10512,6 +10969,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000458",
   "q": "In the Watson-Crick model, the helical axis passes through which part of the DNA molecule?",
   "options": [
    "The major groove",
@@ -10534,6 +10992,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000459",
   "q": "In transplant surgery, which drug is administered to lower the risk of organ rejection?",
   "options": [
    "Penicillin",
@@ -10556,6 +11015,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000460",
   "q": "In uridine, the bond between uracil and ribose is at:",
   "options": [
    "C-1 and N-1",
@@ -10578,6 +11038,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000461",
   "q": "In which of the following cell types would you expect to find the enzymes of energy metabolism bound directly to the cell membrane rather than localized within mitochondria?",
   "options": [
    "Fungi",
@@ -10600,6 +11061,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000462",
   "q": "Insulin receptors are internally linked to:",
   "options": [
    "Tyrosine kinase",
@@ -10622,6 +11084,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000463",
   "q": "Isoenzymes (isozymes) are variant forms of an enzyme that catalyze the same reaction but differ in:",
   "options": [
    "Substrate specificity",
@@ -10644,6 +11107,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000464",
   "q": "Laboratory analysis of a patient's cell membranes shows an inability to regulate fluidity during temperature changes. Which amphipathic molecule is most likely deficient if the fluid membranes lack stabilization?",
   "options": [
    "Cephalin",
@@ -10666,6 +11130,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000465",
   "q": "Ligand that has intracellular receptors and can cross cell membrane to bind the intracellular proteins is:",
   "options": [
    "Apo E",
@@ -10688,6 +11153,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000466",
   "q": "Lipid rafts are specialized microdomains that act as floating platforms within the cell membrane. Which combination of components is most characteristic of these thicker, more tightly packed regions?",
   "options": [
    "Phosphatidic acid and short-chain saturated fatty acids",
@@ -10710,6 +11176,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000467",
   "q": "Many enzymes are regulated by covalent modification. The most common type of this modification is the addition or removal of:",
   "options": [
    "Acetyl groups",
@@ -10732,6 +11199,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000468",
   "q": "Measurement of plasma amylase and lipase levels is a standard clinical tool used to assess for:",
   "options": [
    "Acute pancreatitis",
@@ -10754,6 +11222,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000469",
   "q": "Membrane proteins are classified based on their association with the lipid bilayer. What is a defining characteristic of peripheral membrane proteins compared to integral proteins?",
   "options": [
    "They are deeply embedded in the hydrophobic central core",
@@ -10776,6 +11245,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000470",
   "q": "Methotrexate is a potent anticancer drug that interferes with nucleotide metabolism. Which enzyme is its primary target, leading to tetrahydrofolate deficiency?",
   "options": [
    "Thymidylate synthase",
@@ -10798,6 +11268,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000471",
   "q": "MicroRNAs (miRNAs) regulate gene expression through RNA interference (RNAi). Where do these molecules typically bind on their target mRNA to cause translational repression?",
   "options": [
    "5′ 7-methylguanosine cap",
@@ -10820,6 +11291,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000472",
   "q": "Mitochondrial dysfunction in neurodegenerative diseases leads to cellular energy deficits. In Parkinson's disease, this dysfunction is also characteristically linked to the increased production of:",
   "options": [
    "ATP",
@@ -10842,6 +11314,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000473",
   "q": "Most human enzymes have an optimal temperature near 37°C. What happens to reaction rate at 60°C?",
   "options": [
    "It increases due to higher kinetic energy",
@@ -10864,6 +11337,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000474",
   "q": "mRNA is translated and proteins are synthesized in the cytoplasm. After synthesis, some proteins undergo addition of monosaccharides to their structures. In which part of the cell does this process take place?",
   "options": [
    "Centrioles",
@@ -10886,6 +11360,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000475",
   "q": "Mutations in the GNPTAB gene result in a deficiency of the targeting marker required for lysosomal trafficking. In which cellular compartment does this tagging normally occur?",
   "options": [
    "Rough Endoplasmic Reticulum",
@@ -10908,6 +11383,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000476",
   "q": "Mycophenolic acid is used as an immunosuppressant to prevent organ transplant rejection. Which enzyme does it inhibit to deprive T and B cells of necessary GMP?",
   "options": [
    "Adenylosuccinate synthetase",
@@ -10930,6 +11406,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000477",
   "q": "Nitric oxide causes vasodilation by activating guanylyl cyclase, which leads to the rise of which second messenger?",
   "options": [
    "cAMP",
@@ -10952,6 +11429,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000478",
   "q": "Noncompetitive inhibition is characterized by which of the following changes to Vmax and Km?",
   "options": [
    "Apparent Km increases; Vmax is unchanged",
@@ -10974,6 +11452,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000479",
   "q": "Nucleic acid strands possess a distinct polarity that dictates the direction of synthesis. Which chemical group is found at the 5' end of a mature DNA strand?",
   "options": [
    "Free hydroxyl group",
@@ -10996,6 +11475,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000480",
   "q": "Nucleotides are components of several essential coenzymes. Which of the following coenzymes contains an adenine nucleotide as part of its structure?",
   "options": [
    "Thiamine pyrophosphate",
@@ -11018,6 +11498,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000481",
   "q": "Nucleotides are joined together in a linear polymer to form nucleic acids. What is the precise chemical nature and orientation of the bond that links these successive monomers?",
   "options": [
    "2'-to-5' phosphodiester bond",
@@ -11040,6 +11521,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000482",
   "q": "Nucleotides serve as carriers of activated intermediates in various biosynthetic pathways. Which nucleotide is specifically required as a carrier for the synthesis of glycogen?",
   "options": [
    "CDP-choline",
@@ -11062,6 +11544,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000483",
   "q": "Orotic aciduria is treated by:",
   "options": [
    "Adenine",
@@ -11084,6 +11567,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000484",
   "q": "Parkinsonism and Parkinson's disease are often clinically confused. Which of the following is a distinguishing feature of Parkinson's disease compared to other forms of Parkinsonism?",
   "options": [
    "Faster progression of symptoms",
@@ -11106,6 +11590,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000485",
   "q": "Pepsin, a protease found in the stomach, has an optimal pH of approximately:",
   "options": [
    "2.0",
@@ -11128,6 +11613,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000486",
   "q": "Peroxisomes are the site for the initial metabolism of phytanic acid. This pathway results in the production of which successive intermediates before standard beta-oxidation can proceed?",
   "options": [
    "Malonyl-CoA followed by Acetyl-CoA",
@@ -11150,6 +11636,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000487",
   "q": "Pertussis toxin leads to a rise in cAMP in the respiratory tract by specifically inactivating which G-protein?",
   "options": [
    "Gs",
@@ -11172,6 +11659,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000488",
   "q": "Phospholipase C catalyzes the cleavage of phosphatidylinositol 4,5-bisphosphate (PIP₂) into which two second messengers?",
   "options": [
    "cAMP and cGMP",
@@ -11194,6 +11682,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000489",
   "q": "Plasmids are small, circular, extrachromosomal DNA molecules found in bacteria. What is a common clinical significance of these molecules?",
   "options": [
    "They encode for ribosomal proteins",
@@ -11216,6 +11705,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000490",
   "q": "Positive allosteric effectors generally serve to:",
   "options": [
    "Increase the Km of the enzyme",
@@ -11238,6 +11728,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000491",
   "q": "Protein Kinase C (PKC) activation typically requires the presence of which two components?",
   "options": [
    "cAMP and PKA",
@@ -11260,6 +11751,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000492",
   "q": "Protein kinases phosphorylate proteins only at hydroxyl groups of certain amino-acid side chains. Which group could be substrates for phosphorylation?",
   "options": [
    "Alanine, asparagine, and serine",
@@ -11282,6 +11774,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000493",
   "q": "PRPP (5-phosphoribosyl-1-pyrophosphate) is an \"activated pentose\" essential for nucleotide pathways. Which condition activates the enzyme PRPP synthetase?",
   "options": [
    "High levels of purine ribonucleotides",
@@ -11304,6 +11797,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000494",
   "q": "Regulatory proteins often control gene expression by binding to specific recognition sequences. Where do these proteins primarily access the bases?",
   "options": [
    "Phosphodiester backbone",
@@ -11326,6 +11820,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000495",
   "q": "Ribosomes contain three binding sites for tRNA molecules. Which site is occupied by the peptidyl-tRNA, which carries the growing chain of amino acids?",
   "options": [
    "A site",
@@ -11348,6 +11843,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000496",
   "q": "RNA is more prone to hydrolysis because of:",
   "options": [
    "H at C4",
@@ -11370,6 +11866,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000497",
   "q": "RNA that removes introns so that exons can be translated is:",
   "options": [
    "Structural component of cell membrane",
@@ -11392,6 +11889,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000498",
   "q": "Severe Combined Immunodeficiency (SCID) can be caused by a deficiency of adenosine deaminase (ADA). The toxicity in this condition is primarily due to the accumulation of which compound?",
   "options": [
    "Uric acid",
@@ -11414,6 +11912,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000499",
   "q": "Sickling cell anemia by Hemolysis is due to",
   "options": [
    "Lack of alpha chain",
@@ -11435,6 +11934,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000500",
   "q": "Some enzymes are compartmentalized within specific organelles like the mitochondria. This serves the physiological purpose of:",
   "options": [
    "Increasing the activation energy of the reaction",
@@ -11457,6 +11957,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000501",
   "q": "Some integral proteins span the entire breadth of the lipid bilayer and are categorized as transmembrane proteins. What structural feature allows these proteins to remain stable within the central core of the membrane?",
   "options": [
    "Highly hydrophilic side chains exposed to the lipid tails",
@@ -11479,6 +11980,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000502",
   "q": "Specific proteins are attached to the cell membrane via which type of anchor that allows for high lateral mobility?",
   "options": [
    "Disulfide bridge",
@@ -11501,6 +12003,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000503",
   "q": "Statin drugs, used to lower cholesterol, are structural analogs of HMG CoA. They act as which type of inhibitors for HMG CoA reductase?",
   "options": [
    "Noncompetitive",
@@ -11523,6 +12026,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000504",
   "q": "The \"beads on a string\" appearance of chromatin is created by nucleosomes joined by short segments of DNA. What is the name and approximate length of these segments?",
   "options": [
    "Core DNA; 147 bp",
@@ -11545,6 +12049,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000505",
   "q": "The \"glycocalyx\" on the exterior of the plasma membrane is primarily composed of the carbohydrate portions of which molecules?",
   "options": [
    "Phospholipids and TAG",
@@ -11567,6 +12072,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000506",
   "q": "The \"high-energy\" nature of nucleoside triphosphates like ATP is due to specific chemical bonds. Where are these high-energy bonds located within the nucleotide?",
   "options": [
    "Between the base and the sugar",
@@ -11589,6 +12095,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000507",
   "q": "The \"lariat\" structure is a characteristic intermediate formed during which of the following posttranscriptional processes?",
   "options": [
    "5′ Capping",
@@ -11611,6 +12118,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000508",
   "q": "The \"mosaic\" aspect of the Fluid Mosaic Model refers to the heterogeneous distribution of components. Which statement accurately describes the asymmetric distribution of sugar moieties in the plasma membrane?",
   "options": [
    "They are equally distributed between the inner and outer faces",
@@ -11633,6 +12141,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000509",
   "q": "The \"Steady-State Assumption\" used in the derivation of the Michaelis-Menten equation proposes that:",
   "options": [
    "The concentration of the substrate does not change over time.",
@@ -11655,6 +12164,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000510",
   "q": "The 3'-to-5' phosphodiester bond connects which two specific atoms?",
   "options": [
    "3'-carbon of ribose to 5'-carbon of next ribose",
@@ -11677,6 +12187,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000511",
   "q": "The 5′ cap of eukaryotic messenger RNA (mRNA) is essential for stabilization and translation initiation. Which of the following describes its unique structural linkage?",
   "options": [
    "3′-to-5′ phosphodiester bond",
@@ -11699,6 +12210,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000512",
   "q": "The A-form of DNA is characterized by which of the following features?",
   "options": [
    "Left-handedness",
@@ -11721,6 +12233,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000513",
   "q": "The activation of Phospholipase C (PLC) is a hallmark of which G-protein signaling pathway?",
   "options": [
    "Gs",
@@ -11743,6 +12256,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000514",
   "q": "The active site of an enzyme is often described as a \"flexible template.\" This refers to its ability to stabilize:",
   "options": [
    "The ground state of the substrate",
@@ -11765,6 +12279,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000515",
   "q": "The amount of energy required to move a population of molecules from the ground state to the transition state is the:",
   "options": [
    "Free energy of reaction",
@@ -11787,6 +12302,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000516",
   "q": "The catabolism of purines will produce:",
   "options": [
    "Amino acids",
@@ -11809,6 +12325,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000517",
   "q": "The cleavage of a peptide bond by the addition of a water molecule is catalyzed by which class of enzymes?",
   "options": [
    "Lyases",
@@ -11831,6 +12348,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000518",
   "q": "The complex of DNA and protein found inside the nuclei of eukaryotic cells, which serves to condense and organize the long DNA molecules, is collectively termed:",
   "options": [
    "The genome",
@@ -11853,6 +12371,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000519",
   "q": "The conversion of ribonucleotides to deoxyribonucleotides is essential for DNA synthesis. Which drug acts as a specific inhibitor of the enzyme ribonucleotide reductase?",
   "options": [
    "5-Fluorouracil",
@@ -11875,6 +12394,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000520",
   "q": "The drug cytarabine (araC) is used in the treatment of certain leukemias. What structural modification allows it to interfere with DNA synthesis?",
   "options": [
    "A fluorine atom at the 5-position of the base",
@@ -11897,6 +12417,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000521",
   "q": "The enzyme aminoacyl-tRNA synthetase ensures high fidelity in translation by performing which of the following tasks?",
   "options": [
    "Aligning the mRNA on the 16S rRNA",
@@ -11919,6 +12440,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000522",
   "q": "The external surface of the plasma membrane is coated with a hydrophilic carbohydrate layer known as the glycocalyx. What is a primary physiological function of this layer?",
   "options": [
    "Providing energy for the Na⁺-K⁺-ATPase pump",
@@ -11941,6 +12463,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000523",
   "q": "The fluidity of the animal cell membrane is critically regulated by the presence of cholesterol. How does cholesterol uniquely influence a membrane containing a high proportion of unsaturated lipids?",
   "options": [
    "It promotes the transition from a fluid state to a gel state",
@@ -11963,6 +12486,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000524",
   "q": "The fluidity of the cell membrane is not merely a structural feature but significantly influences its biological activities. As membrane fluidity increases, what effect is observed on its permeability?",
   "options": [
    "Permeability to water and small hydrophilic molecules increases",
@@ -11985,6 +12509,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000525",
   "q": "The Gs protein is named \"stimulatory\" because it performs which action?",
   "options": [
    "Stimulates the ligand to bind",
@@ -12007,6 +12532,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000526",
   "q": "The Induced Fit model suggests that binding of substrate to enzyme is:",
   "options": [
    "Static",
@@ -12029,6 +12555,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000527",
   "q": "The induction of enzyme synthesis is a regulatory mechanism that typically operates on a timescale of:",
   "options": [
    "Seconds to minutes",
@@ -12051,6 +12578,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000528",
   "q": "The inherent GTPase activity of the G-alpha subunit is crucial for which of the following processes?",
   "options": [
    "Activation of adenylyl cyclase",
@@ -12073,6 +12601,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000529",
   "q": "The major interaction responsible for stabilizing the plasma membrane is:",
   "options": [
    "Hydrophobic interactions",
@@ -12095,6 +12624,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000530",
   "q": "The Michaelis constant (Km) is numerically equal to the substrate concentration at which the reaction velocity is:",
   "options": [
    "1/4 Vmax",
@@ -12117,6 +12647,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000531",
   "q": "The Michaelis-Menten equation assumes that the rate of the reverse reaction (P to S) is:",
   "options": [
    "Equal to the forward rate.",
@@ -12139,6 +12670,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000532",
   "q": "The nomenclature \"Lactate Dehydrogenase\" tells you that the enzyme:",
   "options": [
    "Adds a water molecule to lactate.",
@@ -12161,6 +12693,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000533",
   "q": "The number of K ions taken inside the cell with Na ions outside the cell by Na-K ATPase are:",
   "options": [
    "2",
@@ -12183,6 +12716,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000534",
   "q": "Which option lists both correct base pairings in DNA?",
   "options": [
    "Guanine and cytosine",
@@ -12205,6 +12739,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000535",
   "q": "The pH optimum of an enzyme usually reflects:",
   "options": [
    "The pKa of the substrate.",
@@ -12227,6 +12762,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000536",
   "q": "The presence of lactate dehydrogenase isoenzyme 1 (LD1) in the plasma is a marker for damage to the:",
   "options": [
    "Liver",
@@ -12249,6 +12785,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000537",
   "q": "The primary structure of a protein is best determined by:",
   "options": [
    "Gel electrophoresis",
@@ -12271,6 +12808,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000538",
   "q": "The process by which the double helix of a chromosome crosses over on itself to relieve torsional strain is known as:",
   "options": [
    "Denaturation",
@@ -12293,6 +12831,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000539",
   "q": "The process in which proteins are absorbed and transported:",
   "options": [
    "Osmosis",
@@ -12315,6 +12854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000540",
   "q": "The pyrimidine base common to both DNA and RNA is:",
   "options": [
    "Adenine",
@@ -12337,6 +12877,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000541",
   "q": "The rate of an enzyme-catalyzed reaction is directly proportional to enzyme concentration when:",
   "options": [
    "Substrate concentration is limiting",
@@ -12359,6 +12900,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000542",
   "q": "The RDA of calcium for a healthy adult (19-50 years) is approximately:",
   "options": [
    "200-400 mg/day",
@@ -12381,6 +12923,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000543",
   "q": "The regulation of ribonucleotide reductase is complex. Which molecule acts as an overall inhibitor of the enzyme’s catalytic activity at its \"activity site\"?",
   "options": [
    "ATP",
@@ -12403,6 +12946,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000544",
   "q": "The sequence of linked dNMPs in a single strand of DNA is referred to as which level of organization?",
   "options": [
    "Primary structure",
@@ -12425,6 +12969,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000545",
   "q": "The stacking of hydrophobic bases in the interior of the DNA molecule serves what primary purpose?",
   "options": [
    "Providing energy for replication",
@@ -12447,6 +12992,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000546",
   "q": "The structural difference between the pentose sugars found in DNA and RNA is localized to a specific carbon atom. A hydroxyl group is replaced by a hydrogen atom at which position?",
   "options": [
    "Carbon 1'",
@@ -12469,6 +13015,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000547",
   "q": "The synthesis of RNA from a DNA template is a highly selective process. The complete set of RNA transcripts expressed by a genome is referred to as the:",
   "options": [
    "Proteome",
@@ -12491,6 +13038,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000548",
   "q": "The synthetic analog 5-fluorouracil is frequently used in cancer chemotherapy. What is the precise biochemical mechanism by which this drug inhibits DNA synthesis?",
   "options": [
    "It inhibits ribonucleotide reductase directly.",
@@ -12513,6 +13061,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000549",
   "q": "The temperature at which one half of the helical structure of a DNA sample is lost and single-stranded regions are formed is called the:",
   "options": [
    "Denaturation point",
@@ -12535,6 +13084,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000550",
   "q": "The tertiary structure of a protein refers to:",
   "options": [
    "The linear amino-acid sequence",
@@ -12557,6 +13107,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000551",
   "q": "The tertiary structure of tRNA is often described as being in which of the following shapes?",
   "options": [
    "Cloverleaf",
@@ -12579,6 +13130,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000552",
   "q": "The toxin from Vibrio cholerae causes excess cAMP production in intestinal cells by which mechanism?",
   "options": [
    "Inactivating the Gi protein",
@@ -12601,6 +13153,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000553",
   "q": "The turnover number, or kcat, of an enzyme is a measure of its catalytic efficiency. It is defined as the number of:",
   "options": [
    "Substrate molecules converted to product per enzyme molecule per second",
@@ -12623,6 +13176,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000554",
   "q": "The vitamin which participate in enzymatic reactions involving one carbon metabolism is .",
   "options": [
    "Thiamine",
@@ -12645,6 +13199,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000555",
   "q": "The zigzag appearance of the Z-DNA backbone is primarily a result of:",
   "options": [
    "10 base pairs per turn",
@@ -12667,6 +13222,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000556",
   "q": "Under what conditions is the A-form of DNA typically produced from the standard B-form?",
   "options": [
    "High temperature",
@@ -12689,6 +13245,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000557",
   "q": "Unlike eukaryotic cells, which contain a well-defined nucleus surrounded by a perinuclear membrane, prokaryotic cells are characterized by which of the following features?",
   "options": [
    "Presence of histones",
@@ -12711,6 +13268,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000558",
   "q": "VitB12 is made up of corrin ring that is connected to methylene bridge.the central atom of corrin ring is",
   "options": [
    "iron",
@@ -12731,6 +13289,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000559",
   "q": "What happens to the G-alpha subunit after it hydrolyzes its bound GTP to GDP?",
   "options": [
    "It remains bound to the effector enzyme",
@@ -12753,6 +13312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000560",
   "q": "What is the effect of an enzyme on the standard free energy change (ΔG°) of a reaction?",
   "options": [
    "It makes ΔG° more negative, making the reaction more spontaneous.",
@@ -12775,6 +13335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000561",
   "q": "What is the function of cAMP in signal transduction?",
   "options": [
    "Activation of Gi subunit",
@@ -12797,6 +13358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000562",
   "q": "What is the function of the –CCA sequence located at the 3′ end of all mature tRNA molecules?",
   "options": [
    "It serves as the anticodon for mRNA binding.",
@@ -12819,6 +13381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000563",
   "q": "What is the fundamental unit of eukaryotic chromatin structure?",
   "options": [
    "The gene",
@@ -12841,6 +13404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000564",
   "q": "What is the outcome of Gi protein activation in hepatocytes?",
   "options": [
    "Increased PKA activity",
@@ -12863,6 +13427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000565",
   "q": "What is the sedimentation coefficient (S value) of a complete eukaryotic ribosome?",
   "options": [
    "50S",
@@ -12885,6 +13450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000566",
   "q": "What is the sedimentation coefficient of the large ribosomal subunit in eukaryotic cells, and which rRNA species does it contain?",
   "options": [
    "50S; contains 23S and 5S rRNA",
@@ -12907,6 +13473,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000567",
   "q": "When a nucleoside is converted into a nucleotide monophosphate, a phosphate group is added via an ester linkage. To which specific part of the pentose sugar is this group attached?",
   "options": [
    "1'-hydroxyl group",
@@ -12929,6 +13496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000568",
   "q": "When DNA is wound nearly twice around the histone octamer to form a nucleosome, it results in a specific change in the helical turns. This process directly causes:",
   "options": [
    "Positive supercoiling",
@@ -12951,6 +13519,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000569",
   "q": "When the substrate concentration is much lower than the Km ([S] << Km), the rate of the reaction is:",
   "options": [
    "Zero order with respect to substrate",
@@ -12973,6 +13542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000570",
   "q": "Which amino acid contains two chiral (asymmetric) carbon atoms?",
   "options": [
    "Glycine",
@@ -12995,6 +13565,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000571",
   "q": "Which antibiotic inhibits transcription initiation by intercalating between DNA bases, interfering with DNA/RNA synthesis?",
   "options": [
    "Rifampin",
@@ -13017,6 +13588,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000572",
   "q": "Which base is found in RNA but is absent in the double-stranded DNA molecule?",
   "options": [
    "Adenine",
@@ -13039,6 +13611,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000573",
   "q": "Which best describes isoenzymes?",
   "options": [
    "Enzymes that catalyze different reactions but have identical structures",
@@ -13061,6 +13634,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000574",
   "q": "Which best explains the antioxidant action of vitamin E?",
   "options": [
    "It forms a stable radical that can be reduced back to active vitamin E by vitamin C",
@@ -13083,6 +13657,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000575",
   "q": "Which biochemical feature of ribonucleic acid (RNA) renders it susceptible to alkaline hydrolysis, a property that distinguishes it from the relatively resistant deoxyribonucleic acid (DNA)?",
   "options": [
    "The presence of uracil instead of thymine",
@@ -13105,6 +13680,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000576",
   "q": "Which characteristic is common to both insulin and glucagon regarding their chemical nature as signals?",
   "options": [
    "Both are steroid-based",
@@ -13127,6 +13703,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000577",
   "q": "Which class of enzymes is responsible for the phosphorylation of other proteins using ATP as a donor?",
   "options": [
    "Phosphatases",
@@ -13149,6 +13726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000578",
   "q": "Which class of histone proteins is described as being the most tissue-specific and species-specific, playing a vital role in facilitating the packing of nucleosomes into compact structures?",
   "options": [
    "H2A",
@@ -13171,6 +13749,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000579",
   "q": "Which coenzyme contains sulphur as an essential structural component?",
   "options": [
    "Coenzyme A",
@@ -13193,6 +13772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000580",
   "q": "Which component of the DNA double helix is positioned on the exterior of the molecule to interact with the aqueous environment?",
   "options": [
    "Hydrophobic nitrogenous bases",
@@ -13215,6 +13795,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000581",
   "q": "Which component of the G-protein signaling cascade is characterized by having seven transmembrane alpha-helices?",
   "options": [
    "The G-alpha subunit",
@@ -13237,6 +13818,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000582",
   "q": "Which component of the spliceosome is responsible for recognizing the consensus sequences at the 5′ and 3′ ends of an intron to facilitate splicing?",
   "options": [
    "tRNAi",
@@ -13259,6 +13841,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000583",
   "q": "Which correctly describes the peptide bond's -C=O and -NH groups?",
   "options": [
    "Both are charged",
@@ -13281,6 +13864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000584",
   "q": "Which enzyme class is responsible for removing supercoils in the helix by transiently cleaving one or both DNA strands?",
   "options": [
    "DNA polymerases",
@@ -13303,6 +13887,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000585",
   "q": "Which enzyme is a highly sensitive and specific indicator of damage to cardiac tissue following a myocardial infarction?",
   "options": [
    "Alanine aminotransferase (ALT)",
@@ -13325,6 +13910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000586",
   "q": "Which enzyme is responsible for converting ATP to the second messenger cyclic AMP (cAMP)?",
   "options": [
    "Phospholipase C",
@@ -13347,6 +13933,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000587",
   "q": "Which enzyme is responsible for the final processing of double-stranded pre-miRNA into mature, short (~22 nucleotide) miRNA in the cytoplasm?",
   "options": [
    "Drosha",
@@ -13369,6 +13956,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000588",
   "q": "Which eukaryotic RNA polymerase is responsible for the synthesis of the precursors for both mRNA and microRNA (miRNA)?",
   "options": [
    "RNA polymerase I",
@@ -13391,6 +13979,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000589",
   "q": "Which eukaryotic RNA species is synthesized in the nucleus but functions in the cytoplasm to associate with the RISC complex for gene silencing?",
   "options": [
    "snRNA",
@@ -13413,6 +14002,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000590",
   "q": "Which event occurs immediately after a ligand binds to a G protein-coupled receptor?",
   "options": [
    "Hydrolysis of GTP to GDP",
@@ -13435,6 +14025,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000591",
   "q": "Which form of DNA can occur naturally in regions with alternating purines and pyrimidines, such as poly GC sequences?",
   "options": [
    "A-DNA",
@@ -13457,6 +14048,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000592",
   "q": "Which form of DNA is most likely to be found in DNA-RNA hybrids or double-stranded RNA regions?",
   "options": [
    "A-form",
@@ -13479,6 +14071,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000593",
   "q": "Which form of RNA is highly heterogeneous in size and sequence, serving as the template for protein synthesis by carrying information from DNA?",
   "options": [
    "rRNA",
@@ -13501,6 +14094,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000594",
   "q": "Which form of signaling involves neurotransmitters being released at specialized junctions between nerve cells and target cells?",
   "options": [
    "Paracrine",
@@ -13523,6 +14117,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000595",
   "q": "Which form of topoisomerase does not require ATP and relaxes supercoils by creating a transient nick in only one strand?",
   "options": [
    "DNA Gyrase",
@@ -13545,6 +14140,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000596",
   "q": "Which is NOT a major buffer system of blood?",
   "options": [
    "Bicarbonate buffer",
@@ -13567,6 +14163,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000597",
   "q": "Which is true concerning inhibition of ACE by captopril?",
   "options": [
    "It increases blood pressure",
@@ -13589,6 +14186,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000598",
   "q": "Which level of DNA organization is formed when DNA is wound nearly twice around an octameric core of histone proteins?",
   "options": [
    "Nucleofilament",
@@ -13611,6 +14209,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000599",
   "q": "Which mechanism of intercellular communication is characterized by the transmission of signals between the cytoplasms of adjacent cells via specialized channels?",
   "options": [
    "Endocrine signaling",
@@ -13633,6 +14232,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000600",
   "q": "Which molecule serves as the source of nitrogen for the synthesis of nitric oxide, a local mediator in the vascular endothelium?",
   "options": [
    "Lysine",
@@ -13655,6 +14255,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000601",
   "q": "Which of the following base pairs is held together by three hydrogen bonds, contributing to higher structural stability?",
   "options": [
    "Adenine and Thymine",
@@ -13677,6 +14278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000602",
   "q": "Which of the following coenzymes is derived from the vitamin Niacin?",
   "options": [
    "FAD",
@@ -13699,6 +14301,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000603",
   "q": "Which of the following describes the covalent linkage that joins the deoxyribose of one nucleotide to the deoxyribose of an adjacent nucleotide?",
   "options": [
    "5'-to-5' phosphodiester bond",
@@ -13721,6 +14324,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000604",
   "q": "Which of the following describes the relationship between the tRNA anticodon and the mRNA codon during translation?",
   "options": [
    "Parallel and complementary",
@@ -13743,6 +14347,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000605",
   "q": "Which of the following enzymes would you expect to find in the lysosomes of a cell?",
   "options": [
    "TCA cycle enzymes",
@@ -13765,6 +14370,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000606",
   "q": "Which of the following factors is primarily responsible for the high specificity of enzymes for their substrates?",
   "options": [
    "The presence of a metal ion in the active site",
@@ -13787,6 +14393,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000607",
   "q": "Which of the following hormone has cell surface receptors:",
   "options": [
    "Epinephrine",
@@ -13809,6 +14416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000608",
   "q": "Which of the following interactions is a major factor in stabilizing the double helix by occurring between the planes of the stacked rings?",
   "options": [
    "Phosphodiester linkages",
@@ -13831,6 +14439,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000609",
   "q": "Which of the following is a characteristic of the enzyme-substrate (ES) complex according to the induced fit model?",
   "options": [
    "The active site is a rigid lock into which the substrate fits perfectly.",
@@ -13853,6 +14462,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000610",
   "q": "Which of the following is a common allosteric inhibitor of the glycolytic enzyme Phosphofructokinase-1?",
   "options": [
    "AMP",
@@ -13875,6 +14485,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000611",
   "q": "Which of the following is a function of the 3′ poly-A tail found on eukaryotic messenger RNA?",
   "options": [
    "Directing the ribosome to the start codon",
@@ -13897,6 +14508,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000612",
   "q": "Which of the following is acute phase response protein raised in inflammatory responses?",
   "options": [
    "C reactive protein",
@@ -13919,6 +14531,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000613",
   "q": "Which of the following is an example of a \"trans-acting\" molecule in DNA regulation?",
   "options": [
    "Promoter",
@@ -13941,6 +14554,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000614",
   "q": "Which of the following is an example of an irreversible inhibitor that forms covalent bonds with the enzyme?",
   "options": [
    "Ibuprofen binding to cyclooxygenase",
@@ -13963,6 +14577,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000615",
   "q": "Which of the following is true about enzymes following sigmoidal kinetics?",
   "options": [
    "They follow the Michaelis-Menten model.",
@@ -13985,6 +14600,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000616",
   "q": "Which of the following is true regarding the composition of a nucleotide in an RNA molecule?",
   "options": [
    "It contains a deoxyribose sugar and thymine.",
@@ -14007,6 +14623,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000617",
   "q": "Which of the following is true regarding the structural differences between A-DNA and B-DNA?",
   "options": [
    "A-DNA is left-handed",
@@ -14029,6 +14646,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000618",
   "q": "Which of the following is true regarding the total amount of purines and pyrimidines in any double-stranded DNA sample?",
   "options": [
    "Purines always exceed pyrimidines",
@@ -14051,6 +14669,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000619",
   "q": "Which of the following statements about DNA B form is correct:",
   "options": [
    "DNA B form has a zigzag backbone",
@@ -14073,6 +14692,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000620",
   "q": "Which of the following statements best describes the \"Transition State\" of a chemical reaction?",
   "options": [
    "A stable intermediate that can be isolated from the reaction mixture",
@@ -14095,6 +14715,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000621",
   "q": "Which of the following statements best describes the difference between a chromatid and a chromosome in the context of the cell cycle?",
   "options": [
    "DNA is single-stranded in a chromatid but double-stranded in a chromosome.",
@@ -14117,6 +14738,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000622",
   "q": "Which of the following structures is specifically present in eukaryotic cells and serves as the major site where ribosomal RNA is synthesized and ribosomal sub-units are assembled?",
   "options": [
    "Nucleoid",
@@ -14139,6 +14761,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000623",
   "q": "Which type of collagen is present/used in formation of early granulation tissue and a young scar?",
   "options": [
    "III",
@@ -14160,6 +14783,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000624",
   "q": "Which part of an enzyme molecule is specifically responsible for binding the substrate and providing the amino acid side chains that participate directly in the chemical catalysis?",
   "options": [
    "Regulatory subunit",
@@ -14182,6 +14806,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000625",
   "q": "Which plasma or structural protein is LEAST likely to be a glycoprotein?",
   "options": [
    "Collagen",
@@ -14204,6 +14829,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000626",
   "q": "Which receptor's deficiency can disrupt the alpha-oxidation pathway and lead to Refsum disease by failing to import proteins into the peroxisome?",
   "options": [
    "Mannose 6-P receptor",
@@ -14226,6 +14852,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000627",
   "q": "Which residues best explain the buffering action of haemoglobin at physiological pH?",
   "options": [
    "Glutamine residues",
@@ -14248,6 +14875,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000628",
   "q": "Which second messenger remains associated with the plasma membrane to help activate Protein Kinase C (PKC)?",
   "options": [
    "IP₃",
@@ -14270,6 +14898,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000629",
   "q": "Which second messenger system is specifically initiated by the binding of epinephrine to alpha-1 adrenergic receptors?",
   "options": [
    "Adenylyl cyclase system",
@@ -14292,6 +14921,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000630",
   "q": "Which signaling pathway is antagonized by insulin through the activation of phosphodiesterase, which degrades cAMP?",
   "options": [
    "Gq pathway",
@@ -14314,6 +14944,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000631",
   "q": "Which small RNA molecules are localized in the nucleolus and function primarily to facilitate the base and sugar modifications required for the maturation of rRNA?",
   "options": [
    "snRNA",
@@ -14336,6 +14967,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000632",
   "q": "Which species of RNA makes up approximately 80% of the total RNA found in a typical cell?",
   "options": [
    "mRNA",
@@ -14358,6 +14990,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000633",
   "q": "Which specific histone protein is not part of the nucleosome core but binds to the linker DNA between \"beads\"?",
   "options": [
    "H2A",
@@ -14380,6 +15013,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000634",
   "q": "Which specific protein complex is recruited by the guide strand of a microRNA to facilitate the degradation or translational repression of a target mRNA?",
   "options": [
    "Spliceosome",
@@ -14402,6 +15036,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000635",
   "q": "Which statement about peptides/amino acids is INCORRECT?",
   "options": [
    "Proline often disrupts alpha-helices due to its rigid cyclic structure",
@@ -14424,6 +15059,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000636",
   "q": "Which statement accurately describes the \"Wobble Hypothesis\" regarding the interaction between the tRNA anticodon and the mRNA codon?",
   "options": [
    "The first base of the codon pairs strictly with the third base of the anticodon.",
@@ -14446,6 +15082,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000637",
   "q": "Which statement regarding activation energy (Ea) is true?",
   "options": [
    "It is the energy difference between reactants and products",
@@ -14468,6 +15105,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000638",
   "q": "Which statement regarding protein folding and post-translational modification is INCORRECT?",
   "options": [
    "Only a few unusual proteins, such as collagen, require post-translational processing by partial proteolysis to attain their mature conformation",
@@ -14490,6 +15128,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000639",
   "q": "Which statement regarding Z-DNA is correct?",
   "options": [
    "It is right-handed",
@@ -14512,6 +15151,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000640",
   "q": "Which structural form of DNA is a left-handed helix that contains 12 base pairs per turn and a zigzag phosphate backbone?",
   "options": [
    "A-DNA",
@@ -14534,6 +15174,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000641",
   "q": "Which structural form of DNA is a right-handed helix with 10 base pairs per 360-degree turn and bases perpendicular to the helical axis?",
   "options": [
    "A-form",
@@ -14556,6 +15197,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000642",
   "q": "Which structure in the plasma membrane functions to organize and regulate membrane signaling and trafficking as laterally mobile microdomains?",
   "options": [
    "Nuclear pores",
@@ -14578,6 +15220,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000643",
   "q": "Which synthetic analog is used to treat gout by inhibiting xanthine oxidase, thereby reducing the production of uric acid?",
   "options": [
    "Probenecid",
@@ -14600,6 +15243,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000644",
   "q": "Which type of enzyme inhibition involves the inhibitor binding to the same site as the substrate?",
   "options": [
    "Noncompetitive inhibition",
@@ -14622,6 +15266,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000645",
   "q": "Which vitamin provides the cofactor for reduction reactions in fatty acid synthesis?",
   "options": [
    "Folate",
@@ -14644,6 +15289,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000646",
   "q": "While both prokaryotic and eukaryotic cells possess ribosomes, what is the characteristic arrangement of these structures in eukaryotic cells that is absent in prokaryotes?",
   "options": [
    "They are absent from the cytoplasm",
@@ -14666,6 +15312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000647",
   "q": "While chromosomal DNA is typically linear in eukaryotes, where is circular double-stranded DNA found in human cells?",
   "options": [
    "Nucleolus",
@@ -14688,6 +15335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000648",
   "q": "While documenting a patient’s genetic sequence, a laboratory technician writes the bases from left to right. By convention, the sequence of a DNA strand is always written in which direction?",
   "options": [
    "3′ to 5′",
@@ -14710,6 +15358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000649",
   "q": "Why do extremes of pH (highly acidic or highly basic) typically lead to a loss of enzymatic activity?",
   "options": [
    "They increase the activation energy.",
@@ -14732,6 +15381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000650",
   "q": "Why does single-stranded DNA (ssDNA) show a higher relative absorbance at 260 nm than double-stranded DNA (dsDNA)?",
   "options": [
    "ssDNA has more phosphate groups",
@@ -14754,6 +15404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000651",
   "q": "A 10-year-old child has mottled, discoloured teeth with enamel changes from excess fluoride exposure. Most likely diagnosis?",
   "options": [
    "Amelogenesis imperfecta",
@@ -14776,6 +15427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000652",
   "q": "A 2-year-old has recurrent diarrhoea, periorificial dermatitis and alopecia diagnosed as acrodermatitis enteropathica. This is due to deficiency of:",
   "options": [
    "Iron",
@@ -14798,6 +15450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000653",
   "q": "A 22-year-old woman has fatigue, jaundice and abdominal pain with liver disease and copper deposition in tissues. Pathophysiology is:",
   "options": [
    "Haemochromatosis due to iron overload",
@@ -14820,6 +15473,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000654",
   "q": "A 55-year-old has symmetric pain of wrists and MCP joints, worse in the morning and improving with activity. Most likely diagnosis?",
   "options": [
    "Osteoarthritis",
@@ -14842,6 +15496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000655",
   "q": "A child has light skin/hair, intellectual disability and musty-smelling urine. Metabolism of which amino acid is defective?",
   "options": [
    "Tyrosine",
@@ -14864,6 +15519,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000656",
   "q": "A child with Bitot spots and keratinisation of epithelium from vitamin A deficiency has mainly affected which process?",
   "options": [
    "Epithelial differentiation",
@@ -14886,6 +15542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000657",
   "q": "A patient has muscular weakness, numbness, low vitamin D, calcium and phosphate, with multiple fractures. Which test best assesses the underlying parathyroid response?",
   "options": [
    "Serum PTH level",
@@ -14908,6 +15565,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000658",
   "q": "A physician advising an elderly woman on prevention of osteoporosis should suggest which micronutrient in particular?",
   "options": [
    "Vitamin A",
@@ -14930,6 +15588,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000659",
   "q": "Aggregates of amyloid-beta in beta-pleated sheets causing neurodegeneration occur in which disease?",
   "options": [
    "Osteogenesis imperfecta",
@@ -14952,6 +15611,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000660",
   "q": "Amyloid precursor protein is cleaved to produce amyloid-beta primarily by which enzyme (with gamma-secretase)?",
   "options": [
    "Alpha-secretase",
@@ -14974,6 +15634,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000661",
   "q": "ATP7A gene mutations in Menkes disease cause disease mainly by:",
   "options": [
    "Copper accumulation in the liver",
@@ -14996,6 +15657,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000662",
   "q": "Based on axial ratio, which of the following is a FIBROUS protein (the rest are globular)?",
   "options": [
    "Insulin",
@@ -15018,6 +15680,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000663",
   "q": "Breaking of disulfide bonds disrupts which level of protein structure?",
   "options": [
    "Primary structure",
@@ -15040,6 +15703,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000664",
   "q": "Calcium absorption from the intestine is increased by:",
   "options": [
    "Calcitriol (active vitamin D)",
@@ -15062,6 +15726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000665",
   "q": "Deficiency of which trace mineral may cause impaired bone development and skeletal abnormalities (cofactor for cartilage/bone enzymes)?",
   "options": [
    "Manganese",
@@ -15084,6 +15749,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000666",
   "q": "Fibrous proteins such as collagen and elastin are structural because they are:",
   "options": [
    "Insoluble in water due to rigid extensive hydrogen bonding",
@@ -15106,6 +15772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000667",
   "q": "Hepatic synthesis of prothrombin and clotting factors II, VII, IX and X requires which vitamin?",
   "options": [
    "Vitamin A",
@@ -15128,6 +15795,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000668",
   "q": "Hypercalcaemia in infants from excessive supplementation is caused by toxicity of which vitamin?",
   "options": [
    "Vitamin A",
@@ -15150,6 +15818,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000669",
   "q": "In organometallic complexes, the surrounding ligands can modify/tune the redox potential of transition metal ions, thereby allowing them to:",
   "options": [
    "Be optimised for specific catalytic tasks",
@@ -15172,6 +15841,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000670",
   "q": "In target tissues, T4 is converted to the active T3 by selenium-containing enzymes known as:",
   "options": [
    "Hydrases",
@@ -15194,6 +15864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000671",
   "q": "Isoniazid therapy for tuberculosis causes peripheral neuropathy and sideroblastic anaemia due to deficiency of which vitamin?",
   "options": [
    "Pyridoxine (vitamin B6)",
@@ -15216,6 +15887,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000672",
   "q": "Maple syrup urine disease is caused by defective metabolism (decarboxylation) of:",
   "options": [
    "Acidic amino acids",
@@ -15238,6 +15910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000673",
   "q": "Most enzymes, being proteins, have which structure?",
   "options": [
    "Globular with irregular amino acid sequence",
@@ -15260,6 +15933,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000674",
   "q": "Osteomyelitis (inflammation of bone and marrow, almost always infective) in adults is most commonly caused by:",
   "options": [
    "Streptococcus pneumoniae",
@@ -15282,6 +15956,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000675",
   "q": "Protein denaturation refers to:",
   "options": [
    "Alteration of primary structure",
@@ -15304,6 +15979,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000676",
   "q": "The amino acid sequence of a protein represents which level of protein structure?",
   "options": [
    "Primary structure",
@@ -15325,6 +16001,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000677",
   "q": "The amount of thiamine (vitamin B1) in the body can be assessed by measuring:",
   "options": [
    "Serum ferritin",
@@ -15347,6 +16024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000678",
   "q": "The stability of the folded protein structure is due to:",
   "options": [
    "Multiple weak non-covalent forces combined",
@@ -15369,6 +16047,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000679",
   "q": "Which amino acids are especially abundant in collagen?",
   "options": [
    "Glycine and proline (plus hydroxyproline)",
@@ -15391,6 +16070,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000680",
   "q": "Which combination is required for synthesis of triiodothyronine (T3) in the thyroid?",
   "options": [
    "MIT + MIT",
@@ -15413,6 +16093,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000681",
   "q": "Which mineral potentiates the action of insulin (glucose tolerance factor)?",
   "options": [
    "Cobalt",
@@ -15435,6 +16116,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000682",
   "q": "Which of the following is a sulfur-containing amino acid?",
   "options": [
    "Glycine",
@@ -15457,6 +16139,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000683",
   "q": "Which vitamin acts as the principal lipid-soluble antioxidant in cell membranes?",
   "options": [
    "Vitamin A",
@@ -15479,6 +16162,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000684",
   "q": "A 5-year-old child presents with dry scaly skin indicating essential fatty acid deficiency. What could be the related manifestation?",
   "options": [
    "Eczemic-like dermatitis",
@@ -15500,6 +16184,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000685",
   "q": "A child with \"flag sign\" in hair, moon face and flaky paint dermatosis most likely has:",
   "options": [
    "Marasmus",
@@ -15522,6 +16207,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000686",
   "q": "A drug mimicking an endothelial eicosanoid that causes vasodilation and decreases platelet aggregation mimics:",
   "options": [
    "Leukotriene B4",
@@ -15544,6 +16230,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000687",
   "q": "A patient with gouty arthritis generates eicosanoids that counteract leukotriene-mediated neutrophil recruitment and resolve inflammation. This anti-inflammatory role is of:",
   "options": [
    "Leukotrienes",
@@ -15566,6 +16253,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000688",
   "q": "A person with a sedentary lifestyle eats large amounts of fried food. His lipid profile shows high TAG, high LDL-C, and low HDL-C. Which component is involved in this?",
   "options": [
    "Monounsaturated fatty acid",
@@ -15588,6 +16276,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000689",
   "q": "Glycolipids have alcohol:",
   "options": [
    "Sphingosine",
@@ -15608,6 +16297,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000690",
   "q": "Hepatosplenomegaly with wrinkled tissue-paper macrophages accumulating glucosylceramide (glucocerebroside) indicates:",
   "options": [
    "Fabry disease",
@@ -15630,6 +16320,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000691",
   "q": "Obesity is most commonly associated with:",
   "options": [
    "Iron-deficiency anaemia",
@@ -15652,6 +16343,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000692",
   "q": "Phosphatidylserine appearing on the outer leaflet of the cell membrane indicates:",
   "options": [
    "Apoptosis",
@@ -15674,6 +16366,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000693",
   "q": "The respiratory quotient for carbohydrate metabolism is:",
   "options": [
    "0.5",
@@ -15695,6 +16388,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000694",
   "q": "Which eicosanoid is mainly formed from the linoleic-acid family through the cyclooxygenase pathway (series-1 prostaglandins)?",
   "options": [
    "Prostaglandin E1 (PGE1)",
@@ -15717,6 +16411,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000695",
   "q": "Which essential fatty acid is involved in normal neuronal membrane and retina function?",
   "options": [
    "Linoleic acid",
@@ -15739,6 +16434,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000696",
   "q": "Which of the following are common symptoms of essential fatty acid deficiency?",
   "options": [
    "Hyperpigmentation, night blindness, renal stones",
@@ -15760,6 +16456,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000697",
   "q": "Which of the following fatty acids has the highest melting point?",
   "options": [
    "Oleic acid",
@@ -15782,6 +16479,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000698",
   "q": "Which of the following is NOT a property of enzymes?",
   "options": [
    "They are regulated by effectors",
@@ -15804,6 +16502,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000699",
   "q": "A 22 year old college student was experiencing extreme fatigue. Since she had a history of anemia and intermittent blood streaked stool. The CBC results can be seen; RBC =3.48, L= 3.80 - 5.20 x 106/uL, HGB= 5.3g/dL, HCT= 20.1 L, MCV= 57.9 fL, MCH= 15.2, MCHC= 26.2%, RDW =21.1",
   "options": [
    "Macrocytic normochromic anemia",
@@ -15825,6 +16524,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000700",
   "q": "A baby has blood group O his parents might have",
   "options": [
    "AB O",
@@ -15847,6 +16547,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000701",
   "q": "A Colony-forming unit-erythrocyte is defined as;",
   "options": [
    "Pro-erythroblast in differentiation stage",
@@ -15868,6 +16569,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000702",
   "q": "A patient appears pale and fragile. The diagnosis is anemia. What is anemia",
   "options": [
    "decrease in RBC count or haemoglobin or both",
@@ -15888,6 +16590,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000703",
   "q": "A physician advised a routine work-up for a 4-year-old fatigued boy. Increased reticulocyte count with low haemoglobin suggests:",
   "options": [
    "Hemolytic anaemia",
@@ -15908,6 +16611,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000704",
   "q": "According to Maslow's hierarchy of needs, the first and most basic level of need is:",
   "options": [
    "Safety need",
@@ -15930,6 +16634,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000705",
   "q": "Aqua porins permit rapid passage of water through cell membrane but the pores are too narrow to permit passage of;",
   "options": [
    "Dehydrated potassium",
@@ -15951,6 +16656,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000706",
   "q": "Circulatory failure in polycythemia is due to sluggish flow of blood decreasing rate of venous return due to;",
   "options": [
    "Increased hemoglobin",
@@ -15972,6 +16678,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000707",
   "q": "Core body temperature is measured through",
   "options": [
    "Rectum",
@@ -15993,6 +16700,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000708",
   "q": "Each hemoglobin molecule transports oxygen;",
   "options": [
    "Seventy oxygen free radicals",
@@ -16014,6 +16722,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000709",
   "q": "Extra corpuscular Hb in plasma is bound to",
   "options": [
    "Albumin",
@@ -16036,6 +16745,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000710",
   "q": "Iron is released from macrophages into blood and stored in form of ferritin while porphyrin is converted by macrophages into;",
   "options": [
    "Pyrrole",
@@ -16057,6 +16767,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000711",
   "q": "MCV 68 fl MCH 20 MCHC 28 Type of anemia..",
   "options": [
    "Hemolytic",
@@ -16079,6 +16790,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000712",
   "q": "Mechanism of gastric acid secretion in stomach is best example of;",
   "options": [
    "Secondary Active transport of potassium ion",
@@ -16100,6 +16812,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000713",
   "q": "Parenteral injections include:",
   "options": [
    "Buccal cavity",
@@ -16120,6 +16833,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000714",
   "q": "Reabsorption of glucose & amino acids in PCT & intestinal mucosa; is due to;",
   "options": [
    "Glucose-amino acid Co-transport mechanism",
@@ -16141,6 +16855,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000715",
   "q": "The actual habitat in which an organism metabolizes , grows and then transported into a susceptible host by a process called :",
   "options": [
    "Contamination",
@@ -16163,6 +16878,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000716",
   "q": "The freezing of vascular smooth muscle causes",
   "options": [
    "Vasoconstriction",
@@ -16185,6 +16901,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000717",
   "q": "The presence of acute inflammation at a site is confirmed by:",
   "options": [
    "Neutrophils",
@@ -16205,6 +16922,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000718",
   "q": "The range of contraction of a muscle is increased by:",
   "options": [
    "Increase in number of fibres",
@@ -16225,6 +16943,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000719",
   "q": "This is CBC picture of a 45 years female with uterine fibroids since 5 years (WBC 5.5, RBC 4.28 L, HGB 9.7 L, HCT 29.9 L, MCV 69.7 L, MCH 22.6 L, MCHC 32.4 L, RDW 18.4 H, PLT 331). Anemia might be corrected with;",
   "options": [
    "Spleenectomy (removing spleen)",
@@ -16246,6 +16965,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000720",
   "q": "which neurotransmitters involved in release of UCP from mitochondria?",
   "options": [
    "Ach",
@@ -16266,6 +16986,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000721",
   "q": "Which of the following is a correct statement about basal metabolic rate (BMR)?",
   "options": [
    "It increases in old age",
@@ -16286,6 +17007,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000722",
   "q": "A 22-year-old marathon runner collapses after finishing a race on a hot, humid day. On examination, he is confused, his skin is dry and hot, blood pressure is low, Elevated body temperature and signs of dehydration. Which of the following best explains the failure of homeostatic mechanisms that led to his condition?",
   "options": [
    "Excessive sympathetic inhibition of sweat glands",
@@ -16307,6 +17029,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000723",
   "q": "A 3-month-old infant presents with severe muscle weakness, hypotonia, and delayed developmental milestones. Laboratory tests reveal elevated levels of very long-chain fatty acids in the plasma. Which of the following organelles is most likely dysfunctional in its physiological role?",
   "options": [
    "Lysosome – Protein synthesis",
@@ -16328,6 +17051,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000724",
   "q": "A fence that prevents diffusion of plasma membrane proteins between apical and basal regions of epithelial cells is;",
   "options": [
    "Tight junctions",
@@ -16351,6 +17075,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000725",
   "q": "A local anesthetic is applied to a nerve fiber, reducing Na+ channel opening probability. Conduction fails when:",
   "options": [
    "Membrane potential becomes positive",
@@ -16373,6 +17098,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000726",
   "q": "A muscle shows weakened contraction and prolonged relaxation with repetitive stimulation. This is best explained by:",
   "options": [
    "Fatigue",
@@ -16394,6 +17120,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000727",
   "q": "A nerve fiber depolarized to a level close to threshold but no action potential is generated, the most likely explanation is:",
   "options": [
    "Increased fast voltage-gated Na+ channel availability",
@@ -16416,6 +17143,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000728",
   "q": "A neuron receives repeated subthreshold depolarizations reaching -70 mV but never -65 mV. Absence of action potential in this condition is due to:",
   "options": [
    "Na+ channels are fully activated",
@@ -16438,6 +17166,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000729",
   "q": "A non-depolarising neuromuscular blocker used for intubation acts by:",
   "options": [
    "Irreversible inhibition of acetylcholinesterase",
@@ -16460,6 +17189,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000730",
   "q": "A patient develops severe hypocalcemia due to renal failure. Option best explaining the altered neuromuscular excitability is:",
   "options": [
    "Increased Na+ channel activation threshold → decreased excitability",
@@ -16482,6 +17212,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000731",
   "q": "A patient presents with complete loss of motor, sensory, and autonomic function after nerve crush injury. Histology shows intact endoneurium but disrupted myelin and axonal continuity. Which classification best fits this injury?",
   "options": [
    "Neurapraxia (Seddon) / Sunderland Grade I",
@@ -16504,6 +17235,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000732",
   "q": "A peripheral nerve can conduct impulses repetitively for long periods without loss of response; underlying physiology is:",
   "options": [
    "Action potentials do not significantly deplete cellular energy stores",
@@ -16526,6 +17258,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000733",
   "q": "A peripheral nerve is cut. The sequence correctly representing the temporal progression of Wallerian degeneration in the distal segment is:",
   "options": [
    "Macrophage infiltration → axonal breakdown → myelin clearance → Schwann cell proliferation",
@@ -16548,6 +17281,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000734",
   "q": "A second action potential cannot occur immediately after the first as long as:",
   "options": [
    "Na+ gradient disappears instantly",
@@ -16570,6 +17304,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000735",
   "q": "A woman with perioral numbness, muscle cramps and serum calcium 7.8 mg/dL develops carpal spasm when a BP cuff is inflated above systolic pressure for 3 minutes. Which sign is tested?",
   "options": [
    "Chvostek's sign",
@@ -16592,6 +17327,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000736",
   "q": "After transection of a peripheral nerve axon, the earliest structural event occurring distal to the injury site in Wallerian degeneration is:",
   "options": [
    "Macrophage infiltration into the endoneurial space",
@@ -16614,6 +17350,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000737",
   "q": "An action potential initiated at the midpoint of a nerve fiber propagates in both directions. The primary mechanism responsible is:",
   "options": [
    "Active transport of Na+ along the axon",
@@ -16636,6 +17373,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000738",
   "q": "At a sarcomere length of about 1.5 micrometres, muscle tension is reduced mainly because:",
   "options": [
    "There is insufficient overlap between actin and myosin",
@@ -16658,6 +17396,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000739",
   "q": "At the threshold potential (~-65 mV), which condition is critical for triggering an action potential?",
   "options": [
    "Na+ efflux exceeds K+ influx",
@@ -16680,6 +17419,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000740",
   "q": "Basic difference between channel and carrier proteins is:",
   "options": [
    "Carrier proteins only transport substances down the concentration gradient while channel proteins in both directions",
@@ -16701,6 +17441,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000741",
   "q": "Cell membrane of adjacent cells are firmly fused together especially at apical margins of epithelial cells by;",
   "options": [
    "Chemical synapse",
@@ -16724,6 +17465,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000742",
   "q": "Cholinergic nerve fibers ending on or near sweat glandular cells cause;",
   "options": [
    "Concentration of sweat",
@@ -16745,6 +17487,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000743",
   "q": "Curare causes muscle paralysis by:",
   "options": [
    "Destroying acetylcholine",
@@ -16767,6 +17510,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000744",
   "q": "Donnan's effect justifies lack of intracellular negatively charged proteins would effect RMP as:",
   "options": [
    "RMP becomes more negative due to increased K+ efflux",
@@ -16789,6 +17533,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000745",
   "q": "During an action potential upstroke, Na+ permeability increases rapidly, but Of Cl- is minimal. The negligible contribution of Cl- to this phase is due to:",
   "options": [
    "Cl- ions are present in very low intracellular and extracellular concentrations",
@@ -16811,6 +17556,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000746",
   "q": "During exposure to cold, which of the following contributes most significantly to minimizing heat loss from the body?",
   "options": [
    "Increased alveolar ventilation",
@@ -16832,6 +17578,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000747",
   "q": "During high-frequency nerve stimulation, the progressive increase in heat production by the nerve fiber is due to:",
   "options": [
    "Increased passive diffusion of Na+ during depolarization",
@@ -16854,6 +17601,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000748",
   "q": "During rehabilitation a patient pushes against an immovable wall with full force. Which will change in the exercising muscle?",
   "options": [
    "Muscle length",
@@ -16875,6 +17623,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000749",
   "q": "Electrotonic conduction in excitable tissues fails to trigger a propagated spike at the axon hillock because of:",
   "options": [
    "Regenerative propagation of action potentials through voltage-gated Na+ channel activation",
@@ -16897,6 +17646,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000750",
   "q": "Energy released from ATP causes conformational change in the carrier which transports ions to the opposite side. This is characteristic feature of which mode of transport?",
   "options": [
    "Primary Active transport",
@@ -16918,6 +17668,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000751",
   "q": "Epinephrine causes vasoconstriction in some vascular beds and vasodilation in others mainly because:",
   "options": [
    "Different types of adrenergic receptors are present in different blood vessels",
@@ -16940,6 +17691,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000752",
   "q": "Following are the features of facilitated diffusion except;",
   "options": [
    "It is for larger water soluble molecules.",
@@ -16961,6 +17713,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000753",
   "q": "Giving an anticholinesterase to a frequently stimulated neuromuscular junction converts clonus into complete tetanus because of:",
   "options": [
    "Enhanced ATP depletion",
@@ -16983,6 +17736,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000754",
   "q": "How RMP would be effected if there is reduced conductance of tandem pore domain K+ leak channels in a neuron without affecting Na+ permeability or Na+/K+ pump activity?",
   "options": [
    "Hyperpolarization due to reduced K+ efflux",
@@ -17005,6 +17759,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000755",
   "q": "If membrane permeability to Na+ increases such that P_K : P_Na becomes 10 : 1, what is the most likely effect on membrane potential?",
   "options": [
    "Hyperpolarization toward K+ equilibrium potential",
@@ -17027,6 +17782,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000756",
   "q": "If the rheobase of a nerve increases due to an ionic change, Its excitability would change as:",
   "options": [
    "Excitability increases because less current is needed to reach threshold",
@@ -17049,6 +17805,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000757",
   "q": "In a smooth muscle cell compared to a typical neuron fast Na+ channels; replaced by voltage-gated Ca2+ channels. It would characterize the action potential as",
   "options": [
    "Faster onset and shorter duration due to rapid Ca2+ kinetics",
@@ -17071,6 +17828,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000758",
   "q": "In hypocalcaemia, reduced extracellular calcium causes which physiological change?",
   "options": [
    "Increased excitability of nerves and muscles due to easier activation of Na+ channels",
@@ -17093,6 +17851,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000759",
   "q": "In smooth muscle, calcium binds to which protein to initiate contraction?",
   "options": [
    "Troponin C",
@@ -17115,6 +17874,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000760",
   "q": "Most negative Resting membrane potential is produced by this combination.",
   "options": [
    "↑P_K, ↓[K+]o",
@@ -17137,6 +17897,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000761",
   "q": "Myelin increases conduction velocity primarily by:",
   "options": [
    "Increasing ion leakage",
@@ -17159,6 +17920,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000762",
   "q": "One of following condition can make Goldman equation reduce effectively to Nernst equation for K+.",
   "options": [
    "P (Permeability)_Na = P_K",
@@ -17181,6 +17943,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000763",
   "q": "Pacemaker cells in the heart undergo spontaneous rhythmic depolarization by:",
   "options": [
    "Complete closure of Na+ channels at rest",
@@ -17203,6 +17966,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000764",
   "q": "Stored ATP in a contracting muscle fibre provides energy for only a few seconds mainly because:",
   "options": [
    "Stored ATP reserves are very small",
@@ -17225,6 +17989,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000765",
   "q": "Tapping the biceps tendon eliciting the biceps reflex tests which spinal segments?",
   "options": [
    "C3-C4",
@@ -17247,6 +18012,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000766",
   "q": "The 'latch mechanism' in smooth muscle:",
   "options": [
    "Requires continuous rapid ATP hydrolysis",
@@ -17269,6 +18035,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000767",
   "q": "The All-or-None Law : nature of the action potential is correctly justified as:",
   "options": [
    "Linear increase in Na+ permeability with voltage",
@@ -17291,6 +18058,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000768",
   "q": "The efficiency of muscle contraction (conversion of chemical energy into mechanical work) is approximately:",
   "options": [
    "10%",
@@ -17313,6 +18081,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000769",
   "q": "The enzyme responsible for smooth muscle relaxation by dephosphorylating myosin is:",
   "options": [
    "Calmodulin",
@@ -17335,6 +18104,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000770",
   "q": "The fundamental property that distinguishes graded potentials from action potentials in excitable tissues is:",
   "options": [
    "They obey the all-or-none law and are non-decremental",
@@ -17357,6 +18127,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000771",
   "q": "The invagination of sarcolemma that increases surface area for action potential propagation in skeletal muscle is the:",
   "options": [
    "Caveola",
@@ -17379,6 +18150,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000772",
   "q": "The ion channel events during an action potential is given in correct sequence:",
   "options": [
    "K+ opens → Na+ opens → Na+ inactivates",
@@ -17401,6 +18173,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000773",
   "q": "The ionic and electrochemical basis of Over Shoot phase in a rapidly depolarizing neuron is:",
   "options": [
    "The membrane potential approaches the equilibrium potential of K+ due to increased K+ conductance",
@@ -17423,6 +18196,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000774",
   "q": "The latent period in a muscle twitch is the time between:",
   "options": [
    "Relaxation and re-stimulation",
@@ -17445,6 +18219,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000775",
   "q": "The plateau phase in cardiac action potentials is due to:",
   "options": [
    "Rapid Na+ influx + rapid K+ efflux",
@@ -17467,6 +18242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000776",
   "q": "The power stroke in muscle contraction occurs when:",
   "options": [
    "ATP binds to myosin",
@@ -17489,6 +18265,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000777",
   "q": "The safety factor for Nerve conduction is best defined as:",
   "options": [
    "Ratio of Na+ influx to K+ efflux",
@@ -17511,6 +18288,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000778",
   "q": "The treppe (staircase) effect in muscle is best described as:",
   "options": [
    "Progressive decrease in contraction with repeated stimulation",
@@ -17533,6 +18311,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000779",
   "q": "What arrangement of filaments in a sarcomere allows muscle contraction?",
   "options": [
    "Actin filaments overlap myosin filaments in the A band",
@@ -17555,6 +18334,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000780",
   "q": "What is the first major event after ATP depletion in rigor mortis?",
   "options": [
    "Myosin detaches from actin",
@@ -17577,6 +18357,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000781",
   "q": "What is the relationship between load and velocity of shortening in muscle contraction?",
   "options": [
    "Directly proportional",
@@ -17599,6 +18380,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000782",
   "q": "What is the role of ATP in the cross-bridge cycle?",
   "options": [
    "Binds actin to initiate contraction",
@@ -17621,6 +18403,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000783",
   "q": "What is the role of the ryanodine receptor (RyR) in skeletal muscle contraction?",
   "options": [
    "Pumps calcium into the SR",
@@ -17643,6 +18426,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000784",
   "q": "Which drug causes initial muscle fasciculations after administration?",
   "options": [
    "Non-depolarising neuromuscular blocker",
@@ -17665,6 +18449,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000785",
   "q": "Which energy source provides rapid but short-term energy during the initial seconds of intense muscle activity?",
   "options": [
    "Oxidative phosphorylation",
@@ -17687,6 +18472,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000786",
   "q": "Which ion channel state is responsible for the absolute refractory period of a neuron?",
   "options": [
    "Ligand-gated Cl- channels",
@@ -17709,6 +18495,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000787",
   "q": "Which of the following is a DEPOLARISING neuromuscular blocker?",
   "options": [
    "Atracurium",
@@ -17731,6 +18518,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000788",
   "q": "Which of the following statements correctly describes the role of the hypothalamus in thermoregulation?",
   "options": [
    "The posterior hypothalamus primarily promotes sweating during hyperthermia.",
@@ -17752,6 +18540,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000789",
   "q": "Which receptor and second messenger are mainly responsible for epinephrine-induced vasoconstriction?",
   "options": [
    "Beta-2 receptor with increased cAMP",
@@ -17774,6 +18563,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000790",
   "q": "Which receptor and second messenger are mainly responsible for epinephrine-induced vasodilation in skeletal muscle vessels?",
   "options": [
    "Alpha-1 receptor with increased IP3/DAG",
@@ -17796,6 +18586,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000791",
   "q": "Which sequence correctly describes conductance changes during an action potential?",
   "options": [
    "↑K+ → ↑Na+ → ↓Na+",
@@ -17818,6 +18609,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000792",
   "q": "Which statement about isometric contraction is TRUE?",
   "options": [
    "Muscle shortens while lifting a load",
@@ -17840,6 +18632,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000793",
   "q": "Which statement correctly describes a graded (local) potential?",
   "options": [
    "It follows the all-or-none principle",
@@ -17862,6 +18655,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000794",
   "q": "Which statement correctly describes an action potential?",
   "options": [
    "It is a local, graded change in membrane potential",
@@ -17884,6 +18678,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000795",
   "q": "Which step directly triggers the power stroke during skeletal muscle contraction?",
   "options": [
    "Hydrolysis of ATP on the myosin head",
@@ -17906,6 +18701,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000796",
   "q": "Which structure forms the boundary of a sarcomere?",
   "options": [
    "H zone",
@@ -17928,6 +18724,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000797",
   "q": "Which type of smooth muscle exhibits coordinated contractions through gap-junction electrical coupling?",
   "options": [
    "Multi-unit smooth muscle",
@@ -17950,6 +18747,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000798",
   "q": "A 19-year-old healthy athlete undergoes a routine ECG. The tracing shows normal P waves before every QRS complex, a constant PR interval, and cyclic variation in the R–R interval that corresponds with respiration. Which is the most appropriate interpretation?",
   "options": [
    "Atrial fibrillation requiring anticoagulation",
@@ -17971,6 +18769,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000799",
   "q": "A 20 year old athlete is undergoing treadmill exercise testing. At peak exertion, his respiratory exchange ratio (RER) rises to 1.0. Which physiological explanation best accounts for this finding?",
   "options": [
    "Exclusive oxidation of fatty acids",
@@ -17993,6 +18792,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000800",
   "q": "A 22-year-old man presents with recurrent episodes of sudden-onset palpitations that terminate spontaneously. During sinus rhythm, his ECG demonstrates a short PR interval, a delta wave, and a widened QRS complex. Which interpretation best explains both the ECG findings and the patient's clinical presentation?",
   "options": [
    "Delayed conduction through the AV node causes physiological shortening of ventricular depolarization.",
@@ -18014,6 +18814,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000801",
   "q": "A 24-year-old healthy medical student experiences occasional palpitations during examination week. ECG demonstrates isolated premature broad QRS complexes without preceding P waves, followed by a full compensatory pause. Physical examination and echocardiography are normal. Which is the most appropriate interpretation?",
   "options": [
    "Benign physiological ventricular ectopic beats precipitated by increased sympathetic activity",
@@ -18035,6 +18836,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000802",
   "q": "A 25 year old athlete is running a 400-meter sprint. In his actively contracting muscles, hemoglobin releases more oxygen than at rest. Which mechanism best explains this phenomenon?",
   "options": [
    "Increased CO2 and H+ lower hemoglobin's affinity for O2",
@@ -18057,6 +18859,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000803",
   "q": "A 25 year old athlete running a marathon shows increased CO2 production. Which phenomenon best explains the greater amount of CO2 carried from tissues to lungs for a given PCO2?",
   "options": [
    "Chloride shift",
@@ -18079,6 +18882,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000804",
   "q": "A 25 year old male after a road traffic accident is pale, cold, sweating, with rapid weak pulse, BP 80/50 mmHg and low urine output. Which mechanism best explains his condition?",
   "options": [
    "Decreased systemic vascular resistance due to widespread vasodilation of arterioles",
@@ -18101,6 +18905,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000805",
   "q": "A 45-year-old man with COPD retains CO2. Which mechanism carries the largest fraction of CO2 in blood?",
   "options": [
    "Dissolved in plasma",
@@ -18123,6 +18928,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000806",
   "q": "A 45-year-old patient develops hemorrhagic shock with systolic BP 70 mmHg. Which change in pulmonary blood flow zones is most likely?",
   "options": [
    "Expansion of Zone I due to alveolar pressure exceeding arterial pressure",
@@ -18145,6 +18951,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000807",
   "q": "A 52-year-old man with morbid obesity undergoes haemodynamic assessment. His cardiac output is 6.0 L/min, which is within the normal range. However, his cardiac index is below the reference range. Which interpretation best explains these findings?",
   "options": [
    "Reduced stroke volume despite a normal cardiac output",
@@ -18166,6 +18973,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000808",
   "q": "A 55 year old man develops ischemia of the interventricular septum which also affects the Purkinje fibres. What will be its effect on the heart?",
   "options": [
    "Loss of synchronization",
@@ -18188,6 +18996,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000809",
   "q": "A 55 year old patient with chronic pulmonary fibrosis undergoes pulmonary function testing. Which abnormality in gas exchange is most likely to appear?",
   "options": [
    "Decreased arterial PCO2",
@@ -18210,6 +19019,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000810",
   "q": "A 55-year-old man presents with sudden-onset palpitations. ECG shows a regular narrow-complex tachycardia at 180 beats/min. Electrophysiological study confirms a re-entry circuit. Which condition is essential for maintenance of a re-entry arrhythmia?",
   "options": [
    "Uniform conduction velocity in all pathways",
@@ -18231,6 +19041,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000811",
   "q": "A 58 year old man with a history of long-standing hypertension presents with dyspnea on exertion. Echocardiography confirms reduced left ventricular ejection fraction. Which mechanism best explains the development of pulmonary edema in this patient?",
   "options": [
    "Increased plasma oncotic pressure",
@@ -18253,6 +19064,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000812",
   "q": "A 58-year-old man develops retrosternal chest discomfort while climbing stairs. His ECG demonstrates 1 mm horizontal ST-segment depression in leads V4–V6, which returns to baseline after rest. Cardiac enzymes are normal. Which conclusion is most appropriate regarding his ECG findings?",
   "options": [
    "The ECG changes most likely represent a benign physiological variant requiring no further evaluation.",
@@ -18274,6 +19086,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000813",
   "q": "A 58-year-old man presents with severe central chest pain radiating to his left arm. His ECG is suspected to show an acute anterior wall myocardial infarction. Which ECG leads are most likely to demonstrate ST-segment elevation?",
   "options": [
    "II, III, aVF",
@@ -18295,6 +19108,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000814",
   "q": "A 60 year old man develops pneumonia leading to alveolar collapse in the right lung base. Which disturbance in ventilation-perfusion relationship is most characteristic here?",
   "options": [
    "Predominant dead space ventilation with wasted air flow",
@@ -18317,6 +19131,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000815",
   "q": "A 60 year old man with advanced emphysema performs a ventilation-perfusion (V/Q) test. His measured physiological dead space is markedly increased compared to normal. Which mechanism best explains this finding?",
   "options": [
    "Increased alveolar ventilation with normal perfusion",
@@ -18339,6 +19154,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000816",
   "q": "A 60-year-old man presents with severe crushing chest pain for 2 hours. His ECG shows ST-segment elevation in leads V2–V4. According to the current of injury concept, the ST-segment elevation occurs because:",
   "options": [
    "Ischemic myocardial cells repolarize more rapidly than normal cells.",
@@ -18360,6 +19176,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000817",
   "q": "A 60-year-old man with long-standing hypertension develops severe left ventricular hypertrophy. Despite normal epicardial coronary arteries on angiography, he experiences exertional angina. Which mechanism best explains his symptoms?",
   "options": [
    "Increased coronary blood flow to the subendocardium during systole",
@@ -18381,6 +19198,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000818",
   "q": "A 60-year-old man with long-standing uncontrolled hypertension undergoes haemodynamic evaluation. Despite a marked increase in left ventricular systolic pressure and myocardial oxygen consumption, only a modest increase in stroke work is observed. Which parameter is most likely impaired?",
   "options": [
    "Cardiac reserve",
@@ -18402,6 +19220,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000819",
   "q": "A 62-year-old man with a previous myocardial infarction has recurrent episodes of sustained ventricular tachycardia. An implantable cardioverter-defibrillator (ICD) is inserted to prevent sudden cardiac death. The ICD prevents sudden cardiac death primarily by:",
   "options": [
    "Increasing coronary blood flow through coronary vasodilation",
@@ -18423,6 +19242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000820",
   "q": "A 64-year-old man with end-stage chronic kidney disease presents with generalized weakness and palpitations. His ECG demonstrates diffuse tall, narrow, symmetrical T waves with mild ST-segment elevation. Which is the most likely diagnosis?",
   "options": [
    "Hyperkalemia syndrome secondary to advanced renal failure",
@@ -18444,6 +19264,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000821",
   "q": "A 65-year-old woman with diastolic dysfunction undergoes Doppler echocardiography. After closure of the aortic valve, left ventricular pressure falls rapidly while ventricular volume remains unchanged until the mitral valve opens. Which phase is being assessed?",
   "options": [
    "Rapid ejection",
@@ -18465,6 +19286,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000822",
   "q": "A 68-year-old man develops an acute myocardial infarction due to complete occlusion of the left anterior descending artery. During systole, the infarcted left ventricular wall bulges outward instead of contracting, reducing stroke volume. This abnormal movement is best explained by:",
   "options": [
    "Increased sympathetic stimulation of the infarcted myocardium",
@@ -18486,6 +19308,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000823",
   "q": "A 68-year-old man presents with palpitations and dizziness. His ECG rhythm strip records 12 QRS complexes over 10 seconds, with markedly irregular R–R intervals. Two students estimate the heart rate using the 300 rule and obtain different values. Which approach should the consultant recommend as the most reliable estimate of the patient's heart rate?",
   "options": [
    "Use the 300 rule because it provides the most accurate estimate regardless of rhythm regularity.",
@@ -18507,6 +19330,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000824",
   "q": "A 68-year-old man presents with recurrent presyncope. A doctor reviews his ECG and reports Mobitz type II atrioventricular block. On consultant review, the ECG demonstrates progressive prolongation of the PR interval before a non-conducted P wave, followed by the shortest PR interval after the dropped beat. Which finding most convincingly refutes the first doctor's diagnosis?",
   "options": [
    "The PR interval progressively lengthens before the dropped QRS complex.",
@@ -18529,6 +19353,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000825",
   "q": "A 70 year old with right heart failure develops ankle edema. Which mechanism best explains this?",
   "options": [
    "Increased systemic venous hydrostatic pressure",
@@ -18551,6 +19376,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000826",
   "q": "A 72-year-old man presents with recurrent dizziness and near-syncope. His ECG demonstrates regular P waves with a constant PR interval. After every two conducted beats, one P wave is not followed by a QRS complex (3:2 conduction). Which is the most appropriate diagnosis?",
   "options": [
    "First-degree atrioventricular (AV) block",
@@ -18572,6 +19398,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000827",
   "q": "A 72-year-old man suddenly loses consciousness for 20 seconds while walking. He recovers spontaneously without confusion. His pulse is 30 beats/min, and the ECG shows complete atrioventricular (AV) block. What is the most likely cause of his transient loss of consciousness?",
   "options": [
    "Reduced coronary blood flow due to coronary artery spasm",
@@ -18593,6 +19420,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000828",
   "q": "A 74-year-old man presents with palpitations. An emergency physician diagnoses atrial fibrillation based on an irregular rhythm. During the cardiology review, the ECG is re-examined. Which ECG finding would most strongly invalidate the diagnosis of atrial fibrillation and require reconsideration of the rhythm diagnosis?",
   "options": [
    "Irregularly irregular R–R intervals throughout the tracing",
@@ -18615,6 +19443,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000829",
   "q": "A deep vein thrombosis blocks venous return from the leg. Consequent change is:",
   "options": [
    "Increased capillary hydrostatic pressure",
@@ -18637,6 +19466,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000830",
   "q": "A diver breathing compressed air at 100 feet develops euphoria and poor motor control. What is the most likely cause?",
   "options": [
    "Nitrogen dissolving in neuronal membranes producing narcotic effect",
@@ -18659,6 +19489,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000831",
   "q": "A diver holds his breath for 90 seconds. The strongest stimulus that forces him to breathe arises from:",
   "options": [
    "Hypoxemia stimulating peripheral chemoreceptors",
@@ -18681,6 +19512,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000832",
   "q": "A healthy 24-year-old athlete completes 30 minutes of brisk walking. His blood volume, myocardial contractility, and heart rate remain essentially unchanged, yet his cardiac output increases. New equilibrium point on the cardiac output–venous return curves is explained by:",
   "options": [
    "Enhanced skeletal muscle pump increases venous return, shifting the operating point to a higher cardiac output without altering blood volume.",
@@ -18702,6 +19534,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000833",
   "q": "A healthy athlete suddenly shifts from lying down to standing. Which change is the most immediate?",
   "options": [
    "Increased venous return",
@@ -18724,6 +19557,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000834",
   "q": "A healthy volunteer receives a rapid intravenous infusion of saline. Heart rate increases shortly after the infusion. Which reflex best explains this response?",
   "options": [
    "Baroreceptor reflex",
@@ -18746,6 +19580,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000835",
   "q": "A medical student performs spirometry and finds FEV1/FVC ratio 55%. Which condition is most likely?",
   "options": [
    "Normal",
@@ -18768,6 +19603,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000836",
   "q": "A military pilot rapidly ascends to high altitude without supplemental oxygen. After a few minutes, he develops confusion and impaired judgment. Which mechanism best explains this?",
   "options": [
    "Reduced barometric pressure - low alveolar PO2 hypoxia",
@@ -18790,6 +19626,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000837",
   "q": "A mountaineer ascends to 4000 m and develops hypoxemia. Which mechanism best explains this finding?",
   "options": [
    "Alveolar ventilation increased at altitude",
@@ -18811,6 +19648,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000838",
   "q": "A patient has a PR interval of 0.20 seconds with normal P waves and narrow QRS complexes. Which conclusion best explains the ECG finding?",
   "options": [
    "The AV nodal delay has been abolished.",
@@ -18832,6 +19670,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000839",
   "q": "A patient presents with recurrent syncope. ECG demonstrates complete atrioventricular block with independent atrial and ventricular rhythms. Which property of cardiac tissue is primarily affected?",
   "options": [
    "Automaticity",
@@ -18853,6 +19692,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000840",
   "q": "A patient receives an intravenous infusion of cardiotropic drug. The subsequent PV loop demonstrates a lower end-systolic volume with increased stroke volume, while end-diastolic volume remains unchanged. Which mechanism best explains this change?",
   "options": [
    "Increased preload",
@@ -18874,6 +19714,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000841",
   "q": "A patient with severe aortic stenosis has a prolonged interval between mitral valve closure and aortic valve opening. Which phase of the cardiac cycle is most likely prolonged?",
   "options": [
    "Rapid ventricular filling",
@@ -18895,6 +19736,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000842",
   "q": "A patient's Wiggers diagram shows a prominent 'a' wave in the left atrial pressure curve occurring immediately after the P wave on the ECG. At this moment, which change in left ventricular volume is most likely?",
   "options": [
    "Left ventricular volume is rapidly decreasing due to ventricular ejection.",
@@ -18916,6 +19758,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000843",
   "q": "A person stands up quickly and becomes lightheaded. Which reflex compensates to maintain cerebral perfusion?",
   "options": [
    "Increase in vagal outflow",
@@ -18938,6 +19781,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000844",
   "q": "A pharmacological agent markedly shortens the ventricular refractory period. Which clinical consequence is most likely?",
   "options": [
    "Reduced risk of ventricular arrhythmias",
@@ -18959,6 +19803,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000845",
   "q": "A transplanted donor heart continues to beat rhythmically after complete denervation. Which intrinsic property of cardiac tissue best explains this observation?",
   "options": [
    "Conductivity",
@@ -18980,6 +19825,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000846",
   "q": "A ventilation-perfusion ratio (V/Q) of 0 means the blood leaving that unit is like:",
   "options": [
    "Inspiratory air",
@@ -19002,6 +19848,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000847",
   "q": "After myocardial infarction with reduced cardiac output, cardiac output is restored toward normal primarily by:",
   "options": [
    "Heart pumping becomes normal in 24 hours",
@@ -19024,6 +19871,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000848",
   "q": "An action potential characterized by spontaneous phase 4 depolarization, absence of a stable resting membrane potential, slow calcium-mediated phase 0 depolarization, and no distinct plateau phase. Which cardiac tissue is most likely being studied?",
   "options": [
    "Ventricular contractile myocytes",
@@ -19045,6 +19893,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000849",
   "q": "An elderly woman presents with progressive dyspnea and palpitations. Examination reveals a low-pitched, rumbling, mid-diastolic murmur best heard at the apex with the bell of the stethoscope. What best explains this abnormal sound?",
   "options": [
    "Delayed closure of the aortic valve from LV hypertrophy",
@@ -19067,6 +19916,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000850",
   "q": "Baro-receptor control system contributes to blood homeostasis in decreased blood pressure by;",
   "options": [
    "Noci -ceptors insensitization",
@@ -19088,6 +19938,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000851",
   "q": "Before blood has passed one-third of the distance through the pulmonary capillaries, the pCO2 of pulmonary capillary blood changes to:",
   "options": [
    "Less than atmospheric pCO2 (45 mmHg)",
@@ -19108,6 +19959,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000852",
   "q": "Carotid sinus massage slows heart rate. Which reflex mediates this effect?",
   "options": [
    "Bainbridge reflex",
@@ -19129,6 +19981,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000853",
   "q": "Cerebral blood flow is best preserved during hypotension due to:",
   "options": [
    "Myogenic autoregulation",
@@ -19151,6 +20004,7 @@ const MCQ_BANK = [
   "chapter_guess": 17
  },
  {
+  "id": "fmu-000854",
   "q": "CO2 rather than O2 normally controls respiration mainly because:",
   "options": [
    "CO2 affects blood more proportionately",
@@ -19173,6 +20027,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000855",
   "q": "Coronary blood flow is controlled mainly by:",
   "options": [
    "Sympathetic vasodilation",
@@ -19195,6 +20050,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000856",
   "q": "Coronary blood flow is maximal during which phase of the cardiac cycle?",
   "options": [
    "Isovolumetric contraction",
@@ -19217,6 +20073,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000857",
   "q": "Despite wide fluctuations in pulmonary capillary hydrostatic pressure, the lungs normally resist edema formation because of which safety factor?",
   "options": [
    "Negative intrapleural pressure that prevents fluid transudation",
@@ -19239,6 +20096,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000858",
   "q": "Dicrotic notch on the aortic pressure curve is due to:",
   "options": [
    "Closure of mitral valve",
@@ -19261,6 +20119,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000859",
   "q": "Digitalis increases cardiac contractility primarily by which mechanism?",
   "options": [
    "Inhibition of Na/K-ATPase intracellular Ca2+",
@@ -19283,6 +20142,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000860",
   "q": "During aerobic exercise, shear stress on vascular endothelial cells increases. Which physiological response is most directly mediated by nitric oxide release?",
   "options": [
    "Vasoconstriction of resistance vessels",
@@ -19305,6 +20165,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000861",
   "q": "During analysis of a Wiggers diagram, the QRS complex coincides with the beginning of the 'c' wave on the atrial pressure tracing. Which event best explains this finding?",
   "options": [
    "Atrial contraction transiently increases atrial pressure while completing ventricular filling.",
@@ -19326,6 +20187,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000862",
   "q": "During strenuous exercise, skeletal muscle blood flow increases dramatically. Which factor is the most important mediator?",
   "options": [
    "Increased sympathetic tone",
@@ -19348,6 +20210,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000863",
   "q": "During upright posture, the lung apex is relatively under perfused compared to the base because:",
   "options": [
    "Arterial and venous pressures are lower than alveolar pressure at the apex",
@@ -19370,6 +20233,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000864",
   "q": "Excess fluid retention in acute cardiac failure leads to all of the following EXCEPT:",
   "options": [
    "Increased preload",
@@ -19391,6 +20255,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000865",
   "q": "Hypoxia increases ventilation primarily by stimulating the:",
   "options": [
    "Pulmonary stretch receptors",
@@ -19413,6 +20278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000866",
   "q": "If both vagi are cut, the effect on respiration is:",
   "options": [
    "Increased rate",
@@ -19434,6 +20300,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000867",
   "q": "In a hypertensive patient, coronary blood flow stays normal despite raised arterial pressure primarily because of:",
   "options": [
    "Neural control of coronary vessel tone",
@@ -19456,6 +20323,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000868",
   "q": "In a patient with emphysema, lung compliance is markedly increased. What is the most likely functional consequence?",
   "options": [
    "Enhanced elastic recoil aiding expiration",
@@ -19478,6 +20346,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000869",
   "q": "In acute hemorrhage, compensatory arteriolar vasoconstriction helps to sustain systemic arterial pressure. What is the most likely consequent change at the capillary level?",
   "options": [
    "Rise in capillary hydrostatic pressure with enhanced filtration",
@@ -19500,6 +20369,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000870",
   "q": "In an experiment, sympathetic stimulation of the heart increases cardiac output. Which mechanism contributes most?",
   "options": [
    "Decreased preload",
@@ -19522,6 +20392,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000871",
   "q": "In chronic hypercapnia, as in long-standing COPD, CSF pH normalizes due to renal compensation. Ventilation is then maintained mainly by:",
   "options": [
    "Central chemoreceptor response to CO2",
@@ -19544,6 +20415,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000872",
   "q": "In chronic hypertension, baroreceptors fail to correct elevated blood pressure primarily because:",
   "options": [
    "They adapt to higher pressure set point",
@@ -19566,6 +20438,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000873",
   "q": "In myocardial ischaemia, disruption of which structure most directly impairs electrical spread between cardiac muscle cells?",
   "options": [
    "Z line",
@@ -19588,6 +20461,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000874",
   "q": "In progressive irreversible shock with hepatic and renal damage, the significant cellular event is:",
   "options": [
    "Enhanced ATP synthesis",
@@ -19608,6 +20482,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000875",
   "q": "Korotkoff sounds are due to:",
   "options": [
    "Closure of AV valves",
@@ -19629,6 +20504,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000876",
   "q": "Mean circulatory filling pressure (MCFP) equals 7 mmHg when blood flow stops. How does Mean systemic filling pressure (MSFP) differ Mean circulatory filling pressure?",
   "options": [
    "Always nearly equal to MCFP",
@@ -19651,6 +20527,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000877",
   "q": "Surfactant deficiency in a premature infant leads to:",
   "options": [
    "Lower alveolar surface tension, preventing collapse",
@@ -19673,6 +20550,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000878",
   "q": "The parasympathetic nervous system decreases:",
   "options": [
    "Heart rate only",
@@ -19693,6 +20571,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000879",
   "q": "The ventricles contract almost simultaneously despite their large mass because of the:",
   "options": [
    "Purkinje system of conduction",
@@ -19713,6 +20592,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000880",
   "q": "V wave in jugular venous pulse is prominent in which condition?",
   "options": [
    "Aortic stenosis",
@@ -19735,6 +20615,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000881",
   "q": "When heart pumping ability falls below about 40% of normal, fluid retention becomes harmful mainly because:",
   "options": [
    "Increased venous return exceeds the Frank-Starling limit",
@@ -19756,6 +20637,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000882",
   "q": "When venous blood passes through systemic capillaries, which event best explains the chloride shift",
   "options": [
    "Entry of Cl- into RBCs in exchange for HCO3- moving out",
@@ -19778,6 +20660,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000883",
   "q": "Which drug prevents renin from starting angiotensin production by directly inhibiting renin?",
   "options": [
    "Aliskiren",
@@ -19800,6 +20683,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000884",
   "q": "Which factor most strongly determines the efficiency of gas diffusion across the respiratory membrane?",
   "options": [
    "Thickness of the respiratory membrane",
@@ -19822,6 +20706,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000885",
   "q": "Which limb lead represents the main electrical axis of the heart?",
   "options": [
    "Lead I",
@@ -19843,6 +20728,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000886",
   "q": "Which organ can tolerate the greatest resistance to blood flow?",
   "options": [
    "Skin",
@@ -19863,6 +20749,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000887",
   "q": "Which statement best describes the Haldane effect in blood gas transport?",
   "options": [
    "Oxygenation of hemoglobin decreases its capacity to carry CO2",
@@ -19885,6 +20772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000888",
   "q": "Which statement best distinguishes anatomical dead space from physiological dead space?",
   "options": [
    "Anatomical dead space includes alveoli that are ventilated but not perfused",
@@ -19907,6 +20795,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000889",
   "q": "Which statement best explains why central chemoreceptors are not directly stimulated by blood H+ ions?",
   "options": [
    "H+ cannot cross the blood-brain barrier",
@@ -19929,6 +20818,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000890",
   "q": "Irregular bones are characteristically found in which part of the skeleton?",
   "options": [
    "Flat bones of the calvaria",
@@ -19952,6 +20842,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000891",
   "q": "Which of the following is a pneumatic bone?",
   "options": [
    "Zygomatic",
@@ -19975,6 +20866,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 1: Introduction and Osteology"
  },
  {
+  "id": "fmu-000892",
   "q": "What is the main function of the synovial membrane?",
   "options": [
    "To produce articular cartilage",
@@ -19998,6 +20890,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000893",
   "q": "What is the function of ligaments at a joint?",
   "options": [
    "Connect bone to bone and support the joint",
@@ -20021,6 +20914,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000894",
   "q": "What is a key function of articular cartilage in a synovial joint?",
   "options": [
    "It provides a smooth surface for opposing bones",
@@ -20044,6 +20938,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000895",
   "q": "The joint between the atlas (C1) and axis (C2) is which type of joint?",
   "options": [
    "Saddle joint",
@@ -20067,6 +20962,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000896",
   "q": "The knee joint is classified primarily as which type of joint?",
   "options": [
    "Hinge joint",
@@ -20090,6 +20986,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000897",
   "q": "A muscle in which the muscle fibres are attached to both sides of a central tendon is called:",
   "options": [
    "Unipennate",
@@ -20113,6 +21010,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000898",
   "q": "Which gland secretes an oily substance (sebum) into the skin?",
   "options": [
    "Mammary gland",
@@ -20136,6 +21034,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000899",
   "q": "Which part of a neuron mainly receives impulses from other cell bodies or axons?",
   "options": [
    "Node of Ranvier",
@@ -20157,6 +21056,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000900",
   "q": "Which of the following membranes has the lowest protein-to-lipid ratio?",
   "options": [
    "Intestinal brush border membrane",
@@ -20178,6 +21078,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000901",
   "q": "Which lipids are characteristically found in the outer leaflet of the cell membrane?",
   "options": [
    "Cardiolipin and phosphatidylinositol",
@@ -20199,6 +21100,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000902",
   "q": "Receptors on the outer surface of the cell membrane are mainly made of:",
   "options": [
    "Glycoproteins",
@@ -20220,6 +21122,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000903",
   "q": "The axial skeleton (vertebral column) develops mainly from which embryonic structure?",
   "options": [
    "Endoderm",
@@ -20243,6 +21146,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000904",
   "q": "As a result of oogenesis, one primary oocyte finally produces:",
   "options": [
    "One egg and three polar bodies",
@@ -20266,6 +21170,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000905",
   "q": "The whip-like tail of a spermatozoon that propels it is called a:",
   "options": [
    "Flagellum",
@@ -20289,6 +21194,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000906",
   "q": "Growth of the ovarian follicle is mainly stimulated by:",
   "options": [
    "Oxytocin",
@@ -20310,6 +21216,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000907",
   "q": "Which substance maintains the corpus luteum during early pregnancy?",
   "options": [
    "FSH",
@@ -20331,6 +21238,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000908",
   "q": "Stereocilia are characteristically present in which structure?",
   "options": [
    "Trachea",
@@ -20354,6 +21262,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000909",
   "q": "Which cavity develops within the epiblast?",
   "options": [
    "Yolk sac cavity",
@@ -20377,6 +21286,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000910",
   "q": "From fertilisation to the end of the 8th week, the developing human is best called an:",
   "options": [
    "Embryo",
@@ -20400,6 +21310,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000911",
   "q": "Which layer of the bilaminar disc, formed in the second week, later gives rise to the three definitive embryonic layers?",
   "options": [
    "Syncytiotrophoblast",
@@ -20423,6 +21334,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000912",
   "q": "Organogenesis (formation of organs) mainly begins in which week of development?",
   "options": [
    "3rd week",
@@ -20446,6 +21358,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000913",
   "q": "Organ development and maturation occur mainly during which period?",
   "options": [
    "Second trimester only",
@@ -20469,6 +21382,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000914",
   "q": "Which fetal part forms the fetal component of the placenta?",
   "options": [
    "Allantois",
@@ -20492,6 +21406,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000915",
   "q": "What is the main source of nutrition for the fetus?",
   "options": [
    "Placenta",
@@ -20515,6 +21430,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000916",
   "q": "Which structure connects the fetus to the placenta (and so to the mother)?",
   "options": [
    "Amnion",
@@ -20538,6 +21454,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000917",
   "q": "Which structure prevents backflow of blood from the left ventricle into the left atrium?",
   "options": [
    "Tricuspid valve",
@@ -20561,6 +21478,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-000918",
   "q": "If the placenta separates prematurely / ruptures from the uterine wall, which condition will mainly occur?",
   "options": [
    "Polyhydramnios",
@@ -20584,6 +21502,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000919",
   "q": "If the neural tube fails to close, which condition will occur?",
   "options": [
    "Anencephaly only in all cases",
@@ -20607,6 +21526,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000920",
   "q": "What is the approximate duration of short-term memory?",
   "options": [
    "Less than 1 minute",
@@ -20628,6 +21548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000921",
   "q": "The urinary bladder is lined by which epithelium?",
   "options": [
    "Transitional epithelium",
@@ -20651,6 +21572,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000922",
   "q": "Which type of muscle fibres are responsible for posture and are extremely fatigue resistant?",
   "options": [
    "Type I slow oxidative fibres",
@@ -20672,6 +21594,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000923",
   "q": "Gap junctions allow the transport of molecules up to approximately what weight?",
   "options": [
    "0.5 to 1.5 kDa",
@@ -20693,6 +21616,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000924",
   "q": "Which of the following is NOT normally found in basophil granules?",
   "options": [
    "Heparin",
@@ -20714,6 +21638,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000925",
   "q": "At the point where 50% of the molecules are dissociated, the pKa of the solution will be equal to:",
   "options": [
    "Zero",
@@ -20735,6 +21660,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000926",
   "q": "In dislocation of the hip joint, the head of the femur may undergo avascular necrosis because of rupture of which arteries?",
   "options": [
    "Retinacular arteries",
@@ -20758,6 +21684,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000927",
   "q": "Which type of white blood cell is most abundant in blood?",
   "options": [
    "Monocytes",
@@ -20779,6 +21706,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000928",
   "q": "What is the functional form of iron in haemoglobin?",
   "options": [
    "Hemosiderin iron",
@@ -20800,6 +21728,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000929",
   "q": "Platelets are derived from which precursor cell, and their lifespan is about 10 days?",
   "options": [
    "Lymphoblasts",
@@ -20821,6 +21750,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000930",
   "q": "When the membrane potential becomes negative again after depolarisation, it is called:",
   "options": [
    "Threshold",
@@ -20842,6 +21772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000931",
   "q": "Regarding voltage-gated sodium channels at resting membrane potential (RMP):",
   "options": [
    "The channel is permanently open",
@@ -20863,6 +21794,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000932",
   "q": "Which of the following channels are leaky (leak) channels at rest?",
   "options": [
    "K+ leak channels",
@@ -20884,6 +21816,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000933",
   "q": "Which voltage-gated channel has its activation gate on the inside of the membrane and opens with a delay during repolarisation?",
   "options": [
    "Voltage-gated calcium channel",
@@ -20905,6 +21838,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000934",
   "q": "Which of the following is an example of positive feedback?",
   "options": [
    "Blood pressure regulation by baroreceptors",
@@ -20926,6 +21860,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000935",
   "q": "A person is anaemic because defective transport and binding of iron to transferrin impairs iron use. Deficiency of which mineral causes failure to form Fe3+ for transferrin loading?",
   "options": [
    "Copper (in ceruloplasmin)",
@@ -20947,6 +21882,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000936",
   "q": "A high rate of red blood cell production occurs mainly because of:",
   "options": [
    "High carbon dioxide only",
@@ -20968,6 +21904,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000937",
   "q": "Iron deficiency typically produces which type of anaemia?",
   "options": [
    "Microcytic hypochromic anaemia",
@@ -20989,6 +21926,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000938",
   "q": "Iron deficiency anaemia will most likely occur in which condition?",
   "options": [
    "Dehydration",
@@ -21010,6 +21948,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000939",
   "q": "A child rebreathes air from a wrapper/bag over the mouth. Which change will increase the ventilation rate?",
   "options": [
    "Increased alveolar pCO2",
@@ -21031,6 +21970,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000940",
   "q": "Vitamin B12 deficiency typically produces which type of anaemia?",
   "options": [
    "Microcytic anaemia",
@@ -21052,6 +21992,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000941",
   "q": "About 15-30% of total body iron is stored in which form?",
   "options": [
    "Haemoglobin",
@@ -21073,6 +22014,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000942",
   "q": "If a patient has a parasitic worm infection, which white blood cells will be increased?",
   "options": [
    "Monocytes",
@@ -21094,6 +22036,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000943",
   "q": "Which lymphoid organ is involved in purification (filtering) of the blood?",
   "options": [
    "Thymus",
@@ -21117,6 +22060,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000944",
   "q": "The thymus is highly active at which age?",
   "options": [
    "Old age",
@@ -21140,6 +22084,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000945",
   "q": "Thymic (Hassall's) corpuscles are found in which part of the thymus?",
   "options": [
    "Thymic medulla",
@@ -21163,6 +22108,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000946",
   "q": "A patient is suspected to have beta-thalassaemia. Which test is better to detect the abnormal haemoglobin?",
   "options": [
    "ESR",
@@ -21184,6 +22130,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000947",
   "q": "A doctor advises a COVID-19 patient to remain in isolation so that others are not harmed. Which ethical principle is he mainly following?",
   "options": [
    "Confidentiality",
@@ -21205,6 +22152,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000948",
   "q": "Maturation failure (megaloblastic) anaemia can be caused by deficiency of:",
   "options": [
    "Folic acid",
@@ -21226,6 +22174,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000949",
   "q": "The process by which large protein particles/molecules can be taken into the cell is:",
   "options": [
    "Facilitated diffusion of ions",
@@ -21247,6 +22196,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000950",
   "q": "What is the first line of defence in inflammation?",
   "options": [
    "Tissue macrophages",
@@ -21268,6 +22218,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000951",
   "q": "In mid-fetal life, preprocessing (early maturation) of B lymphocytes occurs mainly in which organ?",
   "options": [
    "Thymus",
@@ -21289,6 +22240,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000952",
   "q": "Regarding erythroblastosis fetalis, the baby at risk is:",
   "options": [
    "Baby with no Rh antigen exposure",
@@ -21310,6 +22262,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000953",
   "q": "In erythroblastosis fetalis, what happens to the fetal blood?",
   "options": [
    "Platelets increase sharply",
@@ -21331,6 +22284,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000954",
   "q": "People who secrete blood-group antigens in their body fluids (e.g. saliva) are called:",
   "options": [
    "Secretors",
@@ -21352,6 +22306,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000955",
   "q": "Which immunoglobulin can cross the placenta?",
   "options": [
    "IgE",
@@ -21373,6 +22328,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000956",
   "q": "The primary immune response is mainly mediated by which antibody?",
   "options": [
    "IgG",
@@ -21394,6 +22350,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000957",
   "q": "Vitamin K is required for the activation of which clotting factor (among others)?",
   "options": [
    "Factor VII",
@@ -21415,6 +22372,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000958",
   "q": "Clotting Factor I is:",
   "options": [
    "Thrombin",
@@ -21436,6 +22394,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000959",
   "q": "Which anticoagulant is NOT effective in vitro (in a test tube)?",
   "options": [
    "Coumarins (warfarin)",
@@ -21457,6 +22416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000960",
   "q": "Porphyria cutanea tarda (PCT) is caused by deficiency of which enzyme?",
   "options": [
    "Ferrochelatase",
@@ -21478,6 +22438,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000961",
   "q": "Which enzyme is the regulatory (rate-limiting) enzyme of hepatic haem synthesis?",
   "options": [
    "Ferrochelatase",
@@ -21499,6 +22460,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000962",
   "q": "Lead poisoning inhibits which enzyme of haem synthesis?",
   "options": [
    "Coproporphyrinogen oxidase",
@@ -21520,6 +22482,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000963",
   "q": "Which agent (a sugar alcohol / carbohydrate derivative) is used to treat cerebral oedema by osmosis?",
   "options": [
    "Fructose",
@@ -21541,6 +22504,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000964",
   "q": "Which cells are primarily responsible for bicarbonate production in the body for CO2 transport?",
   "options": [
    "Red blood cells",
@@ -21562,6 +22526,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000965",
   "q": "Deficiency of alpha-1 antitrypsin leads to which disease?",
   "options": [
    "Emphysema",
@@ -21583,6 +22548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000966",
   "q": "Measles vaccination is an example of which level of prevention?",
   "options": [
    "Early diagnosis",
@@ -21604,6 +22570,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000967",
   "q": "A doctor accidentally pricks his finger with a used needle. Which diseases can be transmitted by this blood-borne (percutaneous) route?",
   "options": [
    "Typhoid and cholera",
@@ -21625,6 +22592,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000968",
   "q": "A teacher scolds a student without reason after having had a quarrel at home. Which defence mechanism is she using?",
   "options": [
    "Projection",
@@ -21646,6 +22614,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000969",
   "q": "Aspirin produces its antiplatelet effect mainly by inhibiting synthesis of:",
   "options": [
    "Prostacyclin only",
@@ -21667,6 +22636,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000970",
   "q": "How does drinking milk affect the absorption of iron?",
   "options": [
    "Has no effect",
@@ -21688,6 +22658,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000971",
   "q": "Movement of cilia requires which combination?",
   "options": [
    "Vitamin K",
@@ -21709,6 +22680,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000972",
   "q": "Regarding degradation of red blood cells and haemoglobin, which cells carry it out?",
   "options": [
    "Reticuloendothelial (macrophage) cells",
@@ -21730,6 +22702,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000973",
   "q": "Adenylyl cyclase activity is increased by which G-protein subunit?",
   "options": [
    "Alpha s (stimulatory)",
@@ -21751,6 +22724,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000974",
   "q": "Irregular bones are typically found in which region?",
   "options": [
    "Facial bones of the skull",
@@ -21774,6 +22748,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000975",
   "q": "What is the primary function of ligaments?",
   "options": [
    "To produce movement at joints",
@@ -21797,6 +22772,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000976",
   "q": "Which tissue primarily supports structures such as the nose, trachea, and bronchi?",
   "options": [
    "Cartilage",
@@ -21820,6 +22796,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000977",
   "q": "The knee joint is best classified as which type of joint?",
   "options": [
    "Plane joint",
@@ -21843,6 +22820,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-000978",
   "q": "A muscle in which the muscle fibers are attached to both sides of a central tendon is called:",
   "options": [
    "Convergent",
@@ -21866,6 +22844,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-000979",
   "q": "What is the approximate threshold potential of a large nerve fiber?",
   "options": [
    "-65 mV",
@@ -21887,6 +22866,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000980",
   "q": "The cell-surface receptors and antigens on the outer membrane are mainly composed of:",
   "options": [
    "Integral channel proteins only",
@@ -21908,6 +22888,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000981",
   "q": "The axial skeleton develops mainly from which embryonic source?",
   "options": [
    "Somites (sclerotome of paraxial mesoderm)",
@@ -21931,6 +22912,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000982",
   "q": "As a result of complete oogenesis, one primary oocyte ultimately produces:",
   "options": [
    "Two ova and two polar bodies",
@@ -21954,6 +22936,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000983",
   "q": "The whip-like tail of a spermatozoon is called the:",
   "options": [
    "Acrosome",
@@ -21977,6 +22960,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000984",
   "q": "Follicular growth in the ovary is primarily stimulated by:",
   "options": [
    "Human chorionic gonadotropin (hCG)",
@@ -21998,6 +22982,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000985",
   "q": "Which hormone maintains the corpus luteum during early pregnancy?",
   "options": [
    "Oxytocin",
@@ -22021,6 +23006,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000986",
   "q": "The amniotic cavity develops within which structure?",
   "options": [
    "Extraembryonic mesoderm",
@@ -22044,6 +23030,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000987",
   "q": "From fertilization to the end of the 8th week, the developing human is best termed a(n):",
   "options": [
    "Zygote",
@@ -22067,6 +23054,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000988",
   "q": "Which layer of the bilaminar disc gives rise to all three definitive germ layers?",
   "options": [
    "Amnion",
@@ -22090,6 +23078,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000989",
   "q": "Organogenesis (formation of organs) begins mainly in which period?",
   "options": [
    "Second trimester",
@@ -22113,6 +23102,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000990",
   "q": "Major organ development, followed by growth and maturation, occurs mainly during:",
   "options": [
    "The postnatal period only",
@@ -22136,6 +23126,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000991",
   "q": "The fetal part of the placenta is formed by the:",
   "options": [
    "Decidua basalis",
@@ -22159,6 +23150,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000992",
   "q": "The main source of nutrition for the fetus is the:",
   "options": [
    "Amniotic fluid swallowed only",
@@ -22182,6 +23174,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000993",
   "q": "Which structure connects the fetus to the placenta (and thus the mother)?",
   "options": [
    "Chorionic plate vessels only in the uterus wall",
@@ -22205,6 +23198,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000994",
   "q": "If the placenta separates prematurely and ruptures its vessels (abruption), the major immediate danger is:",
   "options": [
    "Hemorrhage",
@@ -22228,6 +23222,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000995",
   "q": "Failure of the neural tube to close caudally results in:",
   "options": [
    "Meningocele of the cranium",
@@ -22251,6 +23246,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-000996",
   "q": "Short-term memory typically lasts for:",
   "options": [
    "Several days",
@@ -22272,6 +23268,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000997",
   "q": "Which muscle fiber type is responsible for posture and is extremely fatigue-resistant?",
   "options": [
    "Type IIa fast oxidative-glycolytic fibers",
@@ -22293,6 +23290,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000998",
   "q": "Gap junctions allow the direct passage of molecules up to approximately:",
   "options": [
    "0.5-1.5 kDa",
@@ -22314,6 +23312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-000999",
   "q": "Which of the following is NOT a normal constituent of basophil granules?",
   "options": [
    "Heparinase",
@@ -22335,6 +23334,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001000",
   "q": "When the pH of a solution equals the pKa of a weak acid, the acid is:",
   "options": [
    "Precipitated",
@@ -22356,6 +23356,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001001",
   "q": "In dislocation of the hip joint, avascular necrosis of the femoral head occurs mainly due to rupture of which arteries?",
   "options": [
    "Retinacular arteries (from medial circumflex femoral artery)",
@@ -22379,6 +23380,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-001002",
   "q": "Which white blood cell is most abundant in normal peripheral blood?",
   "options": [
    "Eosinophils",
@@ -22400,6 +23402,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001003",
   "q": "Most of the functional body iron is present in which form?",
   "options": [
    "Transferrin in plasma",
@@ -22421,6 +23424,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001004",
   "q": "When the membrane potential becomes negative again after depolarization, this phase is called:",
   "options": [
    "Threshold phase",
@@ -22442,6 +23446,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001005",
   "q": "Which of the following normally behaves as leaky channels at rest?",
   "options": [
    "Ligand-gated Ca2+ channels only",
@@ -22463,6 +23468,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001006",
   "q": "The activation gate of the voltage-gated potassium channel is located on which side of the membrane?",
   "options": [
    "Inside (cytoplasmic side) of the membrane",
@@ -22484,6 +23490,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001007",
   "q": "Which physiological event is a classic example of positive feedback?",
   "options": [
    "Baroreceptor control of blood pressure",
@@ -22505,6 +23512,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001008",
   "q": "Defective iron transport due to failure to oxidize Fe2+ to Fe3+ for transferrin binding results from deficiency of which mineral (in ceruloplasmin)?",
   "options": [
    "Copper",
@@ -22526,6 +23534,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001009",
   "q": "A high rate of red blood cell production is primarily stimulated by:",
   "options": [
    "Low oxygen (hypoxia) in tissues",
@@ -22547,6 +23556,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001010",
   "q": "Iron deficiency characteristically produces which type of anemia?",
   "options": [
    "Macrocytic megaloblastic anemia",
@@ -22568,6 +23578,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001011",
   "q": "Iron deficiency anemia most commonly occurs in which condition?",
   "options": [
    "Acute hemolysis",
@@ -22589,6 +23600,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001012",
   "q": "A child rebreathes exhaled air trapped in a wrapper over the mouth. The ventilation rate will increase mainly because of:",
   "options": [
    "Increased alveolar PO2",
@@ -22610,6 +23622,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001013",
   "q": "Vitamin B12 deficiency characteristically causes which type of anemia?",
   "options": [
    "Macrocytic (megaloblastic) anemia",
@@ -22631,6 +23644,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001014",
   "q": "Approximately what percentage of total body iron is stored as ferritin and hemosiderin?",
   "options": [
    "65-70%",
@@ -22652,6 +23666,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001015",
   "q": "In a parasitic worm (helminth) infection, which white blood cell count is typically increased?",
   "options": [
    "Platelets",
@@ -22673,6 +23688,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001016",
   "q": "The thymus is most highly active during which period of life?",
   "options": [
    "Only during fetal life for a few days",
@@ -22696,6 +23712,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001017",
   "q": "Hassall's corpuscles are characteristically found in which location?",
   "options": [
    "Tonsillar crypts",
@@ -22719,6 +23736,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001018",
   "q": "Which test is best used to detect and classify beta-thalassemia?",
   "options": [
    "Hemoglobin electrophoresis (Hb analysis/HPLC)",
@@ -22740,6 +23758,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001019",
   "q": "Maturation-failure (megaloblastic) anemia due to impaired DNA synthesis is classically caused by deficiency of:",
   "options": [
    "Copper only",
@@ -22761,6 +23780,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001020",
   "q": "By which process can a cell take in large protein particles and macromolecules in vesicles?",
   "options": [
    "Simple diffusion",
@@ -22782,6 +23802,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001021",
   "q": "The first line of cellular defense in acute inflammation is provided by:",
   "options": [
    "Tissue macrophages",
@@ -22803,6 +23824,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001022",
   "q": "Erythroblastosis fetalis occurs when:",
   "options": [
    "Both mother and baby are Rh-",
@@ -22824,6 +23846,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001023",
   "q": "People who secrete ABO blood group antigens into body fluids such as saliva and plasma are called:",
   "options": [
    "Non-secretors",
@@ -22845,6 +23868,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001024",
   "q": "Which immunoglobulin is the only one that crosses the placenta?",
   "options": [
    "IgM",
@@ -22866,6 +23890,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001025",
   "q": "The primary antibody response is dominated initially by which immunoglobulin?",
   "options": [
    "IgG",
@@ -22887,6 +23912,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001026",
   "q": "Which clotting factor is vitamin K-dependent and has the shortest half-life?",
   "options": [
    "Factor VII",
@@ -22908,6 +23934,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001027",
   "q": "Factor I of the clotting cascade is:",
   "options": [
    "Prothrombin",
@@ -22929,6 +23956,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001028",
   "q": "The hepatic rate-limiting enzyme of heme synthesis that is repressed by heme is:",
   "options": [
    "Ferrochelatase",
@@ -22950,6 +23978,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001029",
   "q": "Lead poisoning inhibits which enzyme of heme synthesis?",
   "options": [
    "Uroporphyrinogen synthase only",
@@ -22971,6 +24000,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001030",
   "q": "Which carbohydrate-derived agent is used as an osmotic agent to treat cerebral edema?",
   "options": [
    "Glucose 50% as first choice",
@@ -22992,6 +24022,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001031",
   "q": "Which cells are primarily responsible for bicarbonate generation from CO2 transport in blood?",
   "options": [
    "Platelets",
@@ -23013,6 +24044,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001032",
   "q": "Deficiency of alpha-1 antitrypsin characteristically leads to:",
   "options": [
    "Bronchiectasis only",
@@ -23034,6 +24066,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001033",
   "q": "Pseudouridine is a characteristic modified base found in:",
   "options": [
    "tRNA",
@@ -23055,6 +24088,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001034",
   "q": "Vaccination (e.g. measles vaccination) is an example of which level of prevention?",
   "options": [
    "Tertiary prevention",
@@ -23076,6 +24110,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001035",
   "q": "A teacher scolds a student without reason after having a quarrel at home. This behavior is an example of which defense mechanism?",
   "options": [
    "Rationalization",
@@ -23097,6 +24132,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001036",
   "q": "How does drinking milk with an iron-rich meal affect iron absorption?",
   "options": [
    "It decreases absorption",
@@ -23118,6 +24154,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001037",
   "q": "Movement (beating) of cilia fundamentally requires:",
   "options": [
    "Iron",
@@ -23139,6 +24176,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001038",
   "q": "Degradation of red blood cells and hemoglobin is carried out mainly by:",
   "options": [
    "Reticuloendothelial (macrophage) system, especially in spleen",
@@ -23160,6 +24198,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001039",
   "q": "Adenylyl cyclase is activated (increased) by which G-protein subunit?",
   "options": [
    "Alpha-q only",
@@ -23181,6 +24220,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001040",
   "q": "DNA replication in a eukaryotic cell occurs during which phase of the cell cycle?",
   "options": [
    "M phase",
@@ -23202,6 +24242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001041",
   "q": "Cell death characterized by fragmentation of the cell into membrane-bound bodies is called:",
   "options": [
    "Autolysis",
@@ -23223,6 +24264,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001042",
   "q": "A decrease in the size of muscle cells (with reduced muscle mass) is termed:",
   "options": [
    "Hyperplasia",
@@ -23244,6 +24286,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001043",
   "q": "Simple cuboidal epithelium is characteristically present in:",
   "options": [
    "Esophagus",
@@ -23267,6 +24310,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001044",
   "q": "A patient has severe generalized edema with recurrent infections due to low plasma albumin. Edema in hypoalbuminemia occurs mainly because of:",
   "options": [
    "Lymphatic obstruction only",
@@ -23288,6 +24332,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001045",
   "q": "Which G-protein alpha subunit increases adenylyl cyclase activity and raises intracellular cAMP?",
   "options": [
    "Gi alpha (inhibitory)",
@@ -23309,6 +24354,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001046",
   "q": "Hyaluronic acid is composed of repeating disaccharide units of:",
   "options": [
    "D-glucuronic acid and N-acetyl-D-glucosamine",
@@ -23330,6 +24376,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001047",
   "q": "Cell death characterized by cell shrinkage, chromatin condensation and fragmentation into membrane-bound apoptotic bodies without inflammation is:",
   "options": [
    "Necrosis",
@@ -23351,6 +24398,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001048",
   "q": "A decrease in the size of a muscle due to loss of cell size and number of fibers is called:",
   "options": [
    "Hypertrophy",
@@ -23372,6 +24420,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001049",
   "q": "Simple cuboidal epithelium is typically present in:",
   "options": [
    "Alveoli of the lung",
@@ -23395,6 +24444,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001050",
   "q": "A person with severe albumin deficiency develops generalized edema mainly because of:",
   "options": [
    "Increased capillary hydrostatic pressure",
@@ -23416,6 +24466,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001051",
   "q": "At what vertebral level does the trachea bifurcate into the right and left main bronchi?",
   "options": [
    "T4/T5 level (sternal angle level)",
@@ -23439,6 +24490,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001052",
   "q": "The base of the heart is formed mainly by which chamber?",
   "options": [
    "Right atrium",
@@ -23462,6 +24514,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001053",
   "q": "The inferior wall of the heart is supplied mainly by which coronary artery?",
   "options": [
    "Left anterior descending artery",
@@ -23485,6 +24538,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001054",
   "q": "The sternocostal (anterior) surface of the heart is formed mainly by which chamber?",
   "options": [
    "Left ventricle",
@@ -23508,6 +24562,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001055",
   "q": "Which layer of pericardium prevents over-stretching / over-expansion of the heart?",
   "options": [
    "Fibrous pericardium",
@@ -23531,6 +24586,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001056",
   "q": "Which layer of the pericardium is pain-sensitive?",
   "options": [
    "Visceral layer of serous pericardium (epicardium)",
@@ -23554,6 +24610,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001057",
   "q": "After myocardial infarction, total creatine kinase (CK) typically returns to normal by about:",
   "options": [
    "6 hours",
@@ -23575,6 +24632,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001058",
   "q": "High blood pressure (hypertension) is commonly treated first-line with which drug class in many patients?",
   "options": [
    "Insulin",
@@ -23596,6 +24654,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001059",
   "q": "How does insulin exert some of its metabolic effects on enzyme levels, e.g. induction of glucokinase?",
   "options": [
    "By enzyme induction (increased enzyme synthesis)",
@@ -23617,6 +24676,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001060",
   "q": "Cholera toxin binds to which receptor/ganglioside on intestinal cells?",
   "options": [
    "GM2 ganglioside",
@@ -23638,6 +24698,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001061",
   "q": "A crescendo-decrescendo (waxing and waning) breathing pattern with periods of apnea is called:",
   "options": [
    "Kussmaul breathing",
@@ -23659,6 +24720,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001062",
   "q": "An ECG showing progressive PR prolongation followed by a dropped QRS complex indicates:",
   "options": [
    "First-degree heart block only",
@@ -23680,6 +24742,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001063",
   "q": "A child found dead after being trapped inside a closed freezer/refrigerator most likely died due to:",
   "options": [
    "Environmental asphyxia (suffocation in a confined space)",
@@ -23701,6 +24764,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001064",
   "q": "Vasa vasorum are located in which layer of a blood vessel wall?",
   "options": [
    "Tunica intima",
@@ -23724,6 +24788,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001065",
   "q": "Smooth muscle is present mainly in which layer of a blood vessel wall?",
   "options": [
    "Tunica intima",
@@ -23747,6 +24812,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001066",
   "q": "Endothelial cells line which layer of a blood vessel?",
   "options": [
    "Tunica media",
@@ -23770,6 +24836,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001067",
   "q": "Which of the following is a non-modifiable (unmodifiable) risk factor for cardiovascular disease?",
   "options": [
    "Gender (sex)",
@@ -23791,6 +24858,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001068",
   "q": "Capillaries are made up of which cells (single layer)?",
   "options": [
    "Smooth muscle cells",
@@ -23814,6 +24882,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001069",
   "q": "The respiratory epithelium lining most of the conducting airways is:",
   "options": [
    "Simple squamous epithelium",
@@ -23837,6 +24906,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001070",
   "q": "The lung bud (respiratory diverticulum) appears during which week of development?",
   "options": [
    "2nd week",
@@ -23860,6 +24930,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001071",
   "q": "The diaphragm develops mainly from which structures?",
   "options": [
    "Septum transversum and pleuroperitoneal membranes",
@@ -23883,6 +24954,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001072",
   "q": "In fetal circulation, oxygenated blood from the placenta reaches the fetus through:",
   "options": [
    "Umbilical arteries",
@@ -23906,6 +24978,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001073",
   "q": "How many bronchopulmonary segments are typically present in the right lung?",
   "options": [
    "8",
@@ -23929,6 +25002,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001074",
   "q": "Normal splitting of the second heart sound (S2) occurs because:",
   "options": [
    "Pulmonary valve closes before aortic valve",
@@ -23950,6 +25024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001075",
   "q": "Which mediators produce asthma-like bronchoconstriction and increased vascular permeability?",
   "options": [
    "Leukotrienes",
@@ -23971,6 +25046,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001076",
   "q": "The uppermost part of the sternum is called:",
   "options": [
    "Body of sternum",
@@ -23994,6 +25070,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001077",
   "q": "Lymph from the lungs drains primarily to which lymph nodes?",
   "options": [
    "Axillary lymph nodes",
@@ -24017,6 +25094,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001078",
   "q": "Which structure is the posterior and medial-most major structure in the posterior mediastinum (lying on the vertebral bodies)?",
   "options": [
    "Superior vena cava",
@@ -24040,6 +25118,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-001079",
   "q": "Breathing repeatedly into a plastic (paper) bag will mainly cause:",
   "options": [
    "Increased PaCO2 (hypercapnia)",
@@ -24061,6 +25140,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001080",
   "q": "The left lung has which fissure(s)?",
   "options": [
    "Horizontal and oblique fissures",
@@ -24084,6 +25164,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001081",
   "q": "The fossa ovalis (remnant of foramen ovale) in fetal life allowed shunting of blood:",
   "options": [
    "From left atrium to right atrium",
@@ -24107,6 +25188,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001082",
   "q": "The largest (principal) vein of the heart, draining most cardiac venous blood to the right atrium, is:",
   "options": [
    "Great cardiac vein alone",
@@ -24130,6 +25212,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001083",
   "q": "Carbon monoxide (CO) poisoning affects hemoglobin by:",
   "options": [
    "Increasing O2 affinity of hemoglobin (left shift) while reducing O2-carrying capacity",
@@ -24151,6 +25234,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001084",
   "q": "Which condition causes a right shift of the hemoglobin-oxygen dissociation curve (favoring O2 release)?",
   "options": [
    "Alkalosis",
@@ -24172,6 +25256,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001085",
   "q": "Spirometry can directly measure which of the following?",
   "options": [
    "Residual volume",
@@ -24193,6 +25278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001086",
   "q": "The principal bronchi enter the lungs at which region?",
   "options": [
    "Apex",
@@ -24216,6 +25302,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001087",
   "q": "Which essential fatty acid must be obtained from diet (cannot be synthesized adequately by humans)?",
   "options": [
    "Alpha-linolenic acid (omega-3 essential fatty acid)",
@@ -24237,6 +25324,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001088",
   "q": "The heart tube develops from which embryonic tissue?",
   "options": [
    "Ectoderm",
@@ -24260,6 +25348,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001089",
   "q": "The SA (sinoatrial) node is known as:",
   "options": [
    "AV delay node",
@@ -24281,6 +25370,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001090",
   "q": "At a heart rate of about 70 beats/min with a normal stroke volume (~65-70 mL), cardiac output is approximately:",
   "options": [
    "1.5 L/min",
@@ -24302,6 +25392,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001091",
   "q": "Which conducting tissue has the fastest conduction velocity in the heart?",
   "options": [
    "Purkinje fibers",
@@ -24323,6 +25414,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001092",
   "q": "The epithelial lining of the respiratory tract develops from which germ layer?",
   "options": [
    "Ectoderm",
@@ -24346,6 +25438,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001093",
   "q": "A respiratory quotient (RQ) of 0.8 corresponds to which gas exchange ratio (O2 consumed : CO2 produced)?",
   "options": [
    "O2 4 with CO2 5",
@@ -24367,6 +25460,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001094",
   "q": "The heart acts as a functional syncytium mainly because cardiac muscle cells are connected by:",
   "options": [
    "Gap junctions (in intercalated discs)",
@@ -24388,6 +25482,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001095",
   "q": "Severe (increased) blood loss most directly leads to which type of shock?",
   "options": [
    "Septic shock",
@@ -24409,6 +25504,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001096",
   "q": "Fever with widespread vasodilation and hypotension in severe infection is characteristic of:",
   "options": [
    "Hypovolemic shock",
@@ -24430,6 +25526,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001097",
   "q": "Coughing up blood (hemoptysis) is a classic presentation of which disease?",
   "options": [
    "Asthma",
@@ -24451,6 +25548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001098",
   "q": "Which factor increases atherosclerosis risk (atherosclerosis increased by)?",
   "options": [
    "Smoking",
@@ -24472,6 +25570,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001099",
   "q": "Maximum aortic pressure (about 120 mmHg) is reached during which phase of the cardiac cycle?",
   "options": [
    "Isovolumetric relaxation",
@@ -24493,6 +25592,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001100",
   "q": "Bronchopulmonary segments are separated from each other by:",
   "options": [
    "Pleural fluid",
@@ -24516,6 +25616,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001101",
   "q": "Basal metabolic rate (BMR) is maximum (highest per unit body mass) at which age?",
   "options": [
    "1-2 years of age",
@@ -24537,6 +25638,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001102",
   "q": "If vessel diameter (radius) is halved, resistance to blood flow increases by how many times (Poiseuille's law)?",
   "options": [
    "2 times",
@@ -24558,6 +25660,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001103",
   "q": "Stroke volume is increased when venous compliance decreases because:",
   "options": [
    "Decreased compliance always reduces venous return",
@@ -24579,6 +25682,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001104",
   "q": "Afterload of the left ventricle is increased mainly by an increase in:",
   "options": [
    "End-diastolic volume alone (preload)",
@@ -24600,6 +25704,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001105",
   "q": "Cyanosis (bluish discoloration) appears when there is an increased amount of:",
   "options": [
    "Deoxygenated (reduced) hemoglobin in capillary blood",
@@ -24621,6 +25726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001106",
   "q": "Which ECG segment is normally isoelectric (ventricles fully depolarized, plateau phase)?",
   "options": [
    "PR segment duration of AV delay",
@@ -24642,6 +25748,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001107",
   "q": "The AV nodal delay is represented on the ECG mainly by which interval?",
   "options": [
    "QT interval",
@@ -24663,6 +25770,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001108",
   "q": "An example of primary prevention is:",
   "options": [
    "Coronary bypass surgery after MI",
@@ -24684,6 +25792,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001109",
   "q": "Which fatty acid yields the maximum ATP molecules on complete beta-oxidation?",
   "options": [
    "Stearic acid (long-chain saturated fatty acid, C18)",
@@ -24705,6 +25814,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001110",
   "q": "Bronchial arteries (systemic blood supply to lungs) arise mainly from:",
   "options": [
    "Pulmonary arteries",
@@ -24728,6 +25838,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001111",
   "q": "Which fatty acids are cardioprotective (protective against cardiac disease)?",
   "options": [
    "Trans fatty acids",
@@ -24749,6 +25860,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001112",
   "q": "Cardiac disorders are promoted by which trans fatty acid?",
   "options": [
    "Alpha-linolenic acid",
@@ -24770,6 +25882,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001113",
   "q": "At the end of inspiration, when there is momentarily no airflow, intra-alveolar (intrapulmonary) pressure is:",
   "options": [
    "0 mmHg (equal to atmospheric pressure)",
@@ -24791,6 +25904,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001114",
   "q": "Hypoxia causes vasoconstriction in which circulatory bed (opposite to systemic vessels)?",
   "options": [
    "Systemic skeletal muscle vessels",
@@ -24812,6 +25926,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001115",
   "q": "Generalized edema in a malnourished child is a hallmark of which condition?",
   "options": [
    "Marasmus without edema as the defining feature",
@@ -24833,6 +25948,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001116",
   "q": "Intrapulmonary/intrapleural pressure becomes more negative during:",
   "options": [
    "Expiration than inspiration",
@@ -24854,6 +25970,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001117",
   "q": "In the ventricular action potential, maximum Ca2+ influx occurs during which phase?",
   "options": [
    "Plateau phase (phase 2)",
@@ -24875,6 +25992,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001118",
   "q": "Mucus in the respiratory tract is secreted mainly by which cells?",
   "options": [
    "Type II pneumocytes",
@@ -24898,6 +26016,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001119",
   "q": "Central and peripheral chemoreceptors regulating ventilation are most strongly affected by changes in:",
   "options": [
    "PaO2 only at normal CO2",
@@ -24919,6 +26038,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001120",
   "q": "Membrane stabilization balance and synthesis of prostaglandins (PGs) and thromboxanes (TX) depend on which precursor fatty acid?",
   "options": [
    "Stearic acid",
@@ -24940,6 +26060,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001121",
   "q": "Specific dynamic action (thermic effect of food) is highest for which food?",
   "options": [
    "Fish protein (protein-rich food)",
@@ -24961,6 +26082,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001122",
   "q": "Neck massage that stretches carotid baroreceptors will cause increased:",
   "options": [
    "Sympathetic stimulation, raising heart rate",
@@ -24982,6 +26104,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001123",
   "q": "Which substance is a powerful local/systemic vasoconstrictor?",
   "options": [
    "Nitric oxide",
@@ -25003,6 +26126,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001124",
   "q": "Sodium (Na+) absorption in the distal nephron/collecting duct is increased by:",
   "options": [
    "Atrial natriuretic peptide",
@@ -25024,6 +26148,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001125",
   "q": "Most carbon dioxide (CO2) is transported in blood in which form?",
   "options": [
    "Bicarbonate (HCO3-) ions in plasma",
@@ -25045,6 +26170,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001126",
   "q": "The ventilation/perfusion (V/Q) ratio at the apex of the upright lung is:",
   "options": [
    "Decreased to zero",
@@ -25066,6 +26192,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001127",
   "q": "Edema in heart failure develops mainly due to increased:",
   "options": [
    "Plasma oncotic pressure",
@@ -25087,6 +26214,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001128",
   "q": "Acid phosphatase was the classic tumor marker (now largely replaced by PSA) for which cancer?",
   "options": [
    "Liver cancer",
@@ -25108,6 +26236,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001129",
   "q": "Aortic stenosis most directly leads to which change in left ventricular workload?",
   "options": [
    "Decreased left ventricular contractility as the primary change",
@@ -25129,6 +26258,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001130",
   "q": "The skin over the acromion and the scapular region is mainly supplied by which nerves?",
   "options": [
    "Axillary nerve",
@@ -25152,6 +26282,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-001131",
   "q": "In a fetus, failure of the endocardial cushions to form an intact crux of the heart most characteristically leaves which structure patent?",
   "options": [
    "Ductus arteriosus",
@@ -25175,6 +26306,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001132",
   "q": "Which structure is the normal pacemaker of the heart?",
   "options": [
    "Atrioventricular node",
@@ -25196,6 +26328,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001133",
   "q": "What is the main function of the atrioventricular valves?",
   "options": [
    "To prevent backflow from the aorta into the left ventricle",
@@ -25217,6 +26350,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001134",
   "q": "Closure of the atrioventricular valves at the start of ventricular systole produces which heart sound?",
   "options": [
    "S3",
@@ -25238,6 +26372,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001135",
   "q": "Closure of the semilunar valves at the end of ventricular systole produces which heart sound?",
   "options": [
    "Opening snap",
@@ -25259,6 +26394,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001136",
   "q": "Vascular compliance (distensibility) is best defined as:",
   "options": [
    "The total blood volume contained in the veins",
@@ -25280,6 +26416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001137",
   "q": "Which part of the circulation acts as the main reservoir of blood, normally containing about 60% of the total blood volume?",
   "options": [
    "Arteries",
@@ -25301,6 +26438,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001138",
   "q": "Smooth muscle is characteristically present in the tunica adventitia of which vessel?",
   "options": [
    "Pulmonary artery",
@@ -25324,6 +26462,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001139",
   "q": "In the blood-air barrier of the lung, tight junctions that seal the alveolar lining are present between which cells?",
   "options": [
    "Type I pneumocytes and endothelial cells across the fused basal lamina",
@@ -25347,6 +26486,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001140",
   "q": "Neonatal respiratory distress syndrome is primarily caused by:",
   "options": [
    "Excess surfactant secretion by type II pneumocytes",
@@ -25368,6 +26508,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001141",
   "q": "The anterior interventricular artery (left anterior descending artery) is accompanied in the anterior interventricular sulcus by which vein?",
   "options": [
    "Anterior cardiac veins",
@@ -25391,6 +26532,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001142",
   "q": "A tumor of the thymus is most likely to compress which structure lying immediately posterior to the thymus?",
   "options": [
    "Superior vena cava below the pericardium",
@@ -25414,6 +26556,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 7: Cutaneous Nerves, Superficial Veins and Lymphatic Drainage"
  },
  {
+  "id": "fmu-001143",
   "q": "The left atrium lies directly anterior to the esophagus. At that level, the esophagus itself is located in which part of the mediastinum?",
   "options": [
    "Middle mediastinum",
@@ -25437,6 +26580,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001144",
   "q": "Enlarged tracheobronchial lymph nodes at the bifurcation of the trachea are most likely to press upon which nerve?",
   "options": [
    "Intercostal nerve",
@@ -25460,6 +26604,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001145",
   "q": "Herpes zoster virus remains latent and later reactivates in which structure?",
   "options": [
    "Sympathetic trunk ganglia only",
@@ -25483,6 +26628,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 3: Spinal Cord"
  },
  {
+  "id": "fmu-001146",
   "q": "Pain from the diaphragmatic peritoneum is referred to the tip of the shoulder through which nerve?",
   "options": [
    "Phrenic nerve",
@@ -25506,6 +26652,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 18: Abdominal Cavity and Peritoneum"
  },
  {
+  "id": "fmu-001147",
   "q": "Most oxygen in the blood is transported:",
   "options": [
    "Bound to plasma albumin",
@@ -25527,6 +26674,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001148",
   "q": "Which muscle is the principal muscle of quiet respiration?",
   "options": [
    "External intercostal muscles as the sole driver",
@@ -25548,6 +26696,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001149",
   "q": "What is the minimum recommended daily carbohydrate intake (RDA) for adults?",
   "options": [
    "130 g/day",
@@ -25569,6 +26718,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001150",
   "q": "In a medico-legal case where it must be determined whether a newborn was born alive, the hydrostatic (floatation) test is performed on which organ?",
   "options": [
    "Lungs",
@@ -25590,6 +26740,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001151",
   "q": "Which special feature distinguishes olfactory epithelium from most other epithelia?",
   "options": [
    "Absence of a basement membrane",
@@ -25613,6 +26764,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001152",
   "q": "Excessive mucus plugging of an airway epithelium indicates increased activity of which cells?",
   "options": [
    "Basal cells",
@@ -25636,6 +26788,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001153",
   "q": "A child who enclosed himself in a sealed box and died inside most likely died of:",
   "options": [
    "Drowning",
@@ -25657,6 +26810,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001154",
   "q": "Failure of one vital system first, which then leads secondarily to failure of all other systems, describes the:",
   "options": [
    "Manner of death",
@@ -25678,6 +26832,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001155",
   "q": "Among the following, which group is most characteristically exposed to indoor air pollution and should use protective masks and improved ventilation?",
   "options": [
    "Traffic police exposed to vehicle exhaust",
@@ -25699,6 +26854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001156",
   "q": "Which marker is used for screening and monitoring carcinoma of the prostate?",
   "options": [
    "SGOT (AST)",
@@ -25720,6 +26876,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001157",
   "q": "Which fibrinolytic agent is used to dissolve clot in acute myocardial infarction?",
   "options": [
    "Streptokinase",
@@ -25741,6 +26898,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001158",
   "q": "In myocardial injury (heart disease), which lactate dehydrogenase isoenzyme is characteristically elevated in serum?",
   "options": [
    "LDH-5",
@@ -25762,6 +26920,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001159",
   "q": "Lactate dehydrogenase requires which coenzyme for the interconversion of lactate and pyruvate?",
   "options": [
    "Thiamine pyrophosphate",
@@ -25783,6 +26942,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001160",
   "q": "Transaminases (aminotransferases) require which coenzyme?",
   "options": [
    "Biotin",
@@ -25804,6 +26964,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001161",
   "q": "An aneurysm of the arch of the aorta is most likely to compress which vein lying superior to the arch?",
   "options": [
    "Left brachiocephalic vein",
@@ -25827,6 +26988,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 19: Superior Vena Cava, Aorta and Pulmonary Trunk"
  },
  {
+  "id": "fmu-001162",
   "q": "The aortic area for auscultation of the aortic valve is located at the:",
   "options": [
    "Right 2nd intercostal space at the sternal border",
@@ -25850,6 +27012,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 14: Walls of Thorax"
  },
  {
+  "id": "fmu-001163",
   "q": "An aneurysm most commonly results from weakening of which tunic of the arterial wall?",
   "options": [
    "Tunica media",
@@ -25873,6 +27036,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001164",
   "q": "Typical lobar pneumonia with rusty sputum is most commonly caused by which bacterium?",
   "options": [
    "Klebsiella pneumoniae",
@@ -25894,6 +27058,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001165",
   "q": "Lung compliance is best defined as the change in lung volume per unit change in:",
   "options": [
    "Transpulmonary pressure",
@@ -25915,6 +27080,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001166",
   "q": "Descent of the developing heart into the thorax is mainly a result of:",
   "options": [
    "Fusion of the dorsal aortae",
@@ -25938,6 +27104,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001167",
   "q": "Lipid is stored in adipose tissue mainly in the form of:",
   "options": [
    "Cholesterol esters only",
@@ -25959,6 +27126,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001168",
   "q": "Gangliosides in cell membranes are composed of cerebrosides combined with:",
   "options": [
    "Sulfate groups only",
@@ -25980,6 +27148,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001169",
   "q": "In protein deficiency, edema due to reduced plasma oncotic pressure is linked to deficiency of albumin, which is particularly rich in which pair of amino acids?",
   "options": [
    "Glycine and alanine",
@@ -26001,6 +27170,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001170",
   "q": "Damage to the sternocostal surface of the heart most directly injures which chamber?",
   "options": [
    "Right atrium only",
@@ -26024,6 +27194,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001171",
   "q": "Pulmonary surfactant prevents alveolar collapse mainly by:",
   "options": [
    "Reducing alveolar surface tension",
@@ -26045,6 +27216,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001172",
   "q": "Blood flow through a vessel is:",
   "options": [
    "Independent of resistance",
@@ -26066,6 +27238,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001173",
   "q": "Breathing high-pressure oxygen during deep sea diving can lead to:",
   "options": [
    "Decompression sickness from oxygen bubbles only",
@@ -26087,6 +27260,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001174",
   "q": "A consistent smoker with a raised blood cholesterol level (below 300 mg/dL) is at greatest risk of developing:",
   "options": [
    "Peptic ulcer disease",
@@ -26108,6 +27282,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001175",
   "q": "The special secretory cells of terminal bronchioles that help prevent adhesion of the luminal surfaces are:",
   "options": [
    "Kulchitsky cells",
@@ -26131,6 +27306,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001176",
   "q": "Ventricular fibrillation is best described as:",
   "options": [
    "Rapid, uncoordinated and chaotic ventricular contractions with no effective output",
@@ -26152,6 +27328,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001177",
   "q": "Which muscle increases the vertical diameter of the thorax during inspiration?",
   "options": [
    "Rectus abdominis",
@@ -26173,6 +27350,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001178",
   "q": "Lipid peroxidation most readily affects which fatty acids?",
   "options": [
    "Long-chain saturated fatty acids",
@@ -26194,6 +27372,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001179",
   "q": "Which of the following lipid mediators act mainly in a paracrine or autocrine manner near their site of production?",
   "options": [
    "Glucocorticoids",
@@ -26215,6 +27394,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001180",
   "q": "Depolarization of the ventricles is represented on the ECG by the:",
   "options": [
    "P wave",
@@ -26236,6 +27416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001181",
   "q": "The plateau phase of the cardiac muscle action potential is sustained mainly by:",
   "options": [
    "Cl- influx",
@@ -26257,6 +27438,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001182",
   "q": "The ability of cardiac muscle (nodal tissue) to generate its own spontaneous rhythm is called:",
   "options": [
    "Conductivity",
@@ -26278,6 +27460,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001183",
   "q": "In cardiac muscle, the main function of the transverse (T) tubules is to:",
   "options": [
    "Store the bulk of calcium for contraction",
@@ -26299,6 +27482,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001184",
   "q": "The upstroke of the action potential in working ventricular cardiac muscle is caused primarily by:",
   "options": [
    "Na+ influx",
@@ -26320,6 +27504,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001185",
   "q": "An ECG showing a wide QRS complex, absent P waves and tall, peaked T waves most suggests:",
   "options": [
    "Hyperkalemia",
@@ -26341,6 +27526,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001186",
   "q": "Which drug class is a mainstay of treatment after acute myocardial infarction because it reduces cardiac workload by blocking beta-1 receptors?",
   "options": [
    "Alpha-1 agonists",
@@ -26362,6 +27548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001187",
   "q": "Tetralogy of Fallot results from defective development and malalignment of which structure?",
   "options": [
    "Aorticopulmonary (conotruncal) septum",
@@ -26385,6 +27572,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001188",
   "q": "In the fetus, blood is shunted from the right atrium directly to the left atrium through the:",
   "options": [
    "Ostium primum after birth",
@@ -26408,6 +27596,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001189",
   "q": "The coronary arteries normally supply the heart muscle with:",
   "options": [
    "Oxygen and nutrients",
@@ -26429,6 +27618,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001190",
   "q": "A sustained reduction in coronary blood flow deprives the myocardium primarily of:",
   "options": [
    "Venous drainage",
@@ -26450,6 +27640,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001191",
   "q": "The main function of the lymphatic system in the tissues is to:",
   "options": [
    "Generate action potentials in tissues",
@@ -26471,6 +27662,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001192",
   "q": "In a supine patient, aspirated particulate matter most commonly lodges in which part of the lung?",
   "options": [
    "Anterior segment of the left upper lobe",
@@ -26494,6 +27686,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001193",
   "q": "Tissue edema most characteristically results from a combination of:",
   "options": [
    "Increased capillary hydrostatic pressure and decreased plasma oncotic pressure",
@@ -26515,6 +27708,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001194",
   "q": "Dietary trans fatty acids have which characteristic effect on blood lipids?",
   "options": [
    "Lower both HDL and LDL equally",
@@ -26536,6 +27730,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001195",
   "q": "Which of the following is a non-modifiable (unmodifiable) risk factor that an elderly woman cannot change to treat or prevent disease?",
   "options": [
    "Lifestyle and physical inactivity",
@@ -26557,6 +27752,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001196",
   "q": "The diffusing capacity of the respiratory membrane depends on its surface area and on the thickness contributed by which layers?",
   "options": [
    "Capillary endothelium only",
@@ -26578,6 +27774,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001197",
   "q": "Particulate matter and harmful substances in the lower respiratory tract are expelled mainly by which protective reflex?",
   "options": [
    "Gag reflex",
@@ -26599,6 +27796,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001198",
   "q": "Smooth muscle is normally absent from which part of the respiratory tract?",
   "options": [
    "Bronchi",
@@ -26622,6 +27820,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001199",
   "q": "During exercise, cardiac output:",
   "options": [
    "Increases significantly to meet tissue demand",
@@ -26643,6 +27842,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001200",
   "q": "The FEV1/FVC ratio is most reduced (least) in which type of lung disease?",
   "options": [
    "Pleural effusion",
@@ -26664,6 +27864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001201",
   "q": "The smooth part of the right atrium (sinus venarum) is derived embryologically from the:",
   "options": [
    "Endocardial cushions",
@@ -26687,6 +27888,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001202",
   "q": "Which sugar has the lowest glycemic index?",
   "options": [
    "Maltose",
@@ -26708,6 +27910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001203",
   "q": "Bronchoconstriction in asthma is strongly promoted by which lipid mediators?",
   "options": [
    "Leukotrienes",
@@ -26729,6 +27932,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001204",
   "q": "Venous return to the heart is increased by:",
   "options": [
    "Constriction of veins (venoconstriction)",
@@ -26750,6 +27954,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001205",
   "q": "A stab wound in the neck that produces a bulge at the root of the neck on coughing or sneezing most likely injured the:",
   "options": [
    "Cervical fascia alone",
@@ -26773,6 +27978,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-001206",
   "q": "Which nerve winds around the ductus arteriosus (ligamentum arteriosum after birth)?",
   "options": [
    "Left vagus trunk only without its recurrent branch",
@@ -26796,6 +28002,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 19: Superior Vena Cava, Aorta and Pulmonary Trunk"
  },
  {
+  "id": "fmu-001207",
   "q": "The normal ventilation-perfusion (V/Q) ratio of the lungs is approximately:",
   "options": [
    "0.5",
@@ -26817,6 +28024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001208",
   "q": "Transfer of electrons (oxidation-reduction reactions) is catalyzed by which class of enzymes?",
   "options": [
    "Transferases",
@@ -26838,6 +28046,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001209",
   "q": "Most transfer of blood from the atria into the ventricles during diastole occurs during which phase?",
   "options": [
    "Atrial systole alone",
@@ -26859,6 +28068,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001210",
   "q": "Oxidation of ferrous iron (Fe2+) to ferric iron (Fe3+) by ceruloplasmin requires which metal as part of the enzyme system?",
   "options": [
    "Selenium",
@@ -26880,6 +28090,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001211",
   "q": "Fat (including saturated fatty acids) provides approximately how much energy per gram?",
   "options": [
    "7 kcal/g",
@@ -26901,6 +28112,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001212",
   "q": "For pericardiocentesis in cardiac tamponade, the needle is classically inserted at the:",
   "options": [
    "Left 5th intercostal space in the midclavicular line (near the cardiac apex region as given in the recall)",
@@ -26924,6 +28136,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001213",
   "q": "A newborn with excessive mucus and drooling from the mouth, episodes of choking and aspiration pneumonia, most likely has:",
   "options": [
    "Tracheoesophageal fistula",
@@ -26947,6 +28160,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001214",
   "q": "Local control of blood flow means that blood flow is adjusted mainly by:",
   "options": [
    "Central venous pressure alone",
@@ -26968,6 +28182,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001215",
   "q": "Asthma is fundamentally a condition of bronchial:",
   "options": [
    "Destruction of alveolar walls",
@@ -26989,6 +28204,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001216",
   "q": "The volume of air remaining in the lungs after maximal expiration is the:",
   "options": [
    "Functional residual capacity",
@@ -27010,6 +28226,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001217",
   "q": "Tidal volume + inspiratory reserve volume + expiratory reserve volume equals the:",
   "options": [
    "Inspiratory capacity",
@@ -27031,6 +28248,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001218",
   "q": "The chloride shift (Hamburger shift) in red blood cells serves to:",
   "options": [
    "Activate carbonic anhydrase",
@@ -27052,6 +28270,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001219",
   "q": "Intercalated discs in cardiac muscle provide:",
   "options": [
    "Only mechanical attachment with no electrical role",
@@ -27073,6 +28292,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001220",
   "q": "The part of inhaled air that does not take part in gaseous exchange is called:",
   "options": [
    "Alveolar air",
@@ -27094,6 +28314,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001221",
   "q": "Bipolar limb leads of the ECG record the potential difference between:",
   "options": [
    "Two electrodes at the same point",
@@ -27115,6 +28336,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001222",
   "q": "Which limb lead is normally aligned most closely with the mean electrical axis of the heart and shows the largest QRS deflection?",
   "options": [
    "Lead III",
@@ -27136,6 +28358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001223",
   "q": "Cardiac output is directly determined (measured) in clinical practice by which method?",
   "options": [
    "Cardiac catheterization-based methods (Fick, dye or thermodilution)",
@@ -27157,6 +28380,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001224",
   "q": "End-diastolic volume is best defined as:",
   "options": [
    "The volume in the atrium at the end of systole",
@@ -27178,6 +28402,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001225",
   "q": "Cardioprotective prostacyclin (PGI2) and other eicosanoids are derived from which fatty acid precursor?",
   "options": [
    "Palmitic acid",
@@ -27199,6 +28424,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001226",
   "q": "In acute myocardial infarction, serum creatine kinase (CK, CK-MB) characteristically begins to rise after about:",
   "options": [
    "3 days",
@@ -27220,6 +28446,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001227",
   "q": "Phonation (production of voice sounds for speech) is a function of the:",
   "options": [
    "Larynx",
@@ -27243,6 +28470,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 16: Larynx"
  },
  {
+  "id": "fmu-001228",
   "q": "The epithelium and glands of the trachea and bronchi are derived from which germ layer?",
   "options": [
    "Mesoderm",
@@ -27266,6 +28494,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001229",
   "q": "Short-term (minute-to-minute) regulation of arterial blood pressure is achieved mainly through:",
   "options": [
    "Aldosterone secretion alone",
@@ -27287,6 +28516,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001230",
   "q": "Combined defects of the cardiac outflow tracts and craniofacial structures most suggest abnormal development or migration of:",
   "options": [
    "Neural crest cells",
@@ -27310,6 +28540,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001231",
   "q": "The base of the heart lies at which thoracic vertebral level?",
   "options": [
    "T5 to T8",
@@ -27333,6 +28564,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001232",
   "q": "If the conotruncal (aorticopulmonary) septum fails to spiral normally during development, it leads to:",
   "options": [
    "Tetralogy of Fallot",
@@ -27356,6 +28588,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001233",
   "q": "Highest vascular compliance is found in the:",
   "options": [
    "Arteries",
@@ -27377,6 +28610,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001234",
   "q": "Apoprotein B-48 is synthesized in the:",
   "options": [
    "Liver",
@@ -27398,6 +28632,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001235",
   "q": "Concanavalin A, a plant lectin, is used to bind which carbohydrate residues?",
   "options": [
    "Alpha-glucosyl (and alpha-mannosyl) residues",
@@ -27419,6 +28654,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001236",
   "q": "The most important structural lipid of cell membranes is:",
   "options": [
    "Triglyceride",
@@ -27440,6 +28676,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001237",
   "q": "Cells abundant in the terminal bronchioles are:",
   "options": [
    "Type I pneumocytes",
@@ -27463,6 +28700,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001238",
   "q": "Which thoracic vertebra has a long spinous process used as a surface landmark?",
   "options": [
    "T11",
@@ -27486,6 +28724,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001239",
   "q": "Which statement is true about respiratory bronchioles?",
   "options": [
    "They have cartilage plates in their walls",
@@ -27509,6 +28748,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001240",
   "q": "A stab wound in the 6th intercostal space at the left sternal border is most likely to damage the:",
   "options": [
    "Right atrium",
@@ -27532,6 +28772,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001241",
   "q": "A key compensatory feature of circulatory shock is:",
   "options": [
    "Peripheral vasoconstriction",
@@ -27553,6 +28794,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001242",
   "q": "The induced-fit model of enzyme action explains that:",
   "options": [
    "The enzyme is rigid and the substrate changes shape",
@@ -27574,6 +28816,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001243",
   "q": "In a Lineweaver-Burk plot, the y-intercept represents:",
   "options": [
    "Km",
@@ -27595,6 +28838,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001244",
   "q": "Which cardiac marker rises in myocardial infarction and is specific for cardiac muscle injury?",
   "options": [
    "AST",
@@ -27616,6 +28860,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001245",
   "q": "A person has night sweats, unintentional weight loss for 6 months and cough with blood. The most likely diagnosis is:",
   "options": [
    "Tuberculosis",
@@ -27637,6 +28882,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001246",
   "q": "The posterior interventricular artery (posterior descending artery) normally supplies the:",
   "options": [
    "SA node",
@@ -27660,6 +28906,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001247",
   "q": "Cardiolipin, whose deficiency causes mitochondrial dysfunction, is a lipid characteristic of the:",
   "options": [
    "Plasma membrane of hepatocytes",
@@ -27681,6 +28928,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001248",
   "q": "The diaphragmatic pleura and the central part of the parietal pleura are supplied by the:",
   "options": [
    "Intercostal nerves",
@@ -27704,6 +28952,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-001249",
   "q": "A baby is born drooling excess saliva ('water in the mouth') and the mother had polyhydramnios in pregnancy. Which structure was defective in fetal life?",
   "options": [
    "Tracheoesophageal septum",
@@ -27727,6 +28976,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001250",
   "q": "Autonomic nerves supplying blood vessels are present in which layer of the vessel wall?",
   "options": [
    "Tunica intima",
@@ -27750,6 +29000,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001251",
   "q": "Chest pain radiating to the medial side of the left arm and jaw is most likely due to:",
   "options": [
    "Gastro-oesophageal reflux",
@@ -27771,6 +29022,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001252",
   "q": "A person has fever, cough, shortness of breath and chest pain that worsens on coughing. The most likely diagnosis is:",
   "options": [
    "Pneumothorax",
@@ -27792,6 +29044,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001253",
   "q": "Continuous capillaries are characteristically found in the:",
   "options": [
    "Liver",
@@ -27815,6 +29068,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001254",
   "q": "To treat tension pneumothorax, the needle is inserted just above the upper border of a rib in order to avoid injury to:",
   "options": [
    "The intercostal VAN (vein, artery, nerve) bundle",
@@ -27838,6 +29092,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001255",
   "q": "The third heart sound (S3) is produced by:",
   "options": [
    "Closure of the semilunar valves",
@@ -27859,6 +29114,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001256",
   "q": "The outermost layer of the wall of the heart is the:",
   "options": [
    "Fibrous pericardium",
@@ -27882,6 +29138,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001257",
   "q": "The central (middle) structure of a bronchopulmonary segment is the:",
   "options": [
    "Alveolar duct",
@@ -27905,6 +29162,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001258",
   "q": "The crura of the diaphragm develop from the:",
   "options": [
    "Septum transversum",
@@ -27928,6 +29186,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001259",
   "q": "Treatment of an acute asthma attack involves inhalation of:",
   "options": [
    "Albuterol (salbutamol), a beta-2 agonist",
@@ -27949,6 +29208,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001260",
   "q": "Because the semilunar valves are more taut than the AV valves:",
   "options": [
    "S1 has a higher frequency than S2",
@@ -27970,6 +29230,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001261",
   "q": "The slowest speed of impulse conduction in the heart is in the:",
   "options": [
    "Purkinje fibres",
@@ -27991,6 +29252,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001262",
   "q": "Damping of the pressure pulse as it travels towards the arterioles and capillaries can be decreased by:",
   "options": [
    "Decreasing total peripheral resistance",
@@ -28012,6 +29274,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001263",
   "q": "The saponification number is defined as:",
   "options": [
    "Milligrams of KOH required to saponify 1 g of fat",
@@ -28033,6 +29296,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001264",
   "q": "The iodine number of a fat indicates its:",
   "options": [
    "Free fatty acid content",
@@ -28054,6 +29318,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001265",
   "q": "The acid number of a fat determines the amount of:",
   "options": [
    "Esterified fatty acids",
@@ -28075,6 +29340,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001266",
   "q": "Damage to the cardiac notch of the left lung mainly affects the:",
   "options": [
    "Lower lobe of the left lung",
@@ -28098,6 +29364,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001267",
   "q": "Enzymes speed up reactions by:",
   "options": [
    "Raising the activation energy",
@@ -28119,6 +29386,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001268",
   "q": "A competitive inhibitor of an enzyme characteristically:",
   "options": [
    "Binds irreversibly to an allosteric site",
@@ -28140,6 +29408,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001269",
   "q": "Enzymes that catalyse the addition or removal of chemical groups (other than by hydrolysis) are called:",
   "options": [
    "Ligases",
@@ -28161,6 +29430,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001270",
   "q": "A continuous 'machinery' murmur is heard in:",
   "options": [
    "Mitral stenosis",
@@ -28182,6 +29452,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001271",
   "q": "The mitral (AV) valve opens:",
   "options": [
    "During isovolumetric contraction",
@@ -28203,6 +29474,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001272",
   "q": "The vitelline veins primarily drain blood from the:",
   "options": [
    "Placenta via the connecting stalk",
@@ -28226,6 +29498,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001273",
   "q": "On the ventricular volume curve, ventricular volume falls during the:",
   "options": [
    "Rapid filling phase",
@@ -28247,6 +29520,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001274",
   "q": "Delayed femoral pulse, rib notching and lower blood pressure in the lower limbs occur in:",
   "options": [
    "Patent ductus arteriosus",
@@ -28268,6 +29542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001275",
   "q": "Residents of a polluted area face severe respiratory problems. The most appropriate government (public health) action is to:",
   "options": [
    "Distribute antibiotics to all residents",
@@ -28289,6 +29564,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001276",
   "q": "The small amount of bronchial venous blood that drains into the pulmonary veins and bypasses gas exchange is an example of:",
   "options": [
    "Anatomical dead space",
@@ -28310,6 +29586,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001277",
   "q": "Normal end-diastolic volume of a ventricle is approximately:",
   "options": [
    "40 to 50 mL",
@@ -28331,6 +29608,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001278",
   "q": "The resting membrane potential of a ventricular myocyte is closest to the equilibrium potential of K+ during:",
   "options": [
    "Phase 0 upstroke",
@@ -28352,6 +29630,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001279",
   "q": "SA node automaticity (spontaneous diastolic depolarisation) is mainly due to:",
   "options": [
    "Leakiness of the membrane to Na+ and Ca++ ions in phase 4",
@@ -28373,6 +29652,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001280",
   "q": "The plateau phase (phase 2) of the ventricular muscle action potential is mainly due to:",
   "options": [
    "Rapid Na+ influx",
@@ -28394,6 +29674,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001281",
   "q": "The key ECG difference between atrial flutter and atrial fibrillation is that in flutter:",
   "options": [
    "P waves are absent and the rhythm is totally irregular",
@@ -28415,6 +29696,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001282",
   "q": "The absolute refractory period of ventricular cardiac muscle lasts approximately:",
   "options": [
    "Only during the upstroke (1 ms)",
@@ -28436,6 +29718,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001283",
   "q": "Transport of CO2 from the blood to the alveoli is facilitated because combination of O2 with haemoglobin makes haemoglobin:",
   "options": [
    "A weaker acid that binds more CO2 in tissues",
@@ -28457,6 +29740,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001284",
   "q": "In central (cardiac) failure, delayed transport of blood to the brain can produce the breathing pattern called:",
   "options": [
    "Kussmaul breathing",
@@ -28478,6 +29762,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001285",
   "q": "Which of the following is NOT a feature of pulmonary tuberculosis?",
   "options": [
    "Thickened respiratory membrane",
@@ -28499,6 +29784,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001286",
   "q": "Infection in the paratracheal (pretracheal) fascial region of the neck can pass downwards into the:",
   "options": [
    "Superior mediastinum",
@@ -28522,6 +29808,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-001287",
   "q": "A cancer of the oesophagus spreading anteriorly may first affect the:",
   "options": [
    "Trachea",
@@ -28545,6 +29832,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-001288",
   "q": "At high altitude, the low arterial PCO2 produced by hyperventilation tends to limit further breathing because low PCO2:",
   "options": [
    "Stimulates peripheral chemoreceptors strongly",
@@ -28566,6 +29854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001289",
   "q": "A person with known chronic heart disease for six months dies suddenly of that disease. In forensic classification this mode of death is best described as:",
   "options": [
    "Instantaneous death",
@@ -28587,6 +29876,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001290",
   "q": "The trachea is kept patent (open) by:",
   "options": [
    "Complete rings of bone",
@@ -28610,6 +29900,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001291",
   "q": "According to the law of Laplace as applied to alveoli, surface tension forces tend to collapse an alveolus more when its radius is smaller; i.e. collapsing pressure is inversely related to:",
   "options": [
    "Alveolar radius",
@@ -28631,6 +29922,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001292",
   "q": "Eosinophilic (hyaline) material lining the alveoli in a preterm baby of a diabetic mother indicates:",
   "options": [
    "Meconium aspiration syndrome in a term baby",
@@ -28652,6 +29944,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001293",
   "q": "Trans fatty acids in the diet characteristically:",
   "options": [
    "Increase HDL and decrease LDL",
@@ -28673,6 +29966,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001294",
   "q": "Long-chain unsaturated fatty acids are mainly stored in adipose tissue as:",
   "options": [
    "Waxes",
@@ -28694,6 +29988,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001295",
   "q": "A woman is found dead with a telephone wire used as a ligature around the neck and defence wounds on her body. This type of strangulation is called:",
   "options": [
    "Throttling",
@@ -28715,6 +30010,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001296",
   "q": "In a supine patient, aspirated material most commonly enters which part of the lung, causing aspiration pneumonia?",
   "options": [
    "Apical segment of the left upper lobe",
@@ -28738,6 +30034,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001297",
   "q": "The pneumotaxic centre in the pons mainly:",
   "options": [
    "Initiates inspiration",
@@ -28759,6 +30056,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001298",
   "q": "Approximately how much of ventricular filling has already occurred before the atria contract?",
   "options": [
    "20%",
@@ -28780,6 +30078,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001299",
   "q": "Normal residual volume of the lungs is about:",
   "options": [
    "500 mL",
@@ -28801,6 +30100,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001300",
   "q": "If alveolar PO2 and PCO2 become equal to those in inspired humidified (tracheal) air, the ventilation-perfusion (V/Q) ratio of that alveolus is:",
   "options": [
    "Zero",
@@ -28822,6 +30122,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001301",
   "q": "Back pain is classified as chronic when it persists beyond:",
   "options": [
    "1 week",
@@ -28843,6 +30144,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001302",
   "q": "The dicrotic notch on the aortic pressure curve represents:",
   "options": [
    "Opening of the mitral valve",
@@ -28864,6 +30166,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001303",
   "q": "An important difference between the pulmonary and systemic circulations is that the pulmonary circulation is a:",
   "options": [
    "Low-flow, high-resistance circuit",
@@ -28885,6 +30188,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001304",
   "q": "Pulse pressure is defined as the:",
   "options": [
    "Mean arterial pressure",
@@ -28906,6 +30210,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001305",
   "q": "The ventral respiratory group of neurones is located in the:",
   "options": [
    "Pons",
@@ -28927,6 +30232,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001306",
   "q": "Infection deep to the prevertebral layer of cervical fascia can spread downwards mainly into the:",
   "options": [
    "Superior (and posterior) mediastinum via the danger space",
@@ -28950,6 +30256,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-001307",
   "q": "The best haemodynamic index of afterload faced by the left ventricle is:",
   "options": [
    "Central venous pressure",
@@ -28971,6 +30278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001308",
   "q": "Stretch receptors in the carotid sinus and aortic arch function as:",
   "options": [
    "Chemoreceptors responding only to O2",
@@ -28992,6 +30300,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001309",
   "q": "Before blood has travelled even one-third of the way through a pulmonary capillary, its PCO2 has already become approximately:",
   "options": [
    "Equal to alveolar PCO2, about 40 mmHg",
@@ -29013,6 +30322,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001310",
   "q": "'Percentage saturation of haemoglobin' progressively means that as PO2 increases:",
   "options": [
    "Less haemoglobin is bound to O2",
@@ -29034,6 +30344,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001311",
   "q": "Blood normally contains about 50 volumes percent CO2, but during normal CO2 transport from tissues to lungs, the amount actually exchanged is about:",
   "options": [
    "50 volumes percent",
@@ -29055,6 +30366,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001312",
   "q": "The dorsal respiratory group neurones that receive sensory information via the 9th and 10th cranial nerves are clustered in the:",
   "options": [
    "Nucleus tractus solitarius of the medulla",
@@ -29076,6 +30388,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001313",
   "q": "In lactose-like chemistry, the synthetic disaccharide lactulose is formed by joining fructose and galactose through a:",
   "options": [
    "Alpha-1,4 linkage",
@@ -29097,6 +30410,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001314",
   "q": "A major function of the fibrous skeleton of the heart is to:",
   "options": [
    "Conduct impulses rapidly to the ventricles",
@@ -29120,6 +30434,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001315",
   "q": "Abnormal (reversed) looping of the heart tube during development leads most directly to:",
   "options": [
    "Dextrocardia",
@@ -29143,6 +30458,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001316",
   "q": "The resting (maximum diastolic) membrane potential of SA node cells is about:",
   "options": [
    "-90 mV",
@@ -29164,6 +30480,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001317",
   "q": "Vitelline veins develop in association with which embryonic structure?",
   "options": [
    "Amnion",
@@ -29187,6 +30504,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001318",
   "q": "Abundant elastic fibres in the tunica media are characteristic of which vessel?",
   "options": [
    "Large vein",
@@ -29210,6 +30528,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001319",
   "q": "How many double bonds are present in alpha-linolenic acid?",
   "options": [
    "3 double bonds",
@@ -29231,6 +30550,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001320",
   "q": "What is characteristic of olfactory epithelium?",
   "options": [
    "Absence of basal cells",
@@ -29254,6 +30574,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001321",
   "q": "Korotkoff sounds heard during blood-pressure measurement are due to:",
   "options": [
    "Closure of semilunar valves",
@@ -29275,6 +30596,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001322",
   "q": "A CT scan shows a tumour in the superior part of the root of the right lung compressing its arch. Which vein is most likely blocked?",
   "options": [
    "Arch of the azygos vein",
@@ -29298,6 +30620,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001323",
   "q": "What is the main role of pulmonary surfactant?",
   "options": [
    "To increase alveolar surface tension",
@@ -29319,6 +30642,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001324",
   "q": "If both vagus nerves are cut, what is the effect on breathing?",
   "options": [
    "Breathing ceases immediately",
@@ -29340,6 +30664,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001325",
   "q": "AV nodal delay is mainly due to:",
   "options": [
    "Fewer and smaller gap junctions with slow conduction in nodal fibres",
@@ -29361,6 +30686,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001326",
   "q": "What is the approximate duration of ventricular systole at resting heart rate?",
   "options": [
    "0.1 second",
@@ -29382,6 +30708,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001327",
   "q": "The ventricular volume curve falls most steeply during which phase?",
   "options": [
    "Ejection phase",
@@ -29403,6 +30730,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001328",
   "q": "A patient presents after 3 days of starvation. Which substance will be raised in blood?",
   "options": [
    "Glycogen stores",
@@ -29424,6 +30752,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001329",
   "q": "What is the preferred dietary source of energy in a normal mixed diet?",
   "options": [
    "Fat",
@@ -29445,6 +30774,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001330",
   "q": "Which fatty acid has the highest melting point?",
   "options": [
    "Arachidonic acid",
@@ -29466,6 +30796,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001331",
   "q": "The pulmonary artery develops from which pharyngeal arch artery?",
   "options": [
    "4th arch",
@@ -29489,6 +30820,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001332",
   "q": "Which enzyme assay is classically used to support diagnosis of myocardial infarction?",
   "options": [
    "Amylase",
@@ -29510,6 +30842,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001333",
   "q": "A patient cannot speak because of a dental problem and tells the doctor she will write her answers. What should the doctor do?",
   "options": [
    "Ask a relative to answer for her without consent",
@@ -29531,6 +30864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001334",
   "q": "Absorption of iron is favoured when iron is in which form?",
   "options": [
    "Fe3+ (ferric)",
@@ -29552,6 +30886,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001335",
   "q": "Mitochondrial membrane problems are associated with deficiency of which phospholipid?",
   "options": [
    "Phosphatidylserine in the plasma membrane",
@@ -29573,6 +30908,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001336",
   "q": "The xiphoid process lies at which vertebral level?",
   "options": [
    "T9",
@@ -29596,6 +30932,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001337",
   "q": "Regarding pulmonary circulation, which statement is correct?",
   "options": [
    "It receives the same blood flow as systemic circulation with much lower resistance",
@@ -29617,6 +30954,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001338",
   "q": "The superior thoracic aperture (thoracic outlet) is at which vertebral level?",
   "options": [
    "T1",
@@ -29640,6 +30978,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001339",
   "q": "What does parasympathetic (vagal) stimulation do to the heart?",
   "options": [
    "Increases heart rate only",
@@ -29661,6 +31000,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001340",
   "q": "What is the average lifespan (age) of a human adipocyte?",
   "options": [
    "About 10 months",
@@ -29682,6 +31022,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001341",
   "q": "Which is an accessory muscle of inspiration?",
   "options": [
    "Transversus abdominis",
@@ -29705,6 +31046,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 3: Side of the Neck"
  },
  {
+  "id": "fmu-001342",
   "q": "Competitive inhibitors act by:",
   "options": [
    "Binding to the active site of the enzyme",
@@ -29726,6 +31068,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001343",
   "q": "In competitive inhibition, what happens to Vmax and Km?",
   "options": [
    "Vmax unchanged, Km increases",
@@ -29747,6 +31090,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001344",
   "q": "Tetanus immunoglobulin (antitoxin) provides which type of immunity?",
   "options": [
    "Active artificial immunity",
@@ -29768,6 +31112,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001345",
   "q": "After transfusion a patient develops rashes and itching without fever or hypotension. This is most likely due to:",
   "options": [
    "Intravascular haemolytic reaction",
@@ -29789,6 +31134,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001346",
   "q": "The most important factor determining blood flow to a particular area is:",
   "options": [
    "Venous compliance alone",
@@ -29810,6 +31156,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001347",
   "q": "An intact capillary is lined by:",
   "options": [
    "Transitional epithelium",
@@ -29833,6 +31180,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001348",
   "q": "Cardiac efficiency is best defined as:",
   "options": [
    "Stroke volume divided by end-diastolic volume only",
@@ -29854,6 +31202,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001349",
   "q": "Respiratory quotient (RQ) is defined as:",
   "options": [
    "CO2 produced divided by O2 consumed",
@@ -29875,6 +31224,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001350",
   "q": "Opening of the mitral valve initiates which phase?",
   "options": [
    "Ejection phase",
@@ -29896,6 +31246,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001351",
   "q": "The QRS complex on ECG is due to:",
   "options": [
    "Atrial repolarisation",
@@ -29917,6 +31268,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001352",
   "q": "Immediately after the QRS complex, the ventricles enter:",
   "options": [
    "Rapid passive filling",
@@ -29938,6 +31290,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001353",
   "q": "Which structure lies anterior to the root (hilum) of the right lung?",
   "options": [
    "Oesophagus",
@@ -29961,6 +31314,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001354",
   "q": "A stab wound in the left 5th intercostal space close to the sternum most likely damages:",
   "options": [
    "Left ventricle apex only",
@@ -29984,6 +31338,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001355",
   "q": "Drug of choice for mild (grade 1) hypertension without compelling indication is:",
   "options": [
    "Thiazide diuretic",
@@ -30005,6 +31360,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001356",
   "q": "The most common type of ventricular septal defect (VSD) is:",
   "options": [
    "Inlet VSD",
@@ -30028,6 +31384,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001357",
   "q": "Bronchoconstriction and asthma-like reactions are mainly caused by:",
   "options": [
    "Leukotrienes",
@@ -30049,6 +31406,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001358",
   "q": "Po2 in venous (mixed venous) blood at rest is approximately:",
   "options": [
    "100 mmHg",
@@ -30070,6 +31428,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001359",
   "q": "Oxygen percentage in expired air is approximately:",
   "options": [
    "21%",
@@ -30091,6 +31450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001360",
   "q": "The horizontal (inferior) border of the heart between sternocostal and diaphragmatic surfaces is formed mainly by:",
   "options": [
    "Right ventricle",
@@ -30114,6 +31474,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001361",
   "q": "Stroke volume is increased by:",
   "options": [
    "Decreased venous tone",
@@ -30135,6 +31496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001362",
   "q": "Right shift of the oxygen-haemoglobin dissociation curve does NOT occur in:",
   "options": [
    "Pulmonary capillaries during O2 loading",
@@ -30156,6 +31518,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001363",
   "q": "HMG-CoA reductase inhibitors are:",
   "options": [
    "Niacin preparations",
@@ -30177,6 +31540,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001364",
   "q": "Which part of the sternum is classically used for sternal bone-marrow biopsy/aspiration?",
   "options": [
    "Costal cartilages",
@@ -30200,6 +31564,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001365",
   "q": "Hydrogenated vegetable fat is commonly sold as:",
   "options": [
    "Margarine",
@@ -30221,6 +31586,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001366",
   "q": "The plateau phase of the ventricular action potential is mainly due to:",
   "options": [
    "Rapid Na+ influx alone",
@@ -30242,6 +31608,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001367",
   "q": "Afterload is best described as:",
   "options": [
    "Venous return",
@@ -30263,6 +31630,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001368",
   "q": "The lateral border (obtuse margin) of the left ventricle is supplied by:",
   "options": [
    "Right coronary artery",
@@ -30286,6 +31654,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001369",
   "q": "Respiratory distress syndrome (RDS) in newborns is due to:",
   "options": [
    "Excess surfactant from Type II cells",
@@ -30307,6 +31676,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001370",
   "q": "The characteristic presenting symptom/sign in Tetralogy of Fallot is:",
   "options": [
    "Isolated hypertension",
@@ -30330,6 +31700,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001371",
   "q": "The suprapleural membrane (Sibson fascia) is attached to:",
   "options": [
    "Manubrium sterni",
@@ -30353,6 +31724,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-001372",
   "q": "The left recurrent laryngeal nerve recurs (hooks) around:",
   "options": [
    "Left subclavian artery",
@@ -30376,6 +31748,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 19: Superior Vena Cava, Aorta and Pulmonary Trunk"
  },
  {
+  "id": "fmu-001373",
   "q": "Lungs are prevented from over-stretching (over-inflation) by:",
   "options": [
    "Carotid baroreflex",
@@ -30397,6 +31770,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001374",
   "q": "Large veins are identified histologically by:",
   "options": [
    "Thick internal elastic lamina",
@@ -30420,6 +31794,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001375",
   "q": "AV valves are kept competent (prevent prolapse into atria) by:",
   "options": [
    "Semilunar valve cusps",
@@ -30443,6 +31818,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001376",
   "q": "Constant tension in the cusps of AV valves during ventricular systole is maintained by:",
   "options": [
    "Crista terminalis",
@@ -30466,6 +31842,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001377",
   "q": "Respiratory system cartilages (tracheal/bronchial cartilages) are derived from:",
   "options": [
    "Neural crest only for all cartilages",
@@ -30489,6 +31866,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001378",
   "q": "Normal BMI range for adults is:",
   "options": [
    "25.0-29.9",
@@ -30510,6 +31888,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001379",
   "q": "Basal metabolic rate is approximately ___ kcal/kg/hour in adult males and females respectively:",
   "options": [
    "0.1 for males, 0.9 for females",
@@ -30531,6 +31910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001380",
   "q": "Prolonged PR interval on ECG indicates:",
   "options": [
    "Wolff-Parkinson-White syndrome",
@@ -30552,6 +31932,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001381",
   "q": "Slowest conduction velocity in the heart is in the:",
   "options": [
    "SA node pacemaker cells as fastest tissue",
@@ -30573,6 +31954,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001382",
   "q": "The pulmonary ligament is formed by / mainly contains:",
   "options": [
    "Cartilage",
@@ -30596,6 +31978,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-001383",
   "q": "Monoterpenes contain how many carbons and are synthesised from which unit?",
   "options": [
    "5 carbons, from acetyl-CoA directly",
@@ -30617,6 +32000,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001384",
   "q": "Total lung capacity (TLC) equals:",
   "options": [
    "Vital capacity + residual volume",
@@ -30638,6 +32022,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001385",
   "q": "The transverse pericardial sinus lies posterior to:",
   "options": [
    "Superior vena cava only",
@@ -30661,6 +32046,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-001386",
   "q": "Which lung capacity is the maximum volume of air that can be expelled after maximal inspiration and is measured by spirometry?",
   "options": [
    "Residual volume",
@@ -30682,6 +32068,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001387",
   "q": "What is the weakest point of a typical rib, where fractures most commonly occur?",
   "options": [
    "Head of the rib",
@@ -30705,6 +32092,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001388",
   "q": "Surfactant in the lungs is produced at the alveolar level by which cells?",
   "options": [
    "Type II pneumocytes",
@@ -30728,6 +32116,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001389",
   "q": "During exercise, cardiac output rises markedly with little rise in pulmonary arterial pressure mainly because of:",
   "options": [
    "Closure of pulmonary capillaries",
@@ -30749,6 +32138,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001390",
   "q": "Why is helium used instead of nitrogen in deep-sea diving gas mixtures?",
   "options": [
    "Helium increases the oxygen-carrying capacity of blood",
@@ -30770,6 +32160,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001391",
   "q": "A pilot develops dimming of vision (blackout) and unconsciousness during rapid ascent under positive G forces. What is the main cause?",
   "options": [
    "Oxygen toxicity in the brain",
@@ -30791,6 +32182,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001392",
   "q": "When heart rate increases from 72 to 180 beats/min, which phase of the cardiac cycle is shortened proportionally the most?",
   "options": [
    "Ventricular systole",
@@ -30812,6 +32204,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001393",
   "q": "In persistent angina pectoris, propranolol relieves pain mainly by:",
   "options": [
    "Dilating the coronary arteries directly",
@@ -30833,6 +32226,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001394",
   "q": "An apoenzyme combined with its cofactor forms a complete, catalytically active enzyme called a:",
   "options": [
    "Holoenzyme",
@@ -30854,6 +32248,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001395",
   "q": "During cardiac looping, the ventral part of the primitive heart tube moves in which direction?",
   "options": [
    "Dorsally, cranially, and to the left",
@@ -30877,6 +32272,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001396",
   "q": "The anterior intercostal veins drain mainly into which vein?",
   "options": [
    "Azygos vein",
@@ -30900,6 +32296,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 14: Walls of Thorax"
  },
  {
+  "id": "fmu-001397",
   "q": "The proximal part of the left sixth pharyngeal arch artery forms which vessel?",
   "options": [
    "Ductus arteriosus",
@@ -30923,6 +32320,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001398",
   "q": "What is the best strategy to prevent smoking initiation in adolescents?",
   "options": [
    "School-level health education against smoking",
@@ -30944,6 +32342,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001399",
   "q": "Tay-Sachs disease is caused by deficiency of which enzyme?",
   "options": [
    "Glucocerebrosidase",
@@ -30965,6 +32364,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001400",
   "q": "The respiratory quotient (respiratory coefficient) for carbohydrate metabolism is:",
   "options": [
    "0.7",
@@ -30986,6 +32386,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001401",
   "q": "Externally, the bulbus cordis and the primitive ventricle of the developing heart are separated by which structure?",
   "options": [
    "Atrioventricular sulcus",
@@ -31009,6 +32410,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-001402",
   "q": "If a segment of ribs is fractured at two or more places so that it moves paradoxically with respiration, the condition is called:",
   "options": [
    "Pneumothorax",
@@ -31032,6 +32434,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-001403",
   "q": "Hydroperoxyeicosatetraenoic acid (HPETE), formed from arachidonic acid, is best described as:",
   "options": [
    "A cyclooxygenase product that directly forms thromboxane A2",
@@ -31053,6 +32456,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001404",
   "answer": 2,
   "explanation": "Total body water is about 60% of body weight in the adult male, so 0.60 x 70 kg = 42 liters. In females it is closer to 50% because of a higher proportion of adipose tissue, which contains little water. Of the 42 L, about 28 L is intracellular fluid and 14 L is extracellular fluid.",
   "options": [
@@ -31075,6 +32479,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001405",
   "answer": 2,
   "explanation": "Intracellular fluid makes up about 40% of body weight (28 of 42 liters), which is two-thirds of total body water. The remaining one-third (14 L) is extracellular fluid. This large intracellular reservoir is the fluid in which all cellular chemical reactions occur.",
   "options": [
@@ -31097,6 +32502,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001406",
   "answer": 1,
   "explanation": "Of the 14 L of extracellular fluid, roughly 10.5 L bathes the cells directly as interstitial fluid and only about 3.5 L is plasma inside blood vessels. Transcellular fluids (CSF, intraocular, joint, GI secretions) are a small special subdivision. The interstitial fluid is therefore the true 'internal environment' of Claude Bernard.",
   "options": [
@@ -31119,6 +32525,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001407",
   "answer": 1,
   "explanation": "Sodium is the dominant extracellular cation at about 142 mEq/L, and it largely determines extracellular osmolarity and fluid volume. Potassium dominates inside the cell (about 140 mEq/L intracellular). This steep Na+/K+ asymmetry is maintained by the Na+/K+ ATPase pump.",
   "options": [
@@ -31141,6 +32548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001408",
   "answer": 1,
   "explanation": "Potassium is the principal intracellular cation (about 140 mEq/L), while intracellular Na+ is only about 14 mEq/L. Intracellular fluid also contains more magnesium, phosphate, and protein anions than extracellular fluid. The Na+/K+ ATPase continuously pumps 3 Na+ out and 2 K+ in to preserve this distribution.",
   "options": [
@@ -31163,6 +32571,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001409",
   "answer": 2,
   "explanation": "Negative feedback is the master control principle of homeostasis: the response opposes (reverses) the initiating change. Here, increased pressure triggers responses that lower pressure. Most homeostatic systems — blood pressure, blood glucose, osmolarity, body temperature — operate by negative feedback.",
   "options": [
@@ -31185,6 +32594,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001410",
   "answer": 1,
   "explanation": "In blood clotting, activated clotting factors activate still more clotting factors in a self-amplifying cascade — the response reinforces the stimulus. Other positive feedback examples are uterine contractions of labor (oxytocin) and the Na+ influx phase of the action potential. Positive feedback is rare in physiology because it can run away unless a climactic endpoint stops it.",
   "options": [
@@ -31207,6 +32617,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001411",
   "answer": 1,
   "explanation": "Labor is the classic positive feedback loop: the response (contraction) intensifies the stimulus (cervical stretch and oxytocin release). Unlike negative feedback, positive feedback amplifies the change and drives the system toward a climactic event — delivery of the baby — which then terminates the loop.",
   "options": [
@@ -31229,6 +32640,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001412",
   "answer": 1,
   "explanation": "Hemorrhage lowers arterial pressure; baroreceptor unloading triggers sympathetic responses that raise pressure back up — the correction opposes the disturbance, which is negative feedback. If this were positive feedback, pressure would spiral downward uncontrollably. Sympathetic activation is the rapid neural arm of cardiovascular homeostasis.",
   "options": [
@@ -31251,6 +32663,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001413",
   "answer": 1,
   "explanation": "Osmoreceptors defend plasma osmolarity near 285 mOsm/L (the set point). A rise in osmolarity evokes water conservation that lowers osmolarity, and the signal then switches off — the hallmark of negative feedback. Diabetes insipidus (ADH deficiency or resistance) shows what happens when this loop fails: massive dilute urine and hyperosmolarity.",
   "options": [
@@ -31273,6 +32686,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001414",
   "answer": 1,
   "explanation": "Bernard proposed that cells live in a stable internal sea — the extracellular (interstitial) fluid — whose composition the body keeps nearly constant despite a changing outside world. Walter Cannon later named this constancy 'homeostasis.' Plasma is part of it, but the interstitial fluid directly bathes the cells.",
   "options": [
@@ -31295,6 +32709,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001415",
   "answer": 2,
   "explanation": "Cell membranes are freely permeable to water, so water shifts until intracellular and extracellular osmolarities equalize at about 285-295 mOsm/kg. A difference would draw water across the membrane and change cell volume. Sodium salts dominate ECF osmolarity while potassium salts dominate ICF osmolarity, but the totals match.",
   "options": [
@@ -31317,6 +32732,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001416",
   "answer": 1,
   "explanation": "In type 1 diabetes, autoimmune destruction of beta cells removes insulin — the effector arm of glucose negative feedback — so blood glucose rises unchecked. Labor, clotting, the AP upstroke, and milk ejection are all normal positive feedback processes, not failures. Disease often represents broken feedback control.",
   "options": [
@@ -31339,6 +32755,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001417",
   "answer": 1,
   "explanation": "The Hodgkin cycle is positive feedback confined to a fraction of a millisecond: depolarization recruits more Na+ channels until the membrane potential approaches the Na+ equilibrium potential. It ends when Na+ channels inactivate. This is why the action potential, once triggered, proceeds explosively to completion.",
   "options": [
@@ -31361,6 +32778,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001418",
   "answer": 1,
   "explanation": "The set point is the target value (e.g., 37 C core temperature, 285 mOsm/L plasma osmolarity, ~100 mmHg mean arterial pressure). Receptors compare the actual value with the set point and generate an error signal that drives corrective responses. Fever raises the temperature set point; heat-loss responses then defend the new, higher value.",
   "options": [
@@ -31383,6 +32801,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001419",
   "answer": 1,
   "explanation": "Extracellular Na+ (~142 mEq/L) is about ten times intracellular Na+ (~14 mEq/L), creating the gradient that powers secondary active transport and the action potential upstroke. Ca2+ and Cl- are also higher outside, while K+, Mg2+, phosphate, and protein anions concentrate inside. The Na+/K+ ATPase maintains these gradients continuously.",
   "options": [
@@ -31405,6 +32824,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001420",
   "answer": 2,
   "explanation": "Feedforward (anticipatory) control prepares the body for an expected disturbance before receptors detect any error — here the cephalic phase primes digestion. Similarly, heart rate rises as exercise begins, before metabolic demand actually changes. Feedforward is faster than feedback but less precise, so the two usually work together.",
   "options": [
@@ -31427,6 +32847,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001421",
   "answer": 2,
   "explanation": "Labor contractions amplify via oxytocin positive feedback, whereas thyroid, adrenal, glucose, and pressure systems all use negative feedback (rising hormone levels suppress their own releasing signals). Recognizing which loop is positive versus negative is a favorite examiner distinction.",
   "options": [
@@ -31449,6 +32870,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001422",
   "answer": 1,
   "explanation": "Rapid, short-lived corrections (seconds) are made by the autonomic nervous system — e.g., baroreflex control of pressure — while slower, sustained adjustments (minutes to days) are hormonal, e.g., ADH, aldosterone, and thyroid hormone. Together they keep the composition of the extracellular fluid nearly constant.",
   "options": [
@@ -31471,6 +32893,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001423",
   "answer": 1,
   "explanation": "Glucose is the controlled variable and insulin the effector: high glucose raises insulin, which lowers glucose, which then turns insulin off. Glucagon provides the counter-regulatory arm when glucose falls too low. The paired hormones keep fasting glucose within a narrow range — a dual negative feedback system.",
   "options": [
@@ -31493,6 +32916,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001424",
   "answer": 1,
   "explanation": "Two layers of phospholipids arrange tail-to-tail, with hydrophobic fatty acid tails inward and hydrophilic phosphate heads facing the water on both sides. This bilayer is a fluid barrier to water-soluble substances. Embedded proteins then provide channels, carriers, receptors, and enzymes.",
   "options": [
@@ -31515,6 +32939,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001425",
   "answer": 1,
   "explanation": "Proteins spanning the bilayer form selective pores (channels), shuttle molecules across (carriers), bind hormones and transmitters (receptors), and catalyze reactions (enzymes). Peripheral proteins attach to one surface and often anchor the cytoskeleton. Together they give each membrane its functional identity.",
   "options": [
@@ -31537,6 +32962,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001426",
   "answer": 0,
   "explanation": "The glycocalyx is a fuzzy layer of carbohydrate chains attached to membrane proteins and lipids. It protects against physical injury, provides cell-identity markers, mediates cell-cell adhesion, and serves as the binding site for many hormones. Its negative charge also repels other negatively charged cells.",
   "options": [
@@ -31559,6 +32985,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001427",
   "answer": 1,
   "explanation": "LDL binds specific surface receptors that cluster in clathrin-coated pits, which pinch off as coated vesicles. Inside, the LDL is delivered to lysosomes and its cholesterol released. Defective LDL receptors cause familial hypercholesterolemia — a direct clinical consequence of failed receptor-mediated endocytosis.",
   "options": [
@@ -31581,6 +33008,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001428",
   "answer": 2,
   "explanation": "Lysosomes are membrane-bound sacs of digestive enzymes that work best at acid pH. They digest phagocytosed microbes, recycle damaged organelles (autophagy), and remove obsolete tissue. Leakage of these enzymes causes cell injury, and their inherited deficiencies produce lysosomal storage diseases such as Tay-Sachs.",
   "options": [
@@ -31603,6 +33031,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001429",
   "answer": 2,
   "explanation": "Mitochondria carry out oxidative phosphorylation: the electron transport chain on the inner membrane pumps protons, and ATP synthase harnesses the gradient to make ATP — about 34 per glucose versus 2 from glycolysis. They contain their own DNA and ribosomes, a legacy of their bacterial origin.",
   "options": [
@@ -31625,6 +33054,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001430",
   "answer": 1,
   "explanation": "Ribosomes studding the rough ER translate proteins destined for secretion, lysosomes, or the membrane itself. Smooth ER instead synthesizes lipids and steroids and detoxifies drugs. Cells with heavy secretory loads — pancreatic acinar cells, plasma cells — are packed with rough ER.",
   "options": [
@@ -31647,6 +33077,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001431",
   "answer": 1,
   "explanation": "Proteins arriving from the rough ER are glycosylated, trimmed, and sorted in the Golgi stacks, then shipped in vesicles to lysosomes, secretory granules, or the plasma membrane. It is the cell's post office. Defects in Golgi glycosylation cause congenital disorders of glycosylation.",
   "options": [
@@ -31669,6 +33100,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001432",
   "answer": 3,
   "explanation": "Microtubules (tubulin polymers) build the spindle, cilia/flagella (with dynein), and intracellular highways for vesicles. Skeletal muscle contraction uses actin microfilaments and myosin, not microtubules. Colchicine and vincristine act by disrupting microtubules, arresting mitosis.",
   "options": [
@@ -31691,6 +33123,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001433",
   "answer": 1,
   "explanation": "Thin actin filaments slide against myosin in muscle and power crawling movements of white blood cells and fibroblasts. Together with intermediate filaments and microtubules they form the cytoskeleton. Cytochalasins, which cap actin filaments, paralyze cell motility — demonstrating actin's mechanical role.",
   "options": [
@@ -31713,6 +33146,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001434",
   "answer": 2,
   "explanation": "In anaphase, centromeres split and spindle microtubules pull sister chromatids apart. Metaphase aligns chromosomes on the equatorial plate, prophase condenses them, and telophase rebuilds the nuclear envelopes. Nondisjunction in anaphase causes trisomies such as Down syndrome.",
   "options": [
@@ -31735,6 +33169,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001435",
   "answer": 1,
   "explanation": "Metaphase is the alignment checkpoint: spindle fibers attach to kinetochores and arrange chromosomes at the cell equator. Only when every kinetochore is attached does anaphase begin. This checkpoint prevents unequal chromosome distribution to daughter cells.",
   "options": [
@@ -31757,6 +33192,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001436",
   "answer": 3,
   "explanation": "Simple diffusion is passive — molecules move down their concentration gradient with no energy input. ATP powers active transport, cross-bridge cycling, exocytosis of secretory products, and the Na+/K+ pump that maintains the gradients behind nerve impulses. About 95% of ATP comes from mitochondria.",
   "options": [
@@ -31779,6 +33215,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001437",
   "answer": 1,
   "explanation": "In exocytosis, secretory vesicles dock and fuse with the surface membrane, expelling hormones, enzymes, or neurotransmitters. It is the mirror of endocytosis and requires Ca2+ and ATP. Synaptic transmitter release and insulin secretion are classic examples.",
   "options": [
@@ -31801,6 +33238,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001438",
   "answer": 1,
   "explanation": "Phagocytosis ('cell eating') extends pseudopods around large targets — bacteria, dead cells — forming phagosomes that fuse with lysosomes. Pinocytosis ('cell drinking') internalizes extracellular fluid in small vesicles and occurs in most cells. Both are energy-requiring forms of endocytosis.",
   "options": [
@@ -31823,6 +33261,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001439",
   "answer": 1,
   "explanation": "The nuclear envelope is perforated by pores that selectively transport macromolecules: messenger RNA exits for translation while histones, polymerases, and ribosomal proteins enter. Small molecules diffuse freely. This regulated traffic couples nuclear gene expression to cytoplasmic protein synthesis.",
   "options": [
@@ -31845,6 +33284,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001440",
   "answer": 1,
   "explanation": "Peroxisomes use oxidases that generate hydrogen peroxide, then immediately destroy it with catalase. They shorten very-long-chain fatty acids before mitochondria finish the job and detoxify alcohol and other compounds. Their failure causes Zellweger syndrome, with severe neurological impairment.",
   "options": [
@@ -31867,6 +33307,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001441",
   "answer": 1,
   "explanation": "Cytoplasm = cytosol + organelles; cytosol is the aqueous gel in which organelles are suspended and where glycolysis and many metabolic reactions occur. Keeping the terms distinct matters because enzymes and substrates partition between cytosolic and organelle compartments.",
   "options": [
@@ -31889,6 +33330,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001442",
   "answer": 1,
   "explanation": "Clathrin triskelions assemble into a basket-like coat that deforms the membrane into a pit, concentrating hormone, lipoprotein, or nutrient receptors. The pit pinches off as a coated vesicle, then sheds clathrin for reuse. This is how cells internalize LDL, transferrin, and many peptide hormones.",
   "options": [
@@ -31911,6 +33353,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001443",
   "answer": 1,
   "explanation": "This is primary ciliary dyskinesia (Kartagener syndrome): defective dynein arms paralyze cilia, so mucus cannot be cleared (respiratory infections, bronchiectasis), sperm cannot swim (infertility), and embryonic nodal cilia fail to establish left-right asymmetry (situs inversus). Cilia are microtubule-based, so the defect is cytoskeletal.",
   "options": [
@@ -31933,6 +33376,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001444",
   "answer": 1,
   "explanation": "Fick's law states that net flux is proportional to the concentration gradient and membrane area, and inversely proportional to membrane thickness. The other options increase diffusion: higher temperature speeds molecular motion, lipid solubility raises permeability, and larger gradients drive faster net movement. Only a shallower gradient slows it.",
   "options": [
@@ -31955,6 +33399,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001445",
   "answer": 2,
   "explanation": "Facilitated diffusion uses a carrier protein, so it is selective, can be saturated when all carriers are occupied, and can be competitively inhibited — yet it still moves only down the gradient and needs no ATP. GLUT transporters for glucose are the classic example. Simple diffusion through the lipid bilayer shows none of these carrier features.",
   "options": [
@@ -31977,6 +33422,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001446",
   "answer": 1,
   "explanation": "Most cells admit glucose through GLUT carrier proteins by facilitated diffusion — down its gradient, no ATP. Only intestinal and renal tubular cells move glucose uphill, using secondary active Na+-glucose cotransport (SGLT). Insulin increases GLUT4 insertion in muscle and adipose, which is why those tissues clear glucose after meals.",
   "options": [
@@ -31999,6 +33445,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001447",
   "answer": 1,
   "explanation": "Each cycle exports 3 Na+ and imports 2 K+ at the cost of one ATP, making the pump electrogenic (net outward positive current) and the major determinant of the resting membrane potential. It maintains the Na+ and K+ gradients that drive secondary active transport and excitable cell function. Digitalis and ouabain inhibit it.",
   "options": [
@@ -32021,6 +33468,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001448",
   "answer": 1,
   "explanation": "Pump blockade raises intracellular Na+, which slows the Na+/Ca2+ exchanger, raising cytosolic Ca2+ and strengthening cardiac contraction — the therapeutic basis of digoxin in heart failure. Excess blockade causes dangerous hyperkalemia and arrhythmias, since extracellular K+ rises as the pump fails.",
   "options": [
@@ -32043,6 +33491,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001449",
   "answer": 1,
   "explanation": "SGLT1 couples one glucose to two Na+ moving down their steep electrochemical gradient, dragging glucose uphill into the enterocyte. The Na+ gradient itself is built by the basolateral Na+/K+ ATPase — hence 'secondary' active transport. Renal proximal tubules use SGLT2 similarly, the target of gliflozin drugs.",
   "options": [
@@ -32065,6 +33514,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001450",
   "answer": 2,
   "explanation": "Counter-transport (antiport) moves two solutes in opposite directions — Na+ in drives Ca2+ or H+ out. Cotransport (symport) moves them the same way, as in Na+-glucose or Na+-amino acid uptake. Both are secondary active processes powered by the Na+ gradient.",
   "options": [
@@ -32087,6 +33537,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001451",
   "answer": 1,
   "explanation": "Osmotic pressure depends on the number of dissolved particles per unit volume (van't Hoff's law), not their size or charge. One mole of NaCl dissociates into two osmoles and exerts roughly twice the osmotic pressure of one mole of glucose. This is why osmolarity, not molarity, predicts water movement.",
   "options": [
@@ -32109,6 +33560,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001452",
   "answer": 1,
   "explanation": "In hypotonic surroundings water enters the cell down its gradient; red cells, lacking a wall, swell until the membrane ruptures (hemolysis). In hypertonic solution water leaves and the cell crenates. Isotonic (0.9%) saline neither swells nor shrinks red cells, which is why it is the standard IV fluid.",
   "options": [
@@ -32131,6 +33583,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001453",
   "answer": 1,
   "explanation": "Aquaporins are dedicated protein water channels that let water cross at high speed while excluding solutes — far faster than seepage through the lipid bilayer. ADH (vasopressin) inserts aquaporin-2 into collecting-duct cells to concentrate urine. Simple diffusion of water through lipid is slow by comparison.",
   "options": [
@@ -32153,6 +33606,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001454",
   "answer": 1,
   "explanation": "Primary active transport hydrolyzes ATP directly on the transporter to move solute uphill. It shows the carrier hallmarks: specificity, saturation, and competitive inhibition. The Na+/K+ ATPase, H+/K+ ATPase of the stomach, and Ca2+ pumps of the SR are the major examples.",
   "options": [
@@ -32175,6 +33629,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001455",
   "answer": 1,
   "explanation": "Secondary active transport spends no ATP itself; it hitches a ride on an ion (usually Na+) flowing down the gradient created by primary active transport. The Na+/K+ ATPase continuously rebuilds that gradient. Examples include intestinal glucose/amino acid uptake and the Na+/Ca2+ exchanger.",
   "options": [
@@ -32197,6 +33652,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001456",
   "answer": 1,
   "explanation": "At the Nernst potential, the electrical force exactly balances the concentration force, so there is no net ion movement. For K+ it is about -94 mV and for Na+ about +61 mV in mammalian cells. The resting potential (-90 mV) sits near the K+ Nernst potential because K+ permeability dominates at rest.",
   "options": [
@@ -32219,6 +33675,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001457",
   "answer": 1,
   "explanation": "Voltage-gated channels open in response to a change in membrane potential (depolarization), as described in Guyton & Hall 14th ed. Ch.5 and StatPearls 'Physiology, Sodium Channels'. Ligand-gated channels open when a chemical messenger binds, and temperature-sensitive channels respond to heat — neither defines voltage gating.",
   "options": [
@@ -32241,6 +33698,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001458",
   "answer": 1,
   "explanation": "A finite number of carrier proteins means transport velocity plateaus (Vmax) at high substrate concentrations — Michaelis-Menten-like saturation kinetics. Simple diffusion never saturates because the lipid area is effectively unlimited. Saturation therefore proves a carrier is involved.",
   "options": [
@@ -32263,6 +33721,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001459",
   "answer": 1,
   "explanation": "Competition means two substrates vie for the same binding site on one carrier — proof of a shared, specific transport protein. Galactose competes with glucose for intestinal SGLT1. Simple diffusion shows no competition because solutes cross the lipid independently.",
   "options": [
@@ -32285,6 +33744,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001460",
   "answer": 1,
   "explanation": "Pump inhibition lets Na+ accumulate inside and K+ leak out, so the cell depolarizes toward zero and eventually cannot fire. In the heart this is exploited therapeutically (digoxin raises contractility via secondary Ca2+ gain), but overdose causes hyperkalemia and lethal arrhythmias — a favorite exam trap.",
   "options": [
@@ -32307,6 +33767,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001461",
   "answer": 1,
   "explanation": "Synaptic vesicle fusion is triggered when an arriving action potential opens presynaptic voltage-gated Ca2+ channels; the Ca2+ microdomain drives SNARE-mediated exocytosis. Botulinum toxin blocks this step (flaccid paralysis), while Lambert-Eaton antibodies reduce the Ca2+ channels. No Ca2+ influx means no transmitter release.",
   "options": [
@@ -32329,6 +33790,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001462",
   "answer": 1,
   "explanation": "Extracellular Na+ is ~142 mEq/L versus ~14 inside (a 10-fold gradient inward), and the negative interior (-90 mV) also pulls the positive ion in — both forces drive Na+ inward. For K+ the forces oppose (gradient outward, voltage inward), nearly balancing at rest. This dual inward drive makes Na+ entry explosive once channels open.",
   "options": [
@@ -32351,6 +33813,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001463",
   "answer": 1,
   "explanation": "SGLT cotransporters harness the downhill Na+ gradient to drag glucose uphill — secondary active transport. GLUT carriers only permit downhill facilitated diffusion. Renal SGLT2 is blocked by gliflozins to spill glucose into urine in diabetes treatment, a direct clinical application of this concept.",
   "options": [
@@ -32373,6 +33836,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001464",
   "answer": 1,
   "explanation": "Large nerve and muscle fibers rest near -90 mV, dominated by K+ diffusion down its gradient through leak channels, with a small electrogenic contribution from the Na+/K+ pump. Smaller neurons rest nearer -70 mV. The negative interior reflects K+ loss exceeding Na+ gain at rest.",
   "options": [
@@ -32395,6 +33859,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001465",
   "answer": 1,
   "explanation": "At rest the membrane is ~100 times more permeable to K+ than Na+, so the Goldman equation yields a potential near the K+ Nernst potential (-94 mV). The Na+/K+ ATPase maintains the gradients, and its electrogenic 3:2 pumping adds a few millivolts of negativity.",
   "options": [
@@ -32417,6 +33882,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001466",
   "answer": 3,
   "explanation": "With about 142 mEq/L Na+ outside and 14 mEq/L inside, the Nernst equation gives about +61 mV for Na+ (Guyton & Hall 14th ed. Ch.5), far from the resting potential, so Na+ is strongly driven inward. This stored gradient energy powers the action potential upstroke when Na+ channels open.",
   "options": [
@@ -32439,6 +33905,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001467",
   "answer": 1,
   "explanation": "Threshold (about -65 mV in large fibers) is the voltage at which Na+ influx exceeds K+ efflux, igniting the Hodgkin positive-feedback cycle. Weaker depolarizations decay as graded potentials. Threshold is not fixed — it rises with accommodation and falls in hypocalcemia.",
   "options": [
@@ -32461,6 +33928,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001468",
   "answer": 1,
   "explanation": "Depolarization opens voltage-gated Na+ channels, and Na+ permeability briefly rises several-hundred-fold, driving the membrane toward the Na+ equilibrium potential (+61 mV). The peak overshoot reaches about +35 mV. K+ permeability rises later and more slowly, causing repolarization.",
   "options": [
@@ -32483,6 +33951,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001469",
   "answer": 1,
   "explanation": "Repolarization has two arms: Na+ channels inactivate (h gates close) ending Na+ influx, while slow voltage-gated K+ channels open, letting K+ leave and restoring negativity. K+ efflux briefly overshoots, producing the after-hyperpolarization.",
   "options": [
@@ -32505,6 +33974,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001470",
   "answer": 1,
   "explanation": "The activation (m) gate opens quickly with depolarization while the slower inactivation (h) gate closes shortly after, terminating Na+ entry and creating the absolute refractory period. K+ channels have only a single slow gate. This dual-gate design shapes the brief, self-terminating spike.",
   "options": [
@@ -32527,6 +33997,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001471",
   "answer": 1,
   "explanation": "During the absolute refractory period the h gates are closed and no stimulus, however strong, can reopen Na+ channels — guaranteeing one-way propagation and limiting maximal firing rate. It lasts through most of the spike. The relative refractory period follows, when only strong stimuli can fire the still-recovering fiber.",
   "options": [
@@ -32549,6 +34020,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001472",
   "answer": 1,
   "explanation": "After the spike, K+ conductance remains elevated, hyperpolarizing the membrane; a larger-than-normal depolarization is then needed to reach threshold. This period allows the fiber to recover while still permitting very strong stimuli to fire — unlike the absolute period, where firing is impossible.",
   "options": [
@@ -32571,6 +34043,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001473",
   "answer": 1,
   "explanation": "Once threshold is crossed, the Hodgkin cycle drives the spike to the same amplitude regardless of stimulus strength — the impulse is stereotyped. Stimulus intensity is encoded by firing frequency, not spike height. This digital signaling gives nerves their reliability.",
   "options": [
@@ -32593,6 +34066,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001474",
   "answer": 1,
   "explanation": "Myelin insulates internodes so current jumps from node to node, regenerating the spike only where Na+ channels cluster — up to 50x faster and far more energy-efficient than continuous conduction. Demyelination (multiple sclerosis, Guillain-Barre) slows or blocks this jumping, causing weakness and sensory loss.",
   "options": [
@@ -32615,6 +34089,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001475",
   "answer": 2,
   "explanation": "Raising extracellular K+ reduces the K+ gradient, so less K+ leaves and the resting potential becomes less negative (e.g., -90 to -70 mV). Mild depolarization first heightens excitability, but severe hyperkalemia inactivates Na+ channels and blocks conduction — causing the peaked T waves, widened QRS, and arrest seen in renal failure.",
   "options": [
@@ -32637,6 +34112,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001476",
   "answer": 1,
   "explanation": "Extracellular Ca2+ normally 'screens' fixed negative charges on the membrane, stabilizing Na+ channels. When Ca2+ falls, less depolarization opens Na+ channels, so nerves fire spontaneously — perioral tingling, carpopedal spasm, Chvostek and Trousseau signs of hypocalcemic tetany. This is why calcium gluconate is given IV in tetany.",
   "options": [
@@ -32659,6 +34135,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001477",
   "answer": 1,
   "explanation": "Lidocaine, bupivacaine, and procaine enter open/inactivated Na+ channels from inside and plug them, preventing the upstroke — so no action potential, no pain signal. They preferentially block small pain fibers and are use-dependent (bind better to rapidly firing channels). Toxicity causes seizures then cardiac depression.",
   "options": [
@@ -32681,6 +34158,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001478",
   "answer": 1,
   "explanation": "With slow depolarization, Na+ channels open but their inactivation gates close before threshold is reached, so the fiber never fires — it has 'accommodated.' Rapid depolarization outruns inactivation and triggers the spike. Accommodation explains why slowly growing compressions may be painless while sudden ones hurt.",
   "options": [
@@ -32703,6 +34181,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001479",
   "answer": 1,
   "explanation": "Slow voltage-gated K+ channels stay open briefly after the spike, driving the membrane below resting level (after-hyperpolarization). This contributes to the relative refractory period. In pacemaker cells, the subsequent decay of K+ conductance plus funny-current Na+ entry drives the next spontaneous depolarization.",
   "options": [
@@ -32725,6 +34204,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001480",
   "answer": 1,
   "explanation": "Velocity rises with axon diameter (lower internal resistance) and with myelination (saltatory jumping) — large myelinated A-alpha fibers conduct at ~120 m/s versus ~0.5 m/s for small unmyelinated C fibers. Temperature also matters: cooling slows conduction, which is why iced nerves go numb.",
   "options": [
@@ -32747,6 +34227,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001481",
   "answer": 1,
   "explanation": "In renal failure, retained K+ depolarizes cardiac membranes: first the T wave peaks (faster repolarization), then the QRS widens (slowed conduction), and finally asystole. Skeletal muscle weakness reflects the same inexcitability. Emergency treatment is calcium (membrane stabilization), insulin-glucose, and dialysis.",
   "options": [
@@ -32769,6 +34250,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001482",
   "answer": 1,
   "explanation": "At rest the Goldman-Hodgkin-Katz equation is dominated by the K+ term because resting K+ permeability dwarfs Na+ and Cl- permeabilities. During the spike, the Na+ term dominates. This permeability weighting is why the resting potential sits near -90 mV but the peak approaches +35 mV.",
   "options": [
@@ -32791,6 +34273,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001483",
   "answer": 1,
   "explanation": "A maintained suprathreshold current repeatedly re-depolarizes the membrane after each refractory period, producing a train of identical spikes — the basis of frequency coding. Stronger stimuli shorten the interspike interval (up to the refractory limit). When the stimulus ends, firing stops.",
   "options": [
@@ -32813,6 +34296,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001484",
   "answer": 1,
   "explanation": "The sarcomere — the segment between two successive Z discs — is the smallest contractile unit; shortening of all sarcomeres in series shortens the whole fiber. Within it, thick myosin and thin actin filaments slide past each other. A bands stay constant in length while I bands shorten during contraction.",
   "options": [
@@ -32835,6 +34319,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001485",
   "answer": 1,
   "explanation": "The dark A band spans the full length of the thick (myosin) filaments, including the central overlap zone where thin filaments interdigitate. Because thick filament length never changes, the A band stays constant during contraction — a classic exam fact. I bands (actin only) and H zones shrink as filaments slide.",
   "options": [
@@ -32857,6 +34342,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001486",
   "answer": 1,
   "explanation": "I bands flank the Z discs and hold only thin actin filaments, so they appear light. During contraction the thin filaments slide inward, narrowing the I bands (and the H zone), while the A band is unchanged. Measuring band changes under the microscope demonstrates the sliding-filament theory.",
   "options": [
@@ -32879,6 +34365,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001487",
   "answer": 1,
   "explanation": "Troponin C is the Ca2+ sensor: when cytosolic Ca2+ rises, it binds troponin C, which shifts tropomyosin away from actin's myosin-binding sites so cross-bridges can form. Troponin I inhibits actin-myosin interaction at rest, and troponin T anchors the complex to tropomyosin. This is the molecular switch of contraction.",
   "options": [
@@ -32901,6 +34388,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001488",
   "answer": 1,
   "explanation": "At rest, tropomyosin strands lie across the myosin-binding sites on actin, physically blocking attachment. Ca2+-troponin C interaction drags tropomyosin aside, exposing the sites. This steric blocking model explains why resting muscle is relaxed despite myosin heads being 'cocked' and ready.",
   "options": [
@@ -32923,6 +34411,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001489",
   "answer": 1,
   "explanation": "ATP has two jobs per cycle: its binding detaches the myosin head from actin after the power stroke, and its hydrolysis re-energizes (cocks) the head. Without ATP, heads lock onto actin in rigor. This is why muscle needs ATP even to relax — a paradox students must master.",
   "options": [
@@ -32945,6 +34434,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001490",
   "answer": 2,
   "explanation": "After death, ATP synthesis stops; existing ATP is consumed, so myosin heads cannot detach from actin and the muscles lock stiff. Rigor develops in hours and later resolves as proteases degrade the filaments. It is the in-vivo proof that ATP is required for cross-bridge detachment.",
   "options": [
@@ -32967,6 +34457,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001491",
   "answer": 1,
   "explanation": "The T-tubule action potential is sensed by DHP receptors (voltage sensors) that mechanically open ryanodine receptors in the adjacent SR terminal cisternae, flooding the cytosol with Ca2+. This is excitation-contraction coupling — converting the electrical signal into the Ca2+ signal that moves tropomyosin.",
   "options": [
@@ -32989,6 +34480,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001492",
   "answer": 1,
   "explanation": "The triad — one central T-tubule flanked by two terminal cisternae of the SR — places the voltage sensor within nanometers of the Ca2+ release channels at every sarcomere boundary. This architecture gives skeletal muscle its famously rapid, synchronous activation. Cardiac muscle has diads instead.",
   "options": [
@@ -33011,6 +34503,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001493",
   "answer": 1,
   "explanation": "In isometric contraction the muscle develops tension without shortening (e.g., pushing against a wall), so all cross-bridge energy appears as force. In isotonic contraction the load is constant and the muscle shortens. Most real movements mix both phases.",
   "options": [
@@ -33033,6 +34526,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001494",
   "answer": 1,
   "explanation": "At 2.0-2.2 um the thick and thin filaments overlap optimally, maximizing cross-bridge formation. Overstretching reduces overlap; excessive shortening lets thin filaments collide and crumple. The length-tension curve is the macroscopic result of this microscopic geometry and explains the Frank-Starling mechanism in the heart.",
   "options": [
@@ -33055,6 +34549,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001495",
   "answer": 1,
   "explanation": "One alpha motor neuron plus every fiber it supplies (from a handful in eye muscles to thousands in the gastrocnemius) is a motor unit — the smallest functional unit of neural control. Recruitment of more units gives multiple-fiber summation; faster firing gives frequency summation. Fine muscles have tiny motor units for precision.",
   "options": [
@@ -33077,6 +34572,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001496",
   "answer": 1,
   "explanation": "When stimuli arrive faster than the twitch can relax, twitches summate; at high frequency they fuse into smooth, maximal tetanus. This frequency summation lets the nervous system grade force finely. Unfused (incomplete) tetanus shows ripples; fused tetanus is smooth.",
   "options": [
@@ -33099,6 +34595,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001497",
   "answer": 1,
   "explanation": "Phosphocreatine donates its phosphate to ADP in one enzymatic step, restoring ATP within milliseconds — but the store lasts only ~10 seconds of maximal effort. Glycolysis then bridges minutes, and oxidative phosphorylation sustains prolonged activity. Creatine kinase is the enzyme, and its MB isoform marks cardiac injury.",
   "options": [
@@ -33121,6 +34618,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001498",
   "answer": 1,
   "explanation": "Type I (slow oxidative) fibers are red with myoglobin, rich in mitochondria, and built for endurance posture — they resist fatigue. Type II (fast glycolytic) fibers are pale, powerful, and fatigue quickly. Sprinters favor type II; marathoners type I. Training can shift fiber properties modestly.",
   "options": [
@@ -33143,6 +34641,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001499",
   "answer": 1,
   "explanation": "SERCA actively pumps cytosolic Ca2+ back into the SR, dropping Ca2+ below the troponin threshold so tropomyosin re-covers actin's binding sites — relaxation. The pump burns ATP continuously during and after contraction. Its failure would leave muscle locked in contracture.",
   "options": [
@@ -33165,6 +34664,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001500",
   "answer": 2,
   "explanation": "Malignant hyperthermia comes from mutant ryanodine receptors that dump excessive Ca2+ when triggered by volatile anesthetics or succinylcholine — runaway cross-bridge cycling generates heat, CO2, acidosis, and rigidity. Dantrolene, which blocks SR Ca2+ release, is lifesaving. Family screening prevents anesthesia catastrophes.",
   "options": [
@@ -33187,6 +34687,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001501",
   "answer": 1,
   "explanation": "The steps run: motor neuron AP -> ACh release -> end plate potential -> muscle AP -> T-tubule spread -> DHP/ryanodine Ca2+ release -> Ca2+-troponin C binding -> tropomyosin shift -> cross-bridge cycling -> shortening. Any exam answer missing Ca2+ or the T-tubule is incomplete.",
   "options": [
@@ -33209,6 +34710,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001502",
   "answer": 1,
   "explanation": "Treppe is the warm-up phenomenon: Ca2+ delivery and myosin phosphorylation improve over the first few twitches, so each contraction is slightly stronger. It reflects better EC coupling, not more motor units. Athletes warm up partly to exploit it.",
   "options": [
@@ -33231,6 +34733,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001503",
   "answer": 1,
   "explanation": "Motor neurons synthesize ACh from choline and acetyl-CoA (via choline acetyltransferase), store it in synaptic vesicles, and release it into the cleft. ACh then binds nicotinic receptors on the motor end plate. No other transmitter mediates normal voluntary skeletal muscle activation.",
   "options": [
@@ -33253,6 +34756,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001504",
   "answer": 1,
   "explanation": "Acetylcholinesterase, anchored in the synaptic basal lamina, hydrolyzes ACh within ~1 ms, ending the signal crisply so each nerve impulse gives one twitch. Anticholinesterases (neostigmine) prolong ACh action to treat myasthenia; organophosphates poison the same enzyme, causing cholinergic crisis.",
   "options": [
@@ -33275,6 +34779,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001505",
   "answer": 1,
   "explanation": "The arriving nerve action potential opens presynaptic voltage-gated Ca2+ channels; the Ca2+ microdomain triggers SNARE-mediated vesicle fusion. About 125 vesicles (quanta) release per impulse normally. Lambert-Eaton antibodies destroy these Ca2+ channels, crippling release.",
   "options": [
@@ -33297,6 +34802,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001506",
   "answer": 1,
   "explanation": "ACh opens nicotinic channels permeable to Na+ (in) and K+ (out); net Na+ entry depolarizes the end plate by ~50-75 mV (the EPP), which electrotonically triggers the muscle action potential in adjacent membrane. The EPP itself is graded, but it normally always reaches threshold — the safety factor.",
   "options": [
@@ -33319,6 +34825,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001507",
   "answer": 1,
   "explanation": "Each nerve impulse releases several times more ACh than needed, so the EPP overshoots threshold comfortably — transmission is highly reliable. Diseases (myasthenia) or drugs (curare) erode this margin until some impulses fail, producing fatigable weakness. The safety factor is why NMJ block must be profound before weakness appears.",
   "options": [
@@ -33341,6 +34848,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001508",
   "answer": 1,
   "explanation": "Curare competes with ACh for nicotinic receptors without opening them — a nondepolarizing (competitive) blocker causing flaccid paralysis, reversible by anticholinesterases. It was the original arrow poison. Modern analogues (pancuronium, vecuronium) are used for surgical muscle relaxation.",
   "options": [
@@ -33363,6 +34871,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001509",
   "answer": 1,
   "explanation": "Succinylcholine is two joined ACh molecules: it depolarizes the end plate persistently, firing the fiber once (fasciculation) then leaving it inexcitable (phase I block) because the membrane cannot repolarize. It also triggers malignant hyperthermia in susceptible patients. Unlike curare, anticholinesterases worsen its block.",
   "options": [
@@ -33385,6 +34894,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001510",
   "answer": 1,
   "explanation": "By inhibiting acetylcholinesterase, neostigmine lets each quantum of ACh linger and act repeatedly, boosting the EPP back above threshold in curare poisoning or myasthenia. Pyridostigmine is the longer-acting oral cousin used daily in myasthenia gravis. Atropine is added to block unwanted muscarinic effects.",
   "options": [
@@ -33407,6 +34917,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001511",
   "answer": 1,
   "explanation": "Botulinum toxin is a protease that cleaves SNARE proteins, so synaptic vesicles cannot fuse — no ACh release, flaccid paralysis (descending, with autonomic features). Minute cosmetic/therapeutic doses exploit this to relax dystonic or spastic muscles. It is the most potent known toxin.",
   "options": [
@@ -33429,6 +34940,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001512",
   "answer": 1,
   "explanation": "IgG autoantibodies destroy or block postsynaptic nicotinic receptors, shrinking the safety factor so repeated firing fails — hence fatigable ptosis, diplopia, dysarthria, and limb weakness worsening through the day. Thymoma is associated; thymectomy can help. Anticholinesterases and immunosuppression are mainstays of treatment.",
   "options": [
@@ -33451,6 +34963,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001513",
   "answer": 1,
   "explanation": "Edrophonium briefly inhibits AChE; the transient EPP boost visibly lifts the ptosis within a minute — a bedside diagnostic test. Longer-acting pyridostigmine is used for daily therapy. Care is needed because excess drug can precipitate cholinergic crisis, which mimics myasthenic crisis.",
   "options": [
@@ -33473,6 +34986,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001514",
   "answer": 1,
   "explanation": "Lambert-Eaton antibodies attack presynaptic P/Q Ca2+ channels, reducing quantal release; repeated stimulation builds residual Ca2+ and transiently improves strength — the opposite of myasthenia's fatigability. It is paraneoplastic, classically with small cell lung carcinoma, and also causes autonomic dryness.",
   "options": [
@@ -33495,6 +35009,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001515",
   "answer": 1,
   "explanation": "Even at rest, single vesicles fuse spontaneously, producing ~0.5 mV MEPPs too small to trigger spikes. Their frequency rises with presynaptic Ca2+. MEPPs proved quantal release theory (Katz) and are reduced in Lambert-Eaton and botulism, increased by hypercalcemia.",
   "options": [
@@ -33517,6 +35032,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001516",
   "answer": 1,
   "explanation": "The DHP receptor is an L-type Ca2+ channel homolog that barely conducts Ca2+ in skeletal muscle; its voltage-sensing S4 segments move with T-tubule depolarization and mechanically tug open the ryanodine receptor. Dihydropyridine drugs (nifedipine) block the cardiac/blood-vessel version, not this skeletal sensor function.",
   "options": [
@@ -33539,6 +35055,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001517",
   "answer": 1,
   "explanation": "Ryanodine receptors are the giant SR Ca2+ release channels, opened mechanically by DHP receptors in skeletal muscle (and by Ca2+-induced Ca2+ release in cardiac muscle). Mutations cause malignant hyperthermia and central core disease. Dantrolene treats hyperthermia by closing them.",
   "options": [
@@ -33561,6 +35078,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001518",
   "answer": 1,
   "explanation": "Drooping eyelids and double vision that fatigue as the day progresses reflect failing neuromuscular transmission in extraocular muscles. The Tensilon test, repetitive nerve stimulation (decremental response), and anti-AChR antibodies confirm myasthenia gravis. Ocular myasthenia may later generalize.",
   "options": [
@@ -33583,6 +35101,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001519",
   "answer": 1,
   "explanation": "Organophosphates irreversibly inhibit AChE, so ACh floods muscarinic (SLUDGE: salivation, lacrimation, urination, diarrhea, GI cramps, emesis; plus miosis, bronchospasm, bradycardia) and nicotinic synapses. Atropine blocks muscarinic effects; pralidoxime reactivates the enzyme if given early. This is the classic pesticide-poisoning emergency.",
   "options": [
@@ -33605,6 +35124,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001520",
   "answer": 1,
   "explanation": "The nicotinic ACh receptor is a nonselective cation channel: Na+ rushes in down its steep gradient while some K+ leaves, but the Na+ influx dominates, producing net inward (depolarizing) current. Two ACh molecules must bind to open the channel. This is the molecular basis of the EPP.",
   "options": [
@@ -33627,6 +35147,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001521",
   "answer": 1,
   "explanation": "The ~20-30 nm cleft is packed with acetylcholinesterase tethered to collagen, which destroys ACh in about a millisecond — essential for one-to-one nerve-muscle signaling. Without it, the end plate would stay depolarized and block (as in organophosphate poisoning). The narrow gap also speeds diffusion.",
   "options": [
@@ -33649,6 +35170,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001522",
   "answer": 1,
   "explanation": "At the NMJ, Ca2+ acts presynaptically to trigger vesicular ACh release; inside the muscle fiber, a separate Ca2+ flood from the SR binds troponin C to start contraction. Two Ca2+ signals, two compartments, one coordinated twitch. This dual role is why Ca2+ channel blockers and ryanodine defects have such distinct phenotypes.",
   "options": [
@@ -33671,6 +35193,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001523",
   "answer": 1,
   "explanation": "Single-unit (visceral) smooth muscle — gut, uterus, ureter, small vessels — is stitched together by gap junctions so an impulse spreads to the whole sheet, which contracts as one syncytium. This suits organs that must squeeze contents along. Multiunit muscle (iris, piloerector, large airways) instead has separately innervated fibers for fine control.",
   "options": [
@@ -33693,6 +35216,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001524",
   "answer": 1,
   "explanation": "In multiunit smooth muscle (ciliary muscle, iris, piloerector), each fiber has its own nerve ending and gap junctions are rare, so contraction is graded and localized — like skeletal motor units. This design serves precision tasks such as focusing the lens, unlike the mass squeezing of visceral muscle.",
   "options": [
@@ -33715,6 +35239,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001525",
   "answer": 1,
   "explanation": "Smooth muscle has no troponin; instead Ca2+ binds calmodulin, and the complex activates myosin light chain kinase (MLCK). MLCK phosphorylates the myosin regulatory light chain, permitting cross-bridge cycling. This calmodulin-MLCK axis is the smooth muscle equivalent of the troponin switch.",
   "options": [
@@ -33737,6 +35262,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001526",
   "answer": 1,
   "explanation": "MLCK transfers phosphate to the 20-kDa regulatory light chain of myosin, which swings the myosin head into its active conformation. Dephosphorylation by myosin phosphatase reverses it. Drugs that raise cGMP (nitrates) or cAMP ultimately reduce MLCK activity, relaxing vascular smooth muscle.",
   "options": [
@@ -33759,6 +35285,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001527",
   "answer": 1,
   "explanation": "In the latch state, dephosphorylated myosin heads remain attached to actin, cycling extremely slowly — tension is maintained for hours with minimal ATP use. This is how sphincters, the uterus, and vascular tone stay contracted economically. Skeletal muscle has no equivalent and would fatigue rapidly.",
   "options": [
@@ -33781,6 +35308,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001528",
   "answer": 1,
   "explanation": "GI smooth muscle membranes oscillate rhythmically (slow waves); when a wave's peak crosses threshold, Ca2+ spike potentials fire and the muscle contracts — so slow waves set the rhythm (e.g., 12/min duodenum, 3/min stomach) while spikes set the force. Hormones and nerves modulate both, tuning motility.",
   "options": [
@@ -33803,6 +35331,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001529",
   "answer": 1,
   "explanation": "When the bladder fills, its wall first tenses then yields — the contractile elements rearrange to the new length, so pressure falls back despite the larger volume (Laplace accommodation). This plasticity lets hollow organs store large volumes at low pressure. It reverses when the organ empties.",
   "options": [
@@ -33825,6 +35354,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001530",
   "answer": 1,
   "explanation": "Stretch opens mechanosensitive channels, depolarizing visceral smooth muscle and triggering contraction — the myogenic response. It underlies intestinal peristalsis after a bolus, ureteral peristalsis, and the Bayliss effect in arterioles. No nerves are required, though autonomic input modulates it.",
   "options": [
@@ -33847,6 +35377,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001531",
   "answer": 1,
   "explanation": "Dense bodies — alpha-actinin-rich plaques on the membrane and in the cytoplasm — anchor actin filaments, transmitting cross-bridge force to the cell surface, exactly as Z discs do in striated muscle. Between them, intermediate filaments (desmin/vimentin) form the cytoskeletal lattice.",
   "options": [
@@ -33869,6 +35400,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001532",
   "answer": 1,
   "explanation": "Caveolae are flask-shaped membrane invaginations (the smooth muscle substitute for T-tubules) that cluster signaling molecules and may shuttle extracellular Ca2+ inward. They also organize receptors and eNOS signaling in vascular smooth muscle. Their exact contractile role is still being defined.",
   "options": [
@@ -33891,6 +35423,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001533",
   "answer": 1,
   "explanation": "Unlike skeletal muscle, which relies almost entirely on SR Ca2+, smooth muscle draws on both SR release (IP3/ryanodine) and influx across the surface membrane through voltage-gated and receptor-operated Ca2+ channels. Ca2+ channel blockers (verapamil, diltiazem) exploit this dependence to relax vascular smooth muscle.",
   "options": [
@@ -33913,6 +35446,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001534",
   "answer": 1,
   "explanation": "Myosin phosphatase strips the phosphate from the regulatory light chain, inactivating the cross-bridge (except latched ones) — relaxation. Its activity is tuned by Rho-kinase and by cGMP/cAMP pathways, which is how nitrates and beta-agonists relax smooth muscle. The MLCK/phosphatase balance sets tone.",
   "options": [
@@ -33935,6 +35469,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001535",
   "answer": 1,
   "explanation": "Autonomic axons do not form discrete end plates on smooth muscle; instead, beaded varicosities along the axon release transmitter into the interstitium to bathe many fibers — diffuse, graded control suited to tone rather than twitches. One varicosity influences multiple cells via gap-junction spread.",
   "options": [
@@ -33957,6 +35492,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001536",
   "answer": 1,
   "explanation": "Bronchial smooth muscle carries inhibitory beta-2 receptors: sympathetic (or salbutamol) stimulation raises cAMP, which inhibits MLCK and relaxes the airways — the basis of bronchodilator therapy in asthma. The same transmitter constricts skin vessels via alpha-1 receptors, showing receptor — not transmitter — dictates the response.",
   "options": [
@@ -33979,6 +35515,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001537",
   "answer": 1,
   "explanation": "Smooth muscle myosin ATPase cycles far slower than skeletal, and the latch mechanism sustains force almost for free — ideal for sphincters, posture of hollow organs, and vascular tone. A skeletal muscle holding the same tension would exhaust its ATP and fatigue within minutes.",
   "options": [
@@ -34001,6 +35538,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001538",
   "answer": 1,
   "explanation": "Gap junctions are low-resistance channels (connexins) letting ions and small molecules flow cell to cell, so depolarization spreads through the whole visceral sheet — electrical syncytium behavior. Block them and coordinated peristalsis or uterine labor contractions fragment into chaos.",
   "options": [
@@ -34023,6 +35561,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001539",
   "answer": 1,
   "explanation": "Nitric oxide from endothelium diffuses into vascular smooth muscle, activating guanylate cyclase; cGMP activates PKG, which boosts myosin phosphatase and lowers cytosolic Ca2+ — profound relaxation and vasodilation. Nitroglycerin donates NO to relieve angina by this pathway; sildenafil amplifies it by blocking cGMP breakdown.",
   "options": [
@@ -34045,6 +35584,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001540",
   "answer": 1,
   "explanation": "Oxytocin raises uterine smooth muscle Ca2+ (via IP3 and influx) and, near term, upregulates gap junctions and oxytocin receptors — converting the uterus into an effective single unit for coordinated labor. Synthetic oxytocin (Pitocin) induces or augments labor by the same mechanism.",
   "options": [
@@ -34067,6 +35607,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001541",
   "answer": 1,
   "explanation": "Smooth muscle myosin hydrolyzes ATP an order of magnitude more slowly than skeletal myosin, and latch bridges hold tension without cycling — so a contracted sphincter sips energy. This economy is why vascular tone and gut motility can run all day, every day, without fatigue.",
   "options": [
@@ -34089,6 +35630,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001542",
   "answer": 1,
   "explanation": "Because each fiber in multiunit muscle receives its own axon terminal, the CNS can recruit precise numbers of fibers — like skeletal motor units — giving graded, localized responses (pupil diameter, lens focus, piloerection). Single-unit muscle instead fires en masse through gap junctions.",
   "options": [
@@ -34111,6 +35653,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001543",
   "answer": 4,
   "explanation": "The plateau (phase 2) of the cardiac action potential results from slow, prolonged Ca2+ entry through L-type (slow) calcium channels, which counterbalances K+ efflux. This extends the action potential to 0.2-0.3 seconds (vs 1-5 ms in skeletal muscle) and makes the refractory period nearly as long as the contraction, preventing tetanization.",
   "options": [
@@ -34133,6 +35676,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001544",
   "answer": 0,
   "explanation": "Digoxin inhibits the Na+/K+ ATPase, so intracellular Na+ rises. This reduces Ca2+ extrusion by the Na+/Ca2+ exchanger (which uses the Na+ gradient), raising cytosolic Ca2+ available to troponin C. More Ca2+ means stronger actin-myosin interaction — a positive inotropic effect, the basis of digitalis therapy in heart failure.",
   "options": [
@@ -34155,6 +35699,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001545",
   "answer": 2,
   "explanation": "Intercalated discs with gap junctions let each chamber mass behave as one syncytium, but the fibrous skeleton of the heart blocks direct electrical spread between atria and ventricles. The AV node is the only conducting bridge, imposing the delay that lets atria finish emptying before ventricles contract.",
   "options": [
@@ -34177,6 +35722,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001546",
   "answer": 0,
   "explanation": "When ventricular pressure exceeds atrial pressure at the start of systole, the AV valves snap shut, and the sudden deceleration of blood plus valve vibration produces S1. It marks the beginning of isovolumetric contraction. S2, by contrast, is semilunar valve closure at the end of systole.",
   "options": [
@@ -34199,6 +35745,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001547",
   "answer": 2,
   "explanation": "In isovolumetric contraction, ventricular pressure is rising but has not yet exceeded arterial pressure (semilunar closed) while already exceeding atrial pressure (AV closed) — so volume is constant. The mirror image occurs in isovolumetric relaxation. These are the only phases with no valve open and no change in ventricular volume.",
   "options": [
@@ -34221,6 +35768,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001548",
   "answer": 3,
   "explanation": "Stroke volume = EDV − ESV = 120 − 50 = 70 mL. Ejection fraction = SV/EDV = 70/120 ≈ 58%. A normal resting EF is roughly 55-70%; a falling EF is a hallmark of systolic heart failure.",
   "options": [
@@ -34243,6 +35791,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001549",
   "answer": 0,
   "explanation": "Blood loss lowers venous return and therefore end-diastolic volume (preload). By the Frank-Starling law, less diastolic stretch means less forceful systolic contraction, so stroke volume falls. This is heterometric regulation — output matched to input via fiber length, independent of nerves.",
   "options": [
@@ -34265,6 +35814,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001550",
   "answer": 0,
   "explanation": "During isovolumetric contraction, LV pressure climbs steeply; the moment it exceeds the diastolic pressure in the aorta (≈80 mmHg), the aortic valve is forced open and rapid ejection begins. Valve opening is purely pressure-driven — no muscle controls the leaflets.",
   "options": [
@@ -34287,6 +35837,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001551",
   "answer": 0,
   "explanation": "When the AV valves open, blood that accumulated in the atria during systole rushes into the relaxed ventricles — the rapid filling phase accounts for most of diastolic filling. Atrial systole (the atrial kick) tops up only the final 20-30%, which is why its loss in atrial fibrillation is tolerated by normal hearts but dangerous in stiff ventricles.",
   "options": [
@@ -34309,6 +35860,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001552",
   "answer": 2,
   "explanation": "Depolarization travels down T-tubules and opens L-type Ca2+ channels; the small entering Ca2+ binds ryanodine receptors on the sarcoplasmic reticulum, triggering a much larger Ca2+ release (Ca2+-induced Ca2+ release). This released Ca2+ binds troponin C and initiates contraction. The extensive T-tubule system is essential because cardiac cells are large.",
   "options": [
@@ -34331,6 +35883,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001553",
   "answer": 1,
   "explanation": "The long plateau keeps the ventricular fiber refractory for 0.25-0.30 s — essentially the whole contraction time. A second stimulus therefore cannot summate with the first, so sustained tetanic contraction (which would stop the heart as a pump) is impossible. This is a vital protective design of cardiac muscle.",
   "options": [
@@ -34353,6 +35906,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001554",
   "answer": 3,
   "explanation": "Cardiac muscle is an aerobic, fatigue-resistant tissue that derives most of its ATP from oxidation of fatty acids (with lactate and glucose as secondary fuels). This differs from the brain's glucose dependence and explains why the heart extracts ~70% of delivered oxygen even at rest — it has little anaerobic reserve.",
   "options": [
@@ -34375,6 +35929,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001555",
   "answer": 0,
   "explanation": "Atrial systole normally tops up ventricular filling by 20-30%. In a stiff, hypertrophied ventricle that fills poorly during passive diastole, this atrial contribution becomes critical — losing it in AF can drop cardiac output sharply and precipitate heart failure, whereas compliant ventricles tolerate the loss.",
   "options": [
@@ -34397,6 +35952,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001556",
   "answer": 0,
   "explanation": "During systole, contracting left ventricular muscle squeezes its own intramyocardial coronary vessels nearly shut, so little flow occurs despite high aortic pressure. In diastole the muscle relaxes, vessels reopen, and stored aortic elastic energy drives flow — which is why tachycardia (shortened diastole) threatens coronary perfusion.",
   "options": [
@@ -34419,6 +35975,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001557",
   "answer": 4,
   "explanation": "In aortic regurgitation the ventricle ejects a big stroke volume (raising systolic pressure), but during diastole blood leaks back through the incompetent valve, so aortic diastolic pressure collapses. High systolic minus low diastolic gives the characteristic wide (bounding) pulse pressure, e.g., 160/60.",
   "options": [
@@ -34441,6 +35998,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001558",
   "answer": 4,
   "explanation": "Because no blood leaves the ventricle during isovolumetric contraction, how fast pressure rises reflects purely how vigorously the muscle is contracting — independent of load. A higher dP/dt max means greater contractility (homeometric regulation), as seen with sympathetic stimulation or positive inotropes.",
   "options": [
@@ -34463,6 +36021,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001559",
   "answer": 4,
   "explanation": "A narrowed mitral orifice restricts diastolic flow from left atrium to ventricle, so end-diastolic volume cannot rise to meet demand. By the Frank-Starling mechanism, the reduced preload yields a reduced stroke volume — the ventricle simply cannot be filled, however hard it tries to pump.",
   "options": [
@@ -34485,6 +36044,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001560",
   "answer": 4,
   "explanation": "After the semilunar valves close, the relaxing ventricle's pressure plummets with all valves shut. The moment ventricular pressure drops just below atrial pressure, the AV valves are pushed open and rapid filling begins — ending isovolumetric relaxation. Valve motion is entirely driven by these pressure gradients.",
   "options": [
@@ -34507,6 +36067,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001561",
   "answer": 0,
   "explanation": "Sympathetic (beta-1) activation raises heart rate, contractility, conduction velocity, and venous return — but it SHORTENS, not prolongs, the action potential and systole. This shortening is essential: at high heart rates diastole must be preserved for filling, so systole is abbreviated, not extended.",
   "options": [
@@ -34529,6 +36090,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001562",
   "answer": 1,
   "explanation": "The stenotic aortic valve throttles ejection, so stroke volume — and hence the systolic pressure surge — falls, while diastolic pressure is maintained. A small stroke volume into the arteries gives a narrow pulse pressure (e.g., 100/80), the opposite of the wide pulse of aortic regurgitation.",
   "options": [
@@ -34551,6 +36113,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001563",
   "answer": 3,
   "explanation": "The SA node discharges spontaneously at 70-80/min — faster than the AV node (40-60) or Purkinje fibers (15-40). Because the fastest pacemaker drives the whole heart and suppresses slower ones (overdrive suppression), the SA node normally commands the rhythm. Disease of the SA node lets slower latent pacemakers emerge.",
   "options": [
@@ -34573,6 +36136,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001564",
   "answer": 4,
   "explanation": "Between beats, the SA node membrane slowly drifts upward (the prepotential) because hyperpolarization activates If, an inward current carried by both Na+ and K+. When threshold is reached, L-type Ca2+ channels fire the action potential. Sympathetic stimulation steepens this drift (faster rate); vagal stimulation flattens it.",
   "options": [
@@ -34595,6 +36159,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001565",
   "answer": 1,
   "explanation": "The impulse is delayed about 0.13 s in the AV node and penetrating bundle — slow conduction through small fibers with few gap junctions. This pause lets atrial systole finish emptying blood into the ventricles before they contract; without it, atrial and ventricular systole would overlap and filling would suffer.",
   "options": [
@@ -34617,6 +36182,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001566",
   "answer": 0,
   "explanation": "AV nodal fibers are tiny with relatively few gap junctions, so the impulse creeps at ~0.05 m/s (versus 1.5-4 m/s in Purkinje fibers). This intrinsic slowness — not fibrosis or nerve tone — creates the physiologic delay essential for sequential chamber contraction.",
   "options": [
@@ -34639,6 +36205,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001567",
   "answer": 1,
   "explanation": "Intrinsic automaticity rates are: SA node 70-80, AV node 40-60, Purkinje 15-40 per minute. If higher pacemakers fail, the ventricles fall back on the slow Purkinje rhythm — enough to sustain life briefly but with very low output, which is why complete heart block needs pacing.",
   "options": [
@@ -34661,6 +36228,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001568",
   "answer": 4,
   "explanation": "Vagal fibers release acetylcholine onto SA nodal muscarinic receptors, flattening the prepotential and slowing the rate; they also slow AV nodal conduction markedly (even causing transient AV block). This is why vagal maneuvers can terminate AV-nodal-dependent supraventricular tachycardias.",
   "options": [
@@ -34683,6 +36251,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001569",
   "answer": 1,
   "explanation": "In complete heart block the ventricles depend on a slow escape rhythm. Before the escape pacemaker captures, there may be several seconds of total asystole — cerebral perfusion stops and the patient faints (Stokes-Adams attack). Recovery follows when the escape rhythm resumes.",
   "options": [
@@ -34705,6 +36274,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001570",
   "answer": 3,
   "explanation": "Norepinephrine acting on beta-1 receptors raises cAMP in AV nodal cells, increasing Ca2+ influx and conduction velocity — so the impulse traverses the node faster and the PR interval shortens. This is the mirror image of vagal slowing and explains PR shortening during exercise.",
   "options": [
@@ -34727,6 +36297,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001571",
   "answer": 0,
   "explanation": "Resting heart rate reflects a tug-of-war between sympathetic drive and vagal (muscarinic) slowing. Atropine blocks the muscarinic receptors, removing vagal restraint, so the SA node's intrinsic faster rate is unmasked and heart rate rises. It does not stimulate beta receptors.",
   "options": [
@@ -34749,6 +36320,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001572",
   "answer": 0,
   "explanation": "Purkinje fibers are large with dense gap junctions, conducting at 1.5-4.0 m/s — the fastest in the heart. They distribute the impulse instantly across the endocardial surface so the ventricles contract from apex toward base as a coordinated unit; without them, slow muscle-to-muscle spread would desynchronize contraction.",
   "options": [
@@ -34771,6 +36343,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001573",
   "answer": 4,
   "explanation": "The SA node action potential has no sharp Na+ upstroke and no plateau: slow diastolic depolarization leads directly into a Ca2+-mediated (L-type) upstroke followed by K+ repolarization. This Ca2+-dependent shape is also why nodal tissue is sensitive to calcium-channel blockers like verapamil.",
   "options": [
@@ -34793,6 +36366,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001574",
   "answer": 4,
   "explanation": "In atrial fibrillation hundreds of atrial impulses bombard the AV node each minute. Beta-blockers slow AV nodal conduction so fewer impulses penetrate to the ventricles, converting a dangerously rapid irregular response into a controlled one. They do not restore sinus rhythm — that needs cardioversion or antiarrhythmics.",
   "options": [
@@ -34815,6 +36389,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001575",
   "answer": 2,
   "explanation": "Normally the SA node dominates, but any other automatic focus — AV node, Purkinje fibers, or irritable atrial/ventricular tissue — that fires faster than the SA node becomes an ectopic pacemaker and hijacks the rhythm. Ectopic beats and escape rhythms both arise this way.",
   "options": [
@@ -34837,6 +36412,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001576",
   "answer": 0,
   "explanation": "Vagal fibers densely innervate the SA and AV nodes but send only sparse branches to ventricular muscle. Hence parasympathetic stimulation powerfully slows rate and AV conduction yet barely changes ventricular contractile force — whereas sympathetic fibers richly supply the ventricles and strongly boost contractility.",
   "options": [
@@ -34859,6 +36435,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001577",
   "answer": 3,
   "explanation": "A faster pacemaker repeatedly depolarizes slower automatic cells before they reach threshold on their own, keeping them suppressed. If the SA node slows or fails, this overdrive suppression lifts and the next-fastest focus (AV node, then Purkinje) escapes to drive the heart at its own intrinsic rate.",
   "options": [
@@ -34881,6 +36458,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001578",
   "answer": 1,
   "explanation": "The impulse must reach both atria nearly simultaneously for coordinated contraction. The Bachmann bundle is a specialized interatrial band conducting rapidly from the right atrium (where the SA node sits) to the left atrium. Block here produces a broad, notched P wave.",
   "options": [
@@ -34903,6 +36481,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001579",
   "answer": 0,
   "explanation": "Exercise raises sympathetic drive, which accelerates AV nodal conduction and shortens the PR interval — the electrical equivalent of abbreviating the AV delay when cycle length falls. A lengthening PR during exercise would suggest AV nodal disease, not physiology.",
   "options": [
@@ -34925,6 +36504,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001580",
   "answer": 4,
   "explanation": "Every P wave is followed by a QRS with a normal PR interval, so AV conduction is intact — the atria are simply being driven slowly. This is sinus bradycardia (common with high vagal tone, hypothyroidism, or beta-blockers), not block. In heart block, P waves would fail to conduct or dissociate from QRS complexes.",
   "options": [
@@ -34947,6 +36527,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001581",
   "answer": 2,
   "explanation": "Sympathetic activation raises SA node rate, speeds AV conduction (shortening the AV delay), strengthens contraction, and even hastens relaxation (positive lusitropy) to preserve diastolic filling time. Lengthening the AV delay would be a parasympathetic (vagal) effect, not sympathetic.",
   "options": [
@@ -34969,6 +36550,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001582",
   "answer": 2,
   "explanation": "The P wave is the summed surface voltage of atrial depolarization spreading from the SA node across both atria. It precedes atrial contraction. Ventricular depolarization gives the QRS, ventricular repolarization the T wave; atrial repolarization is hidden inside the QRS.",
   "options": [
@@ -34991,6 +36573,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001583",
   "answer": 0,
   "explanation": "The PR interval spans atrial depolarization plus the time the impulse spends creeping through the AV node and His bundle. Its normal 0.12-0.20 s duration therefore mainly reflects the AV nodal delay; prolongation beyond 0.20 s defines first-degree AV block.",
   "options": [
@@ -35013,6 +36596,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001584",
   "answer": 4,
   "explanation": "Epicardial muscle has a shorter action potential than endocardial muscle, so despite depolarizing last, the epicardium repolarizes FIRST. The repolarization wave thus travels from epicardium to endocardium — away from a chest electrode — yet records upright because repolarization moving away from the positive electrode gives a positive deflection. This reversal is why T is normally upright.",
   "options": [
@@ -35035,6 +36619,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001585",
   "answer": 1,
   "explanation": "Einthoven's law follows from the triangle geometry: at any instant, the voltage in lead II equals the sum of leads I and III. It is a useful check — if the three limb-lead voltages don't satisfy this relation, an electrode is misplaced or the tracing is mislabeled.",
   "options": [
@@ -35057,6 +36642,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001586",
   "answer": 3,
   "explanation": "Lead II is the classic rhythm strip lead: negative electrode on the right arm, positive on the left leg, so its axis runs parallel to the heart's normal electrical axis (down and left). P waves and QRS complexes are therefore usually upright and prominent in lead II.",
   "options": [
@@ -35079,6 +36665,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001587",
   "answer": 2,
   "explanation": "Atrial repolarization does occur and would inscribe a Ta wave, but it falls during the much larger QRS complex generated by ventricular depolarization at the same time. The tiny atrial signal is completely buried — a reminder that the ECG shows only net surface voltages, not every event.",
   "options": [
@@ -35101,6 +36688,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001588",
   "answer": 4,
   "explanation": "Rapid Purkinje distribution depolarizes both ventricles in 0.06-0.10 s, so the QRS is narrow. A QRS of 0.12 s or more means the impulse is spreading slowly muscle-to-muscle (as in bundle branch block or a ventricular ectopic focus) instead of via the fast conduction system.",
   "options": [
@@ -35123,6 +36711,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001589",
   "answer": 4,
   "explanation": "The QT interval spans the QRS (depolarization) plus the ST segment and T wave (repolarization) — the total time the ventricles are electrically active, i.e., electrical systole. Prolongation (drugs, hypokalemia, congenital) predisposes to torsades de pointes.",
   "options": [
@@ -35145,6 +36734,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001590",
   "answer": 2,
   "explanation": "During the ST segment the entire ventricular mass is depolarized (the plateau phase of the action potentials), so no voltage differences exist between regions and the trace is flat at baseline. ST elevation or depression therefore signals abnormal currents — injury or ischemia — during this normally silent interval.",
   "options": [
@@ -35167,6 +36757,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001591",
   "answer": 1,
   "explanation": "Standard calibration runs paper at 25 mm/s, so 1 mm (one small square) = 0.04 s, and 1 mV deflects 10 mm (two large squares). These constants let you measure intervals (e.g., PR 3-5 small squares) and voltages directly from the grid.",
   "options": [
@@ -35189,6 +36780,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001592",
   "answer": 3,
   "explanation": "The average QRS vector points down and left at about +59°, with a normal range of −30° to +100°. Beyond −30° is left axis deviation (e.g., LVH); beyond +100° is right axis deviation (e.g., RVH). Axis is read from the net QRS deflections in leads I and aVF.",
   "options": [
@@ -35211,6 +36803,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001593",
   "answer": 0,
   "explanation": "This is the fundamental rule of electrocardiography: a wave of depolarization approaching the positive electrode inscribes an upward deflection; moving away gives a downward one. Repolarization follows the opposite convention, which is why the T wave can be upright even though repolarization spreads away from chest leads.",
   "options": [
@@ -35233,6 +36826,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001594",
   "answer": 4,
   "explanation": "V1 sits in the 4th intercostal space at the right sternal edge, overlying the right ventricle and septum — hence its normal rS pattern and why right-sided events (RBBB, RVH, anterior MI) show best in V1-V2. V2 mirrors it on the left sternal border.",
   "options": [
@@ -35255,6 +36849,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001595",
   "answer": 2,
   "explanation": "aVR's positive electrode is on the right shoulder, so it views the heart from above-right — looking into the ventricular cavities rather than along the depolarization path. Normal P, QRS, and T are therefore negative in aVR; a positive QRS in aVR suggests dextrocardia or lead reversal.",
   "options": [
@@ -35277,6 +36872,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001596",
   "answer": 4,
   "explanation": "The J point is where the QRS complex ends and the ST segment begins — the exact junction of depolarization and repolarization. ST elevation or depression is measured relative to the baseline at (or just after) this point, making it the landmark for diagnosing injury currents.",
   "options": [
@@ -35299,6 +36895,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001597",
   "answer": 4,
   "explanation": "Between the P wave and QRS, the impulse is traversing the AV node — a slow, small-scale event generating no detectable surface voltage, so the trace stays flat at baseline. (In pericarditis this segment can depress, a useful diagnostic clue.)",
   "options": [
@@ -35321,6 +36918,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001598",
   "answer": 1,
   "explanation": "Bipolar leads (I, II, III) record the potential difference between two exploring limb electrodes, with neither being a true zero. Unipolar leads (aVR, aVL, aVF, V1-V6) compare one exploring electrode against a constructed zero reference (Wilson central terminal).",
   "options": [
@@ -35343,6 +36941,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001599",
   "answer": 1,
   "explanation": "No P waves with a rapid, regular, wide bizarre QRS points to a ventricular origin — the impulse starts in ventricular muscle and spreads slowly cell-to-cell. A supraventricular rhythm with aberrant conduction would usually still show preceding atrial activity; ventricular tachycardia must be assumed until proven otherwise.",
   "options": [
@@ -35365,6 +36964,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001600",
   "answer": 4,
   "explanation": "The septum depolarizes first, from the left bundle side toward the right — i.e., left-to-right, away from left-sided leads. This inscribes a small normal septal q in I, aVL, V5-V6. Such q waves are narrow (<0.04 s) and small, unlike the broad deep Q of infarction.",
   "options": [
@@ -35387,6 +36987,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001601",
   "answer": 0,
   "explanation": "The mean QRS vector follows the bulk of ventricular mass. A hypertrophied left ventricle generates a larger leftward electrical force, dragging the axis beyond −30° (left axis deviation). Right ventricular hypertrophy does the mirror image, pushing the axis beyond +100°.",
   "options": [
@@ -35409,6 +37010,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001602",
   "answer": 2,
   "explanation": "Injured myocardium cannot fully repolarize, so it stays relatively negative (depolarized) during electrical diastole while healthy tissue returns to a negative resting state — actually the injured zone is LESS negative, creating a voltage gradient. This injury current shifts the ST segment: elevation in leads facing the injury, depression in opposite leads.",
   "options": [
@@ -35431,6 +37033,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001603",
   "answer": 0,
   "explanation": "When infarction spans the full wall thickness, the injury current flows outward toward the overlying electrodes during systole, elevating the ST segment in those leads. This is the ECG signature of STEMI and the trigger for urgent reperfusion. Subendocardial (non-transmural) ischemia instead gives ST depression.",
   "options": [
@@ -35453,6 +37056,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001604",
   "answer": 4,
   "explanation": "Dead myocardium cannot depolarize, so the electrode over an old infarct records the receding wave from the opposite wall as a deep negative deflection. A Q wider than one small square (0.04 s) or deeper than a quarter of the R wave marks pathologic necrosis, distinguishing it from tiny normal septal q waves.",
   "options": [
@@ -35475,6 +37079,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001605",
   "answer": 1,
   "explanation": "The LAD supplies the anterior wall and anterior two-thirds of the septum — the largest myocardial territory, reflected in leads V1-V4. Its occlusion causes anterior MI, the most dangerous because of the large muscle mass at risk and the high incidence of pump failure and malignant arrhythmias.",
   "options": [
@@ -35497,6 +37102,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001606",
   "answer": 2,
   "explanation": "The right coronary artery supplies the inferior wall in most people, seen in leads II, III, and aVF. Because the RCA also feeds the SA and AV nodes, inferior MI may complicate with sinus bradycardia or AV block — a useful bedside clue to the culprit artery.",
   "options": [
@@ -35519,6 +37125,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001607",
   "answer": 2,
   "explanation": "With the right bundle blocked, the left ventricle depolarizes normally via Purkinje fibers while the right ventricle is activated late by slow muscle-to-muscle spread — producing a wide QRS with the classic rsR' (rabbit ears) in V1 overlying the right ventricle and a broad S in V6.",
   "options": [
@@ -35541,6 +37148,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001608",
   "answer": 2,
   "explanation": "Normally Purkinje fibers flash-depolarize each ventricle in ~0.08 s. When a bundle is blocked, the affected ventricle can only be reached by impulse creeping from cell to cell through ordinary muscle — far slower — so total ventricular depolarization time (QRS width) exceeds 0.12 s.",
   "options": [
@@ -35563,6 +37171,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001609",
   "answer": 1,
   "explanation": "ST elevation in V1-V4 localizes the injury to the anterior wall and septum — the LAD territory. This is a STEMI equivalent demanding immediate reperfusion (primary PCI or thrombolysis), because every minute of delay enlarges the infarct.",
   "options": [
@@ -35585,6 +37194,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001610",
   "answer": 4,
   "explanation": "When only the inner (subendocardial) layer is ischemic, the injury vector points away from the overlying epicardial electrode, depressing the ST segment rather than elevating it. This pattern defines NSTEMI/unstable angina — still an acute coronary syndrome, managed without emergent PCI unless high-risk features exist.",
   "options": [
@@ -35607,6 +37217,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001611",
   "answer": 4,
   "explanation": "With the left bundle blocked, the septum depolarizes right-to-left (reversing normal), and the massive left ventricle is activated late and slowly — giving a very wide QRS with a broad, notched monophasic R in lateral leads (V5-V6) and loss of the normal septal q. LBBB often masks MI changes.",
   "options": [
@@ -35629,6 +37240,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001612",
   "answer": 3,
   "explanation": "Extra right ventricular mass pulls the mean vector rightward past +100°, and the dominant rightward forces inscribe a tall R wave in V1 (normally rS). Causes include chronic lung disease, pulmonary stenosis, and pulmonary hypertension — all raising right-sided pressures.",
   "options": [
@@ -35651,6 +37263,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001613",
   "answer": 4,
   "explanation": "Fluid around the heart short-circuits and dampens the electrical signals reaching the skin electrodes, shrinking all complexes. Low voltage is also seen in hypothyroidism, obesity, and COPD hyperinflation — all effectively increasing the distance or insulation between heart and electrodes.",
   "options": [
@@ -35673,6 +37286,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001614",
   "answer": 3,
   "explanation": "Within minutes of coronary occlusion, the ischemic zone's potassium handling fails and the T wave becomes tall and peaked (hyperacute T) — the earliest ECG sign, preceding ST elevation. Recognizing it allows reperfusion before transmural necrosis completes.",
   "options": [
@@ -35695,6 +37309,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001615",
   "answer": 3,
   "explanation": "The circumflex artery wraps around to supply the lateral wall, reflected in leads I, aVL, V5-V6. Lateral MI may be electrically subtle (no dramatic anterior ST elevation) but still threatens significant muscle and the mitral apparatus.",
   "options": [
@@ -35717,6 +37332,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001616",
   "answer": 4,
   "explanation": "Lead I points left (0°); negativity there with positivity in aVF (+90°) places the vector in the lower-right quadrant (+90° to +180°) — right axis deviation. Think RVH, right bundle branch block, or lateral MI shifting forces rightward.",
   "options": [
@@ -35739,6 +37355,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001617",
   "answer": 3,
   "explanation": "Inverted T waves reflect abnormal repolarization of ischemic but viable myocardium. Deep symmetric T-wave inversion (e.g., Wellens pattern in V2-V3) warns of critical LAD disease and impending anterior MI even after pain resolves — a do-not-miss send-up favorite.",
   "options": [
@@ -35761,6 +37378,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001618",
   "answer": 1,
   "explanation": "The injury potential is a diastolic phenomenon: during the TQ interval (electrical diastole), partially depolarized injured tissue sits at a less negative voltage than healthy resting tissue, so current flows between them. This baseline shift is what we read as ST deviation on the surface ECG.",
   "options": [
@@ -35783,6 +37401,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001619",
   "answer": 3,
   "explanation": "Chronic pressure overload thickens the left ventricle, increasing leftward voltage (tall R in V5-V6, deep S in V1) and dragging the axis left beyond −30°. This ECG pattern in a hypertensive patient is LVH until proven otherwise and predicts heart failure risk.",
   "options": [
@@ -35805,6 +37424,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001620",
   "answer": 2,
   "explanation": "Prinzmetal angina is transient coronary vasospasm, not plaque rupture. During the spasm the myocardium suffers transmural ischemia (ST elevation, as in STEMI), but when the spasm relaxes the ECG normalizes — distinguishing it from fixed occlusion, though it still risks arrhythmia and MI.",
   "options": [
@@ -35827,6 +37447,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001621",
   "answer": 4,
   "explanation": "First-degree block is simply a slow AV node: every atrial impulse still reaches the ventricles, but transit exceeds 0.20 s. It is usually benign (athletes, beta-blockers, vagal tone) and needs no treatment — but it warns that the node is diseased and higher blocks may follow.",
   "options": [
@@ -35849,6 +37470,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001622",
   "answer": 1,
   "explanation": "In Wenckebach, each successive impulse finds the AV node more refractory, so the PR stretches until one impulse fails entirely (dropped QRS), then the cycle resets. Because the block is within the AV node itself, it is usually benign and often vagally mediated — unlike the infranodal Mobitz II.",
   "options": [
@@ -35871,6 +37493,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001623",
   "answer": 1,
   "explanation": "Mobitz II block sits below the AV node in the His-Purkinje system, where escape rhythms are slow and unreliable. It can abruptly degenerate into complete heart block with asystole, so unlike Mobitz I it is an indication for a permanent pacemaker even if the patient feels well.",
   "options": [
@@ -35893,6 +37516,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001624",
   "answer": 1,
   "explanation": "No atrial impulse crosses the blocked AV node, so atria (driven by the SA node, ~70-90/min) and ventricles (driven by a slow escape focus, 15-40/min) beat independently — P waves march through the tracing unrelated to QRS complexes. The slow ventricular rate causes fatigue, syncope, and Stokes-Adams attacks.",
   "options": [
@@ -35915,6 +37539,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001625",
   "answer": 0,
   "explanation": "P waves at 90/min marching straight through QRS complexes at 35/min with no fixed relationship is textbook AV dissociation of complete heart block. The ventricles are on a slow escape rhythm, explaining the syncope — this patient needs a permanent pacemaker urgently.",
   "options": [
@@ -35937,6 +37562,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001626",
   "answer": 4,
   "explanation": "Flutter is a single large re-entrant circuit sweeping the atria at 250-350/min, inscribing continuous sawtooth waves with no flat baseline. The AV node cannot conduct that fast, so typically every second impulse gets through (2:1 conduction, ventricular rate ~150) — a regular tachycardia that is often mistaken for SVT.",
   "options": [
@@ -35959,6 +37585,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001627",
   "answer": 2,
   "explanation": "In AF, multiple chaotic wavelets (400-650/min) replace organized atrial contraction — no P waves, just a wavy fibrillatory baseline, and the AV node is bombarded irregularly, giving the classic irregularly irregular pulse. Loss of atrial kick plus stasis predisposes to thromboembolism, especially stroke.",
   "options": [
@@ -35981,6 +37608,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001628",
   "answer": 3,
   "explanation": "The danger of AF with rapid conduction is the fast ventricular rate impairing diastolic filling. Beta-blockers (or calcium-channel blockers, digoxin) slow AV nodal transmission so fewer impulses reach the ventricles — rate control. Rhythm control (cardioversion, ablation) is a separate strategy.",
   "options": [
@@ -36003,6 +37631,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001629",
   "answer": 3,
   "explanation": "An accessory bundle (bundle of Kent) bypasses the slow AV node, pre-exciting the ventricles: the impulse arrives early (short PR) and starts ventricular depolarization sluggishly through muscle (delta wave) before the normal Purkinje wavefront takes over. This sets up re-entrant tachycardias.",
   "options": [
@@ -36025,6 +37654,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001630",
   "answer": 3,
   "explanation": "The accessory pathway has a short refractory period and can conduct atrial impulses at 250-300/min straight to the ventricles, degenerating into ventricular fibrillation. That is why AV-nodal blockers alone are dangerous in pre-excited AF — definitive treatment is ablation of the pathway.",
   "options": [
@@ -36047,6 +37677,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001631",
   "answer": 2,
   "explanation": "In VF, countless re-entrant wavelets make ventricular fibers contract chaotically and independently — the ventricle quivers instead of pumping, so cardiac output is zero and death follows in minutes. It is the most common terminal rhythm in sudden cardiac death, reversed only by defibrillation.",
   "options": [
@@ -36069,6 +37700,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001632",
   "answer": 0,
   "explanation": "A pulseless patient in VF has no circulation; only a synchronized... actually unsynchronized high-energy shock (defibrillation) can simultaneously depolarize the entire myocardium and let the SA node re-establish order. Every minute of delay cuts survival sharply — drugs and pacing are secondary.",
   "options": [
@@ -36091,6 +37723,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001633",
   "answer": 3,
   "explanation": "A ventricular ectopic focus fires early; the impulse spreads slowly through muscle (wide, bizarre QRS, discordant T) and the ventricle is then refractory when the next sinus impulse arrives, creating the full compensatory pause. Frequent PVCs after MI warn of an irritable, VF-prone myocardium.",
   "options": [
@@ -36113,6 +37746,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001634",
   "answer": 3,
   "explanation": "AV nodal re-entrant tachycardia depends on the dual AV nodal pathways; transiently blocking the node breaks the circuit. Vagal maneuvers (Valsalva, carotid massage) boost parasympathetic tone, and adenosine briefly asystoles the AV node — both can snap the rhythm back to sinus.",
   "options": [
@@ -36135,6 +37769,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001635",
   "answer": 3,
   "explanation": "Torsades ('twisting of points') is a polymorphic VT whose QRS amplitude waxes and wanes around the baseline, classically triggered when repolarization is prolonged — congenital long QT, or acquired from drugs (macrolides, antipsychotics), hypokalemia, or hypomagnesemia. Magnesium and QT-shortening measures treat it.",
   "options": [
@@ -36157,6 +37792,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001636",
   "answer": 2,
   "explanation": "A diseased SA node may pause or fail (bradycardia) and then allow irritable atrial foci to fire rapidly (tachycardia) — the bradycardia-tachycardia syndrome. Patients get both syncope and palpitations and often need a pacemaker plus antiarrhythmic control.",
   "options": [
@@ -36179,6 +37815,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001637",
   "answer": 1,
   "explanation": "In young people, vagal tone waxes with expiration and wanes with inspiration, so the SA node speeds up as you breathe in and slows as you breathe out — a benign, normal finding reflecting healthy autonomic responsiveness. It vanishes with age, exercise, or autonomic neuropathy.",
   "options": [
@@ -36201,6 +37838,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001638",
   "answer": 4,
   "explanation": "The bundle of Kent is the accessory muscular connection bridging atrium to ventricle around the fibrous AV ring, bypassing the node. James fibers (atrio-Hisian) and Mahaim fibers are rarer variants; the bundle of His is the normal path, not the accessory one.",
   "options": [
@@ -36223,6 +37861,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001639",
   "answer": 0,
   "explanation": "Ischemic myocardium is electrically unstable: injury currents and re-entrant circuits readily degenerate into VF within the first hours after coronary occlusion. This is why MI patients are monitored in coronary care units — most sudden deaths are arrhythmic, not pump failure, and are preventable with prompt defibrillation.",
   "options": [
@@ -36245,6 +37884,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001640",
   "answer": 3,
   "explanation": "When the ventricular escape rhythm transiently fails in complete heart block, the heart stands still for seconds — no output, no cerebral flow — and the patient collapses, then recovers when escape resumes. Recurrent Stokes-Adams attacks are a classic indication for permanent pacing.",
   "options": [
@@ -36267,6 +37907,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001641",
   "answer": 3,
   "explanation": "Poiseuille's law gives flow F = ΔP·π·r⁴/8ηl, so resistance R = 8ηl/πr⁴ — inversely proportional to the FOURTH power of radius. Halving r multiplies resistance 16-fold (2⁴). This is why tiny arteriolar constriction so powerfully raises blood pressure.",
   "options": [
@@ -36289,6 +37930,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001642",
   "answer": 4,
   "explanation": "Although individually tiny, arterioles have thick smooth-muscle walls and high tone, and the pressure drop from ~90 mmHg to ~30 mmHg occurs across them — the steepest gradient in the circulation. They are therefore the principal site of vascular resistance and the main effectors of blood pressure control.",
   "options": [
@@ -36311,6 +37953,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001643",
   "answer": 1,
   "explanation": "Reynolds number Re = (velocity × diameter × density)/viscosity; above ~2000, laminar sheets break into turbulence. Anemia lowers viscosity and stenosis raises velocity — both push Re up, which is why anemic patients and stenotic valves develop murmurs without any structural valve disease.",
   "options": [
@@ -36333,6 +37976,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001644",
   "answer": 2,
   "explanation": "Blood jetting through the narrowed aortic orifice at high velocity exceeds the critical Reynolds number, breaking into chaotic turbulent eddies whose vibrations are heard as a systolic murmur. Murmurs are thus acoustic signatures of turbulence, not of laminar flow.",
   "options": [
@@ -36355,6 +37999,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001645",
   "answer": 1,
   "explanation": "The systemic venous system — venules and veins — is highly compliant and holds about 64% of blood volume, acting as the body's adjustable reservoir. Only ~7% is in the heart and ~9% in the pulmonary circuit. Sympathetic venoconstriction can mobilize this reservoir to support cardiac output in shock.",
   "options": [
@@ -36377,6 +38022,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001646",
   "answer": 1,
   "explanation": "The pulmonary circuit is a low-pressure, low-resistance system: systolic ~25, diastolic ~8, mean ~16 mmHg — about one-sixth of systemic pressures. This protects the thin alveolar-capillary membrane from fluid leakage while still perfusing the entire lung.",
   "options": [
@@ -36399,6 +38045,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001647",
   "answer": 0,
   "explanation": "When the failing left ventricle cannot eject normally, left atrial pressure rises and backs up into the pulmonary veins and capillaries. Once capillary hydrostatic pressure exceeds plasma oncotic pressure (~28 mmHg), fluid floods the alveoli — pulmonary edema, the hallmark of left heart failure.",
   "options": [
@@ -36421,6 +38068,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001648",
   "answer": 4,
   "explanation": "The Fick principle conserves mass: the oxygen the lungs add to blood per minute must equal what the tissues remove. So cardiac output = O2 uptake ÷ (arterial − venous O2 content). It is the gold-standard reference method, using pulmonary artery catheter samples.",
   "options": [
@@ -36443,6 +38091,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001649",
   "answer": 2,
   "explanation": "CO = 250 mL/min ÷ (190 − 140) mL/L = 250/50 = 5.0 L/min — a normal resting value. Note the units: the AV difference must be in mL per LITER to yield L/min. This calculation is a send-up staple.",
   "options": [
@@ -36465,6 +38114,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001650",
   "answer": 3,
   "explanation": "Cardiac index normalizes output to body size: ~3.0 L/min/m² (range ~2.5-4.0). It lets you compare a small woman with a large man fairly — a raw output of 4 L/min might be heart failure in one and normal in the other.",
   "options": [
@@ -36487,6 +38137,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001651",
   "answer": 0,
   "explanation": "If the heart stopped, pressure everywhere in the systemic circulation would settle at ~7 mmHg — the mean systemic filling pressure, set by how much blood is squeezed into the compliant vessels (mainly veins). Raising blood volume or venomotor tone raises MSFP and thus the driving force for venous return.",
   "options": [
@@ -36509,6 +38160,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001652",
   "answer": 2,
   "explanation": "Bleeding empties the vascular reservoir, so mean systemic filling pressure falls and the pressure gradient driving blood back to the heart shrinks. Venous return — and hence cardiac output, which must equal it in the steady state — falls in parallel. This is why fluids restore output in hemorrhagic shock.",
   "options": [
@@ -36531,6 +38183,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001653",
   "answer": 0,
   "explanation": "Sympathetic venoconstriction stiffens the venous reservoir, raising mean systemic filling pressure and steepening the gradient for venous return. This translocates blood centrally — a key compensation in shock and exercise, independent of any change in total blood volume.",
   "options": [
@@ -36553,6 +38206,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001654",
   "answer": 1,
   "explanation": "By the time blood traverses the systemic circuit, nearly all pressure energy is dissipated — the great veins and right atrium sit at 0-2 mmHg. This near-zero central venous pressure is why venous return depends on small gradients (MSFP − RAP) and on the muscle and respiratory pumps.",
   "options": [
@@ -36575,6 +38229,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001655",
   "answer": 3,
   "explanation": "Viscosity is dominated by hematocrit (red cell concentration). In polycythemia the thick blood raises resistance (R ∝ η in Poiseuille's law), forcing higher pressures to maintain flow and burdening the heart — one reason phlebotomy helps polycythemia vera.",
   "options": [
@@ -36597,6 +38252,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001656",
   "answer": 1,
   "explanation": "A known amount of indicator (dye or cold saline) is injected upstream and its concentration sampled downstream over time; cardiac output = amount injected ÷ area under the concentration-time curve (Stewart-Hamilton equation). Thermodilution with a Swan-Ganz catheter is the bedside version.",
   "options": [
@@ -36619,6 +38275,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001657",
   "answer": 4,
   "explanation": "Parallel resistors add reciprocally: 1/R_total = 1/R1 + 1/R2 + ... — so total resistance is SMALLER than any branch. Removing (or constricting) parallel beds raises total peripheral resistance; this is why widespread arteriolar constriction so effectively raises blood pressure.",
   "options": [
@@ -36641,6 +38298,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001658",
   "answer": 3,
   "explanation": "Capillary pressure falls along the bed from ~30 mmHg at the arterial end to ~10 at the venous end, averaging ~17 mmHg — the 'functional' mean weighted by filtration. This low pressure permits exchange without rupturing the single-cell endothelium, balanced against oncotic pressure in Starling forces.",
   "options": [
@@ -36663,6 +38321,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001659",
   "answer": 3,
   "explanation": "In laminar flow, fluid moves in concentric layers with no mixing: the central lamina is fastest, velocity falling parabolically to near zero at the wall (no-slip condition). This profile minimizes energy loss; turbulence destroys it and dissipates energy as sound and heat.",
   "options": [
@@ -36685,6 +38344,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001660",
   "answer": 3,
   "explanation": "Severe anemia halves viscosity, which lowers the Reynolds number threshold for turbulence — fast flow through normal valves then becomes turbulent and audible. Such 'flow murmurs' vanish when the anemia is corrected, distinguishing them from structural valve disease.",
   "options": [
@@ -36707,6 +38367,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001661",
   "answer": 3,
   "explanation": "Pulse pressure is the phasic swing — systolic minus diastolic. It reflects how much pressure each stroke volume generates in the arterial tree: a big stroke volume into stiff arteries gives a wide pulse; a small stroke volume gives a narrow one.",
   "options": [
@@ -36729,6 +38390,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001662",
   "answer": 2,
   "explanation": "Each systole injects the stroke volume into the arteries; compliant vessels stretch and absorb it (small pressure rise), stiff vessels cannot (large rise). Hence PP ≈ SV/arterial compliance — wide in aging and aortic regurgitation, narrow in shock or aortic stenosis.",
   "options": [
@@ -36751,6 +38413,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001663",
   "answer": 1,
   "explanation": "With aging, elastin fragments and arteries stiffen (arteriosclerosis). A normal stroke volume then spikes systolic pressure high, while rapid diastolic runoff into the stiff tree drops diastolic pressure — the classic isolated systolic hypertension of the elderly (wide PP, e.g., 170/70).",
   "options": [
@@ -36773,6 +38436,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001664",
   "answer": 0,
   "explanation": "Because diastole lasts about twice as long as systole, MAP sits closer to diastolic: MAP ≈ DBP + PP/3 (equivalently, (SBP + 2·DBP)/3). It is the true driving pressure for organ perfusion — a MAP below ~60 mmHg threatens brain and kidney flow.",
   "options": [
@@ -36795,6 +38459,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001665",
   "answer": 3,
   "explanation": "PP = 120 − 80 = 40; MAP = 80 + 40/3 ≈ 93 mmHg. This quick bedside formula is used constantly — for example, judging perfusion pressure in shock or titrating vasopressors in the ICU.",
   "options": [
@@ -36817,6 +38482,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001666",
   "answer": 2,
   "explanation": "The regurgitant valve lets the ventricle eject an abnormally large total stroke volume (forward + regurgitant), spiking systolic pressure; in diastole, blood drains back into the ventricle, so aortic diastolic pressure plummets. The result is the bounding Corrigan (water-hammer) pulse.",
   "options": [
@@ -36839,6 +38505,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001667",
   "answer": 1,
   "explanation": "Arterial compliance plus arteriolar resistance act as a hydraulic filter (Windkessel), smoothing systolic peaks into near-steady capillary flow. Capillaries have paper-thin walls built for exchange, not pressure — pulsatile hammering would rupture them and make filtration chaotic.",
   "options": [
@@ -36861,6 +38528,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001668",
   "answer": 1,
   "explanation": "At end-systole the aortic valve snaps shut; blood briefly rebounds against the closed leaflets, inscribing a small secondary wave (dicrotic notch) on the descending aortic pressure tracing. It precisely marks the systole-diastole boundary on arterial waveforms.",
   "options": [
@@ -36883,6 +38551,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001669",
   "answer": 3,
   "explanation": "Calf-muscle contraction squeezes the deep leg veins; one-way valves ensure the displaced blood moves only toward the heart, and refilling occurs from the superficial system. This muscle pump is the main anti-gravity mechanism for venous return during locomotion — its failure causes venous stasis.",
   "options": [
@@ -36905,6 +38574,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001670",
   "answer": 2,
   "explanation": "Inspiration drops intrathoracic (and right atrial) pressure while raising abdominal pressure — squeezing abdominal veins and sucking thoracic blood centrally. This respiratory pump can substantially boost venous return during deep breathing or exercise.",
   "options": [
@@ -36927,6 +38597,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001671",
   "answer": 4,
   "explanation": "Motionless standing lets blood pool in the compliant leg veins (muscle pump idle), so venous return and cardiac output sag; cerebral perfusion falls and the soldier faints — restoring the horizontal position (and leg movement) rapidly corrects it. Marching in place prevents it.",
   "options": [
@@ -36949,6 +38620,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001672",
   "answer": 3,
   "explanation": "Right atrial pressure — the downstream pressure for the entire systemic venous return — is normally ~0 mmHg (0-2). Elevation (jugular venous distension, hepatojugular reflux) signals right heart failure or volume overload; a negative value suggests hypovolemia.",
   "options": [
@@ -36971,6 +38643,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001673",
   "answer": 4,
   "explanation": "Like a slowly stretching rubber band, a vessel held at high pressure gradually creeps to a larger volume (stress relaxation); when pressure is then lowered, it stays transiently distended (reverse stress relaxation). This delayed compliance buffers long-term pressure changes, e.g., after transfusion.",
   "options": [
@@ -36993,6 +38666,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001674",
   "answer": 3,
   "explanation": "Veins have thin walls with little elastin and are about eight times as distensible as arteries, so small pressure rises store large volumes — the venous system holds ~64% of blood and functions as the adjustable reservoir the sympathetic system taps in shock or exercise.",
   "options": [
@@ -37015,6 +38689,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001675",
   "answer": 1,
   "explanation": "Sympathetic venoconstriction reduces venous compliance (the pressure-volume curve steepens), so the same blood volume generates higher venous pressure — raising mean systemic filling pressure and driving more blood centrally. This autotransfusion supports cardiac output without any IV fluids.",
   "options": [
@@ -37037,6 +38712,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001676",
   "answer": 2,
   "explanation": "The jugular veins are manometers for right atrial pressure: when the failing right ventricle cannot accept venous return, central venous pressure rises and the column of blood backs up visibly into the neck. Hepatojugular reflux (pressing the liver raises JVP) confirms the finding.",
   "options": [
@@ -37059,6 +38735,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001677",
   "answer": 2,
   "explanation": "Varicose veins begin with valvular incompetence — often after prolonged standing, pregnancy, or thrombosis. Without competent valves, the muscle pump cannot prevent backflow; hydrostatic pressure distends the superficial veins into tortuous, dilated varicosities.",
   "options": [
@@ -37081,6 +38758,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001678",
   "answer": 1,
   "explanation": "Hydrostatic pressure = ρgh: a ~120 cm blood column from heart to feet adds roughly 90 mmHg when standing. This is why venous pressure at the ankle is ~90-100 mmHg upright (demanding competent valves) but near 10 mmHg supine.",
   "options": [
@@ -37103,6 +38781,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001679",
   "answer": 0,
   "explanation": "The stenotic valve throttles ejection, so stroke volume — and the systolic surge it produces — falls, while diastolic pressure is preserved. The small stroke volume into the arteries yields a narrow pulse pressure (e.g., 100/85), opposite to the wide pulse of aortic regurgitation.",
   "options": [
@@ -37125,6 +38804,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001680",
   "answer": 3,
   "explanation": "Above heart level, gravity subtracts from venous pressure; at the neck it falls below atmospheric, and the floppy thin-walled jugulars collapse — which is why neck veins are flat in healthy standing people but distend when central venous pressure rises in heart failure.",
   "options": [
@@ -37147,6 +38827,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001681",
   "q": "The first heart sound (S1) is produced mainly by:",
   "options": [
    "Rapid ventricular filling in early diastole",
@@ -37169,6 +38850,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001682",
   "q": "A 22-year-old athlete has a second heart sound heard as two components during inspiration but as a single sound during expiration. This finding is best explained by:",
   "options": [
    "Mitral valve prolapse",
@@ -37191,6 +38873,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001683",
   "q": "A 6-year-old girl has a widely split second heart sound that does NOT vary with respiration. The most likely diagnosis is:",
   "options": [
    "Mitral regurgitation",
@@ -37213,6 +38896,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001684",
   "q": "In severe aortic stenosis the second heart sound may show paradoxical (reversed) splitting. The mechanism is:",
   "options": [
    "Early aortic valve closure",
@@ -37235,6 +38919,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001685",
   "q": "A 70-year-old man presents with exertional syncope and angina. Examination reveals a harsh crescendo-decrescendo systolic murmur at the right second intercostal space radiating to the carotids, with a slow-rising, low-volume carotid pulse. The most likely diagnosis is:",
   "options": [
    "Aortic regurgitation",
@@ -37257,6 +38942,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001686",
   "q": "A 35-year-old woman with a history of rheumatic fever has a loud S1, an opening snap, and a low-pitched diastolic rumble at the apex. These findings indicate:",
   "options": [
    "Tricuspid regurgitation",
@@ -37279,6 +38965,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001687",
   "q": "A 55-year-old man has a holosystolic (pansystolic) murmur at the apex radiating to the axilla. The most likely lesion is:",
   "options": [
    "Aortic stenosis",
@@ -37301,6 +38988,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001688",
   "q": "A 40-year-old man has a bounding pulse, a wide pulse pressure, and an early diastolic decrescendo murmur at the left sternal border. The diagnosis is:",
   "options": [
    "Mitral stenosis",
@@ -37323,6 +39011,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001689",
   "q": "A 2-month-old infant has a continuous 'machinery' murmur at the left infraclavicular area. The most likely diagnosis is:",
   "options": [
    "Patent ductus arteriosus",
@@ -37345,6 +39034,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001690",
   "q": "A 4-year-old boy has a harsh holosystolic murmur at the left lower sternal border. The most likely diagnosis is:",
   "options": [
    "Atrial septal defect",
@@ -37367,6 +39057,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001691",
   "q": "A 60-year-old man with heart failure has a low-pitched extra sound in early diastole, best heard at the apex with the bell of the stethoscope. This is:",
   "options": [
    "An S3 (ventricular gallop)",
@@ -37389,6 +39080,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001692",
   "q": "An S4 heart sound (atrial gallop) is most commonly associated with:",
   "options": [
    "Thyrotoxicosis",
@@ -37411,6 +39103,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001693",
   "q": "Which of the following is NOT a component of tetralogy of Fallot?",
   "options": [
    "Pulmonary stenosis",
@@ -37433,6 +39126,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001694",
   "q": "A systolic murmur that becomes LOUDER with the Valsalva maneuver (which decreases preload) is characteristic of:",
   "options": [
    "Aortic stenosis",
@@ -37455,6 +39149,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001695",
   "q": "A holosystolic murmur at the left lower sternal border that INCREASES with inspiration is characteristic of:",
   "options": [
    "Tricuspid regurgitation",
@@ -37477,6 +39172,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001696",
   "q": "Pulsus parvus et tardus (a small, slow-rising arterial pulse) is characteristic of:",
   "options": [
    "Severe anemia",
@@ -37499,6 +39195,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001697",
   "q": "A mid-systolic click followed by a late systolic murmur at the apex, in a young woman with atypical chest pain, most likely represents:",
   "options": [
    "Mitral stenosis",
@@ -37521,6 +39218,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001698",
   "q": "The most common valvular lesion following rheumatic fever is:",
   "options": [
    "Pulmonary regurgitation",
@@ -37543,6 +39241,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001699",
   "q": "A 16-year-old boy has higher blood pressure in the arms than in the legs, with weak and delayed femoral pulses. The most likely diagnosis is:",
   "options": [
    "Coarctation of the aorta",
@@ -37565,6 +39264,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001700",
   "q": "A 30-year-old man with fever for three weeks develops a new murmur of aortic regurgitation. The most likely diagnosis is:",
   "options": [
    "Myxomatous valve degeneration",
@@ -37587,6 +39287,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001701",
   "q": "Circulatory shock is best defined as:",
   "options": [
    "Loss of more than 20% of blood volume",
@@ -37609,6 +39310,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001702",
   "q": "Mean arterial pressure is determined by cardiac output and total peripheral resistance. Which relationship is correct?",
   "options": [
    "MAP = cardiac output × total peripheral resistance",
@@ -37631,6 +39333,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001703",
   "q": "In the early (nonprogressive) stage of hemorrhagic shock, which compensatory response helps maintain arterial pressure?",
   "options": [
    "Parasympathetic activation slowing the heart",
@@ -37653,6 +39356,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001704",
   "q": "A patient with a high spinal cord injury develops warm, flushed skin, severe hypotension, and bradycardia. The mechanism of shock is:",
   "options": [
    "Cardiac tamponade",
@@ -37675,6 +39379,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001705",
   "q": "Minutes after a wasp sting, a young man develops wheezing, widespread hives, and collapsing blood pressure. The primary mediator and mechanism are:",
   "options": [
    "Serotonin causing platelet aggregation",
@@ -37697,6 +39402,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001706",
   "q": "A 65-year-old woman with a urinary tract infection develops fever, bounding pulses, warm extremities, and hypotension that does not improve with fluids. Blood cultures grow gram-negative rods. This picture is most consistent with:",
   "options": [
    "Obstructive shock",
@@ -37719,6 +39425,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001707",
   "q": "A 58-year-old man develops crushing chest pain, cold clammy skin, pulmonary edema, and hypotension two hours after a large anterior myocardial infarction. The type of shock is:",
   "options": [
    "Cardiogenic",
@@ -37741,6 +39448,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001708",
   "q": "A young man stabbed in the chest becomes hypotensive with distended neck veins and muffled heart sounds. The mechanism of shock is best described as:",
   "options": [
    "Neurogenic from fear",
@@ -37763,6 +39471,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001709",
   "q": "Which feature distinguishes progressive shock from the earlier compensated stage?",
   "options": [
    "Release of ADH and aldosterone",
@@ -37785,6 +39494,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001710",
   "q": "In irreversible shock, the cellular change that marks the point of no return is best described as:",
   "options": [
    "Temporary sympathetic exhaustion",
@@ -37807,6 +39517,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001711",
   "q": "The FIRST-line treatment for a patient in hypovolemic shock from acute hemorrhage is:",
   "options": [
    "Rapid intravenous fluid (crystalloid) resuscitation, with blood transfusion if bleeding is major",
@@ -37829,6 +39540,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001712",
   "q": "Norepinephrine is often the vasopressor of choice in distributive (e.g., septic) shock because it:",
   "options": [
    "Dilates all vascular beds",
@@ -37851,6 +39563,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001713",
   "q": "Dobutamine is preferred over pure vasoconstrictors in cardiogenic shock because it:",
   "options": [
    "Blocks beta receptors",
@@ -37873,6 +39586,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001714",
   "q": "A 19-year-old woman feels nauseated, sweaty, and light-headed at the sight of blood, then briefly loses consciousness. The mechanism of this vasovagal syncope is:",
   "options": [
    "Parasympathetic activation with bradycardia plus sympathetic withdrawal causing vasodilation",
@@ -37895,6 +39609,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001715",
   "q": "'Sludging' of blood in the microcirculation during progressive shock contributes to deterioration mainly by:",
   "options": [
    "Dilating precapillary sphincters",
@@ -37917,6 +39632,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001716",
   "q": "Placing a patient in shock with the head lower than the feet (head-down position) helps primarily by:",
   "options": [
    "Using gravity to promote venous return from the lower body to the heart",
@@ -37939,6 +39655,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001717",
   "q": "Disseminated intravascular coagulation (DIC) in septic shock is dangerous because it causes:",
   "options": [
    "Hypertension",
@@ -37961,6 +39678,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001718",
   "q": "Administration of oxygen is a standard part of shock treatment because:",
   "options": [
    "It replaces lost blood volume",
@@ -37983,6 +39701,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001719",
   "q": "Which hormonal responses help conserve fluid in the nonprogressive stage of shock?",
   "options": [
    "Decreased cortisol",
@@ -38005,6 +39724,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001720",
   "q": "A trauma patient has lost 30% of blood volume. The kidneys respond to the resulting hypotension by:",
   "options": [
    "Increasing glomerular filtration markedly",
@@ -38027,6 +39747,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001721",
   "q": "Erythropoietin, the principal hormone stimulating red cell production, is secreted mainly by:",
   "options": [
    "Splenic macrophages",
@@ -38049,6 +39770,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001722",
   "q": "Fetal hemoglobin (HbF) has a HIGHER oxygen affinity than adult hemoglobin (HbA) because:",
   "options": [
    "It lacks heme groups",
@@ -38071,6 +39793,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001723",
   "q": "An increase in 2,3-bisphosphoglycerate (2,3-BPG) inside red cells:",
   "options": [
    "Increases carbon dioxide transport",
@@ -38093,6 +39816,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001724",
   "q": "The Bohr effect describes the fact that:",
   "options": [
    "Myoglobin releases oxygen before hemoglobin",
@@ -38115,6 +39839,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001725",
   "q": "Dietary iron is absorbed principally in the:",
   "options": [
    "Terminal ileum with vitamin B12",
@@ -38137,6 +39862,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001726",
   "q": "A 45-year-old woman with autoimmune destruction of gastric parietal cells develops fatigue, a smooth beefy-red tongue, and numbness in her feet. Blood film shows macrocytic red cells with hypersegmented neutrophils. The most likely diagnosis is:",
   "options": [
    "Thalassemia trait",
@@ -38159,6 +39885,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001727",
   "q": "A key clinical difference between vitamin B12 deficiency and folate deficiency is that:",
   "options": [
    "Only B12 deficiency responds to oral supplements",
@@ -38181,6 +39908,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001728",
   "q": "Sickle cell anemia is caused by:",
   "options": [
    "Autoimmune hemolysis",
@@ -38203,6 +39931,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001729",
   "q": "A 12-year-old boy with sickle cell disease develops sudden severe bone pain and pallor during a chest infection. The most important immediate precipitant to correct is:",
   "options": [
    "Hypertension",
@@ -38225,6 +39954,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001730",
   "q": "Beta-thalassemia major differs from sickle cell disease in that its primary defect is:",
   "options": [
    "Excess iron absorption only",
@@ -38247,6 +39977,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001731",
   "q": "A 28-year-old woman with heavy menstrual bleeding has fatigue, koilonychia (spoon-shaped nails), and a blood film showing microcytic, hypochromic red cells. The most likely diagnosis and confirmatory finding are:",
   "options": [
    "Thalassemia — elevated HbA2",
@@ -38269,6 +40000,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001732",
   "q": "Polycythemia vera is distinguished from secondary polycythemia (e.g., from chronic lung disease) by:",
   "options": [
    "An autonomous bone marrow proliferation with high red cell mass but LOW serum erythropoietin",
@@ -38291,6 +40023,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001733",
   "q": "A mountaineer spending weeks at high altitude develops an increased red cell count. The physiological basis is:",
   "options": [
    "Direct stimulation of marrow by cold",
@@ -38313,6 +40046,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001734",
   "q": "A raised reticulocyte count in an anemic patient indicates:",
   "options": [
    "Megaloblastic arrest",
@@ -38335,6 +40069,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001735",
   "q": "In acute hemolytic anemia, serum haptoglobin characteristically:",
   "options": [
    "Falls, because it is consumed binding free plasma hemoglobin",
@@ -38357,6 +40092,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001736",
   "q": "A 20-year-old man of Mediterranean descent develops acute hemolysis with 'bite cells' after taking an antimalarial drug and eating fava beans. The most likely enzyme defect is:",
   "options": [
    "Aldolase deficiency",
@@ -38379,6 +40115,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001737",
   "q": "A 35-year-old man presents with fatigue, easy bruising, and recurrent infections. Blood counts show pancytopenia with a hypocellular bone marrow. The most likely diagnosis is:",
   "options": [
    "Hemolytic anemia",
@@ -38401,6 +40138,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001738",
   "q": "Mean corpuscular volume (MCV) is characteristically HIGH in:",
   "options": [
    "Sideroblastic anemia",
@@ -38423,6 +40161,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001739",
   "q": "The increased blood viscosity in polycythemia raises the risk of thrombosis mainly because:",
   "options": [
    "Fibrinogen is depleted",
@@ -38445,6 +40184,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001740",
   "q": "In chronic kidney disease, anemia develops primarily because:",
   "options": [
    "Of excess hepcidin only",
@@ -38467,6 +40207,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001741",
   "q": "Neutrophils are the most abundant circulating leukocytes and the first cells to arrive at sites of bacterial invasion. Their dominant killing mechanism inside the phagosome is:",
   "options": [
    "Phagocytosis of viruses only",
@@ -38489,6 +40230,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001742",
   "q": "The correct sequence of leukocyte recruitment from blood to inflamed tissue is:",
   "options": [
    "Chemotaxis → margination → diapedesis",
@@ -38511,6 +40253,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001743",
   "q": "Chemotaxis — the directed migration of neutrophils toward bacteria — is triggered by all of the following EXCEPT:",
   "options": [
    "Bacterial peptides such as formyl-methionyl peptides",
@@ -38533,6 +40276,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001744",
   "q": "Opsonization enhances phagocytosis because:",
   "options": [
    "It increases red cell production",
@@ -38555,6 +40299,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001745",
   "q": "Monocytes that enter tissues differentiate into macrophages, which differ from neutrophils in that macrophages:",
   "options": [
    "Release histamine",
@@ -38577,6 +40322,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001746",
   "q": "Kupffer cells are tissue macrophages located in the:",
   "options": [
    "Liver sinusoids",
@@ -38599,6 +40345,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001747",
   "q": "A child with recurrent parasitic worm infections would be expected to show an increase in:",
   "options": [
    "Monocytes",
@@ -38621,6 +40368,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001748",
   "q": "Basophils and their tissue counterparts, mast cells, contribute to inflammation mainly by releasing:",
   "options": [
    "Antibodies",
@@ -38643,6 +40391,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001749",
   "q": "The four cardinal signs of acute inflammation — rubor, tumor, calor, and dolor — are caused principally by:",
   "options": [
    "Platelet aggregation alone",
@@ -38665,6 +40414,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001750",
   "q": "Bradykinin, generated during inflammation, is especially important for:",
   "options": [
    "Activating platelets only",
@@ -38687,6 +40437,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001751",
   "q": "Complement fragments C3a and C5a (anaphylatoxins) promote inflammation by:",
   "options": [
    "Producing antibodies",
@@ -38709,6 +40460,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001752",
   "q": "Pus at the site of a bacterial infection consists mainly of:",
   "options": [
    "Dead neutrophils, tissue debris, and dead bacteria",
@@ -38731,6 +40483,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001753",
   "q": "Microglia are:",
   "options": [
    "Bone-resorbing cells",
@@ -38753,6 +40506,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001754",
   "q": "Osteoclasts, which resorb bone, belong to which cell system?",
   "options": [
    "The lymphoid lineage",
@@ -38775,6 +40529,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001755",
   "q": "Langerhans cells of the epidermis function mainly as:",
   "options": [
    "Pain receptors",
@@ -38797,6 +40552,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001756",
   "q": "A patient with bacterial pneumonia has a total leukocyte count of 22,000/µL with 85% neutrophils. This neutrophilic leukocytosis reflects:",
   "options": [
    "Mobilization of marginated and marrow-reserve neutrophils plus increased production in response to infection",
@@ -38819,6 +40575,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001757",
   "q": "A patient on carbimazole develops fever, sore throat, and a neutrophil count near zero. This agranulocytosis is dangerous mainly because:",
   "options": [
    "Platelets fall simultaneously",
@@ -38841,6 +40598,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001758",
   "q": "Alveolar macrophages protect the lungs by:",
   "options": [
    "Producing surfactant",
@@ -38863,6 +40621,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001759",
   "q": "Prostaglandins contribute to inflammation by causing:",
   "options": [
    "Platelet inhibition only",
@@ -38885,6 +40644,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001760",
   "q": "Selectins and integrins are important in inflammation because they mediate:",
   "options": [
    "Rolling and firm adhesion of leukocytes to activated endothelium before emigration",
@@ -38907,6 +40667,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001761",
   "q": "A newborn receives protective antibodies through breast milk (IgA) and across the placenta (IgG). This is an example of:",
   "options": [
    "Passive artificial immunity",
@@ -38929,6 +40690,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001762",
   "q": "The clonal selection theory of immunity states that:",
   "options": [
    "T cells produce antibodies",
@@ -38951,6 +40713,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001763",
   "q": "Helper T lymphocytes (CD4+) are central to immune responses mainly because they:",
   "options": [
    "Suppress all immune activity",
@@ -38973,6 +40736,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001764",
   "q": "Cytotoxic (CD8+) T lymphocytes kill their targets by:",
   "options": [
    "Producing IgE",
@@ -38995,6 +40759,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001765",
   "q": "IgG is unique among antibody classes in that it:",
   "options": [
    "Mediates allergy",
@@ -39017,6 +40782,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001766",
   "q": "Secretory IgA is especially important for defending:",
   "options": [
    "The placenta",
@@ -39039,6 +40805,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001767",
   "q": "In a primary immune response, the FIRST antibody class to appear is:",
   "options": [
    "IgA",
@@ -39061,6 +40828,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001768",
   "q": "IgE is chiefly involved in:",
   "options": [
    "Complement activation via the classical pathway",
@@ -39083,6 +40851,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001769",
   "q": "A 10-year-old boy develops wheezing, hives, and hypotension within minutes of a bee sting. This type I hypersensitivity reaction is mediated by:",
   "options": [
    "IgE-triggered mast cell degranulation",
@@ -39105,6 +40874,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001770",
   "q": "A hemolytic transfusion reaction from ABO-incompatible blood is an example of which hypersensitivity type?",
   "options": [
    "Type I",
@@ -39127,6 +40897,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001771",
   "q": "A 25-year-old woman with systemic lupus erythematosus develops glomerulonephritis. The renal injury is best classified as:",
   "options": [
    "Type II hypersensitivity",
@@ -39149,6 +40920,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001772",
   "q": "A positive Mantoux (tuberculin) skin test, read at 48–72 hours, represents which type of hypersensitivity?",
   "options": [
    "Type IV (delayed, cell-mediated)",
@@ -39171,6 +40943,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001773",
   "q": "T lymphocytes mature and acquire immunocompetence in the:",
   "options": [
    "Lymph nodes",
@@ -39193,6 +40966,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001774",
   "q": "Memory B and T cells are responsible for:",
   "options": [
    "Complement activation",
@@ -39215,6 +40989,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001775",
   "q": "Routine childhood vaccination (e.g., measles vaccine) confers:",
   "options": [
    "No immunological memory",
@@ -39237,6 +41012,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001776",
   "q": "Administration of rabies immunoglobulin to a bite victim is an example of:",
   "options": [
    "Passive artificial immunity",
@@ -39259,6 +41035,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001777",
   "q": "The classical pathway of complement activation is initiated by:",
   "options": [
    "Bacterial lipopolysaccharide alone",
@@ -39281,6 +41058,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001778",
   "q": "Natural killer (NK) cells differ from cytotoxic T cells in that NK cells:",
   "options": [
    "Kill virus-infected and tumor cells without prior sensitization, especially cells with reduced MHC class I",
@@ -39303,6 +41081,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001779",
   "q": "Regulatory (suppressor) T cells are important because they:",
   "options": [
    "Activate complement",
@@ -39325,6 +41104,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001780",
   "q": "Anergy in immunology refers to:",
   "options": [
    "Complement overactivation",
@@ -39347,6 +41127,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001781",
   "q": "A person with blood group A has:",
   "options": [
    "A antigens on red cells and anti-B antibodies in plasma",
@@ -39369,6 +41150,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001782",
   "q": "In transfusion of packed red cells, the universal donor and universal recipient are respectively:",
   "options": [
    "Rh-negative and Rh-positive",
@@ -39391,6 +41173,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001783",
   "q": "The major crossmatch in blood transfusion tests:",
   "options": [
    "Platelet compatibility",
@@ -39413,6 +41196,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001784",
   "q": "A 40-year-old man develops fever, flank pain, and dark urine minutes after starting a blood transfusion. The transfusion is stopped immediately. The most likely cause and mechanism are:",
   "options": [
    "Allergic reaction to donor plasma proteins",
@@ -39435,6 +41219,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001785",
   "q": "Hemolytic disease of the newborn (erythroblastosis fetalis) occurs when:",
   "options": [
    "An Rh-negative mother carrying an Rh-positive fetus becomes sensitized and her IgG anti-D crosses the placenta in a later pregnancy",
@@ -39457,6 +41242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001786",
   "q": "A 28-year-old Rh-negative woman has just delivered a healthy Rh-positive baby. To prevent hemolytic disease in her NEXT pregnancy, she should receive:",
   "options": [
    "Anti-D (RhoGAM) immunoglobulin within 72 hours of delivery",
@@ -39479,6 +41265,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001787",
   "q": "Which parental combination carries NO risk of Rh hemolytic disease of the newborn?",
   "options": [
    "Rh-negative mother, Rh-positive father",
@@ -39501,6 +41288,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001788",
   "q": "A patient develops fever and chills during transfusion but no hemolysis, and the reaction resolves after stopping the unit and giving paracetamol. This is most consistent with:",
   "options": [
    "Acute hemolytic reaction",
@@ -39523,6 +41311,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001789",
   "q": "Transfusion-related acute lung injury (TRALI) is characterized by:",
   "options": [
    "Delayed jaundice",
@@ -39545,6 +41334,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001790",
   "q": "Hyperacute rejection of a transplanted kidney, occurring within minutes, is caused by:",
   "options": [
    "Preformed recipient antibodies against donor ABO or HLA antigens causing immediate vascular thrombosis",
@@ -39567,6 +41357,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001791",
   "q": "Acute cellular rejection of an organ transplant, occurring days to weeks after surgery, is mediated mainly by:",
   "options": [
    "Recipient cytotoxic T lymphocytes recognizing foreign HLA on the graft",
@@ -39589,6 +41380,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001792",
   "q": "Matching donor and recipient for which antigens is most important in preventing transplant rejection?",
   "options": [
    "Platelet antigens",
@@ -39611,6 +41403,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001793",
   "q": "Cyclosporine prevents transplant rejection mainly by:",
   "options": [
    "Increasing antibody production",
@@ -39633,6 +41426,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001794",
   "q": "Graft-versus-host disease occurs after bone marrow transplantation when:",
   "options": [
    "Immunocompetent donor T cells in the graft attack the immunodeficient recipient's tissues",
@@ -39655,6 +41449,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001795",
   "q": "A group O mother delivers a group A baby who develops mild jaundice on day 2 with a positive direct Coombs test. This ABO hemolytic disease of the newborn is typically:",
   "options": [
    "Caused by IgM crossing the placenta",
@@ -39677,6 +41472,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001796",
   "q": "Group O individuals are called universal red cell donors because their red cells:",
   "options": [
    "Carry neither A nor B antigens, so no recipient ABO antibody can attack them",
@@ -39699,6 +41495,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001797",
   "q": "Autologous blood transfusion (donating one's own blood before elective surgery) has the major advantage of:",
   "options": [
    "Eliminating the risks of alloimmunization and transfusion-transmitted infection",
@@ -39721,6 +41518,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001798",
   "q": "A delayed hemolytic transfusion reaction, occurring 5–10 days after transfusion with falling hemoglobin and jaundice, is caused by:",
   "options": [
    "ABO mismatch",
@@ -39743,6 +41541,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001799",
   "q": "AB plasma (rather than O plasma) is the universal plasma donor because:",
   "options": [
    "It contains both anti-A and anti-B",
@@ -39765,6 +41564,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001800",
   "q": "The direct (Coombs) antiglobulin test is positive in hemolytic disease of the newborn because:",
   "options": [
    "Maternal IgG antibodies are already bound to the infant's red cells",
@@ -39787,6 +41587,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001801",
   "q": "The three overlapping mechanisms that achieve hemostasis after vascular injury are:",
   "options": [
    "Vasodilation, platelet inhibition, and fibrinolysis",
@@ -39809,6 +41610,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001802",
   "q": "The initial vascular spasm after a vessel is cut is triggered mainly by:",
   "options": [
    "Bradykinin",
@@ -39831,6 +41633,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001803",
   "q": "Platelet adhesion to exposed subendothelial collagen after injury is mediated mainly by:",
   "options": [
    "Fibrinogen binding to GPIIb/IIIa only",
@@ -39853,6 +41656,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001804",
   "q": "Aspirin impairs platelet function by:",
   "options": [
    "Depleting platelet granules",
@@ -39875,6 +41679,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001805",
   "q": "The extrinsic pathway of coagulation is initiated by:",
   "options": [
    "Tissue factor (factor III) released from damaged tissues activating factor VII",
@@ -39897,6 +41702,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001806",
   "q": "Which set of factors belongs to the intrinsic pathway of coagulation?",
   "options": [
    "XIII, protein C, protein S",
@@ -39919,6 +41725,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001807",
   "q": "The common pathway of coagulation begins with the activation of:",
   "options": [
    "Factor X, leading through factor V to prothrombin (II) and fibrinogen (I)",
@@ -39941,6 +41748,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001808",
   "q": "The vitamin K–dependent clotting factors are:",
   "options": [
    "XII, XI, IX, VIII",
@@ -39963,6 +41771,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001809",
   "q": "A 10-year-old boy with recurrent hemarthroses (bleeding into joints) and a markedly prolonged aPTT but normal PT and platelet count most likely has:",
   "options": [
    "Vitamin K deficiency",
@@ -39985,6 +41794,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001810",
   "q": "Hemophilia B (Christmas disease) is caused by deficiency of:",
   "options": [
    "Factor IX",
@@ -40007,6 +41817,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001811",
   "q": "Von Willebrand disease, the most common inherited bleeding disorder, presents with mucocutaneous bleeding (epistaxis, menorrhagia) because von Willebrand factor is needed for:",
   "options": [
    "Plasmin activation",
@@ -40029,6 +41840,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001812",
   "q": "Heparin exerts its anticoagulant effect mainly by:",
   "options": [
    "Blocking platelet ADP receptors",
@@ -40051,6 +41863,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001813",
   "q": "Warfarin is monitored with the PT/INR (rather than aPTT) because:",
   "options": [
    "It depletes vitamin K–dependent factors including factor VII of the extrinsic pathway, which the PT measures",
@@ -40073,6 +41886,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001814",
   "q": "Factor XIIIa (fibrin-stabilizing factor) strengthens the clot by:",
   "options": [
    "Cross-linking fibrin strands into a stable mesh",
@@ -40095,6 +41909,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001815",
   "q": "Plasmin, the enzyme that dissolves clots (fibrinolysis), is generated from plasminogen by:",
   "options": [
    "Tissue plasminogen activator (t-PA) and urokinase",
@@ -40117,6 +41932,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001816",
   "q": "A 55-year-old man with crushing chest pain receives alteplase (recombinant t-PA) within 2 hours of symptom onset. The therapeutic rationale is:",
   "options": [
    "To raise HDL cholesterol",
@@ -40139,6 +41955,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001817",
   "q": "A septic patient develops oozing from venipuncture sites, thrombocytopenia, prolonged PT and aPTT, low fibrinogen, and markedly elevated D-dimers. This constellation indicates:",
   "options": [
    "Hemophilia A",
@@ -40161,6 +41978,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001818",
   "q": "Proteins C and S function as natural anticoagulants by:",
   "options": [
    "Stimulating erythropoiesis",
@@ -40183,6 +42001,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001819",
   "q": "Calcium ions (factor IV) are required in coagulation because they:",
   "options": [
    "Generate thromboxane",
@@ -40205,6 +42024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001820",
   "q": "At the arterial end of a skeletal muscle capillary the capillary hydrostatic pressure is 30 mmHg, the interstitial fluid hydrostatic pressure is -3 mmHg, the plasma colloid osmotic pressure is 28 mmHg, and the interstitial fluid colloid osmotic pressure is 8 mmHg. What is the net filtration pressure across the capillary wall?",
   "options": [
    "13 mmHg outward (filtration)",
@@ -40227,6 +42047,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001821",
   "q": "Which type of capillary has large intercellular gaps that allow plasma proteins and even cells to pass freely, and is found in the liver, spleen, and bone marrow?",
   "options": [
    "Continuous capillaries",
@@ -40249,6 +42070,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001822",
   "q": "Which plasma protein is the chief contributor to plasma colloid osmotic (oncotic) pressure?",
   "options": [
    "Fibrinogen",
@@ -40271,6 +42093,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001823",
   "q": "A 6-year-old boy presents with marked periorbital and ankle edema. Urine shows massive proteinuria and blood shows severe hypoalbuminemia, with otherwise normal cardiac function. What is the primary mechanism of his edema?",
   "options": [
    "Increased capillary hydrostatic pressure",
@@ -40293,6 +42116,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001824",
   "q": "A woman develops chronic non-pitting swelling of the arm two years after mastectomy with axillary lymph node removal. What is the mechanism of this edema?",
   "options": [
    "Increased capillary hydrostatic pressure",
@@ -40315,6 +42139,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001825",
   "q": "A patient with extensive thermal burns develops rapid generalized edema within hours. Which Starling force change best explains this?",
   "options": [
    "Decreased capillary hydrostatic pressure",
@@ -40337,6 +42162,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001826",
   "q": "A 68-year-old man with chronic left heart failure develops pitting ankle edema that worsens through the day. Which change in Starling forces is primarily responsible?",
   "options": [
    "Increased capillary hydrostatic pressure from venous congestion",
@@ -40359,6 +42185,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001827",
   "q": "In resting skeletal muscle, blood flow through the capillary bed switches on and off every few seconds (vasomotion). This intermittent flow is controlled by:",
   "options": [
    "Venous valves",
@@ -40381,6 +42208,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001828",
   "q": "Using the Guyton capsule method, the interstitial fluid hydrostatic pressure in loose subcutaneous tissue is normally about:",
   "options": [
    "+6 mmHg",
@@ -40403,6 +42231,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001829",
   "q": "The thoracic duct returns lymph to the venous blood at the junction of the left subclavian and internal jugular veins. Which regions does it NOT drain?",
   "options": [
    "The right upper limb and the right side of the head and neck",
@@ -40425,6 +42254,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001830",
   "q": "Forward movement of lymph through lymphatic vessels depends on all of the following EXCEPT:",
   "options": [
    "One-way valves in lymphatic vessels",
@@ -40447,6 +42277,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001831",
   "q": "In a healthy adult, a small net excess of about 2 mL/min of fluid filters out of all systemic capillaries and is not reabsorbed at venous ends. What happens to most of this fluid?",
   "options": [
    "It is reabsorbed at the venous ends of capillaries",
@@ -40469,6 +42300,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001832",
   "q": "Dilation of the arterioles supplying a capillary bed will increase net capillary filtration mainly because it:",
   "options": [
    "Decreases plasma colloid osmotic pressure",
@@ -40491,6 +42323,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001833",
   "q": "Fenestrated capillaries, with pores through their endothelial cells, are characteristically found in all of the following EXCEPT:",
   "options": [
    "Renal glomeruli",
@@ -40513,6 +42346,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001834",
   "q": "Most interstitial fluid is immobilized in a proteoglycan gel. The small fraction of free-flowing interstitial fluid moves through tiny rivulets called:",
   "options": [
    "Lymphatic sinuses",
@@ -40535,6 +42369,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001835",
   "q": "When capillary hydrostatic pressure rises, safety factors automatically oppose edema formation. Which of the following is one of these safety factors?",
   "options": [
    "Decreased lymph flow",
@@ -40557,6 +42392,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001836",
   "q": "A healthy shopkeeper who stands all day develops mild ankle swelling by evening that disappears overnight. The most likely mechanism is:",
   "options": [
    "Lymphatic valve failure",
@@ -40579,6 +42415,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001837",
   "q": "Capillary hydrostatic pressure is highest at which point along the capillary?",
   "options": [
    "The arterial end (about 30-35 mmHg)",
@@ -40601,6 +42438,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001838",
   "q": "Why is the lymphatic return of plasma proteins to the blood physiologically essential?",
   "options": [
    "To oxygenate the tissues",
@@ -40623,6 +42461,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001839",
   "q": "A child with kwashiorkor (severe protein-energy malnutrition) develops generalized edema despite adequate calorie intake. The edema is best explained by:",
   "options": [
    "Heart failure from anemia",
@@ -40645,6 +42484,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001840",
   "q": "Skeletal muscle blood flow rises markedly DURING exercise and also rises transiently AFTER release of a tourniquet. These two responses are respectively called:",
   "options": [
    "Reactive hyperemia and active hyperemia",
@@ -40667,6 +42507,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001841",
   "q": "According to the vasodilator theory of local blood flow control, which substance released by metabolically active tissues is the most important acute vasodilator?",
   "options": [
    "Norepinephrine",
@@ -40689,6 +42530,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001842",
   "q": "When arterial oxygen delivery to a tissue falls, local blood flow to that tissue typically:",
   "options": [
    "Increases, because low tissue PO2 directly relaxes vascular smooth muscle",
@@ -40711,6 +42553,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001843",
   "q": "A tissue is said to exhibit autoregulation of blood flow when:",
   "options": [
    "Flow increases whenever arterial pressure rises",
@@ -40733,6 +42576,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001844",
   "q": "Endothelium-derived nitric oxide (EDRF) causes vasodilation by:",
   "options": [
    "Blocking calcium channels on smooth muscle",
@@ -40755,6 +42599,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001845",
   "q": "Endothelin-1, released by vascular endothelium, is best described as:",
   "options": [
    "A potent vasodilator",
@@ -40777,6 +42622,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001846",
   "q": "In a tissue subjected to chronic hypoxia over weeks, blood flow capacity increases mainly through:",
   "options": [
    "Angiogenesis stimulated by vascular endothelial growth factor (VEGF)",
@@ -40799,6 +42645,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001847",
   "q": "A low-dose epinephrine infusion dilates skeletal muscle vessels but constricts skin vessels. This difference occurs because:",
   "options": [
    "Skeletal muscle lacks alpha receptors",
@@ -40821,6 +42668,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001848",
   "q": "Which humoral agent is the most potent vasoconstrictor in the renin-angiotensin system and also stimulates aldosterone release?",
   "options": [
    "Renin",
@@ -40843,6 +42691,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001849",
   "q": "Bradykinin, formed from kininogen by kallikrein in sweat glands and inflamed tissues, causes:",
   "options": [
    "Vasoconstriction and decreased permeability",
@@ -40865,6 +42714,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001850",
   "q": "Histamine released from mast cells and basophils during tissue injury produces:",
   "options": [
    "Arteriolar dilation and increased vascular permeability",
@@ -40887,6 +42737,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001851",
   "q": "During heavy exercise, coronary blood flow increases 4- to 5-fold. This increase is mediated chiefly by:",
   "options": [
    "Sympathetic vasoconstriction of coronaries",
@@ -40909,6 +42760,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001852",
   "q": "Which change most potently increases cerebral blood flow?",
   "options": [
    "Decreased arterial PCO2",
@@ -40931,6 +42783,7 @@ const MCQ_BANK = [
   "chapter_guess": 17
  },
  {
+  "id": "fmu-001853",
   "q": "Skin blood flow is regulated primarily for temperature control. Cold exposure causes:",
   "options": [
    "Cutaneous vasodilation via parasympathetic nerves",
@@ -40953,6 +42806,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001854",
   "q": "A patient with gradually progressive coronary atherosclerosis may remain asymptomatic for years because:",
   "options": [
    "Collateral vessels enlarge over time, providing alternative routes of flow",
@@ -40975,6 +42829,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001855",
   "q": "Which group of substances released by active tissues directly relaxes arteriolar smooth muscle?",
   "options": [
    "Norepinephrine and serotonin",
@@ -40997,6 +42852,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001856",
   "q": "Vasopressin (ADH) at high plasma concentrations:",
   "options": [
    "Dilates all vascular beds",
@@ -41019,6 +42875,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001857",
   "q": "Serotonin released from aggregated platelets at a site of vascular injury causes:",
   "options": [
    "Vasodilation",
@@ -41041,6 +42898,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001858",
   "q": "Prostaglandin E2 and prostacyclin (PGI2) released by the endothelium generally cause:",
   "options": [
    "Vasodilation and inhibition of platelet aggregation",
@@ -41063,6 +42921,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001859",
   "q": "During the first minute of vigorous leg exercise, blood flow to the exercising muscle rises sharply even before systemic blood pressure changes. The earliest mediator of this response is:",
   "options": [
    "Increased sympathetic vasoconstriction",
@@ -41085,6 +42944,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001860",
   "q": "Carotid sinus baroreceptors transmit signals to the brainstem via the ______ nerve, while aortic arch baroreceptors use the ______ nerve.",
   "options": [
    "Vagus; glossopharyngeal",
@@ -41107,6 +42967,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001861",
   "q": "Within seconds of acute blood loss, falling arterial pressure unloads the baroreceptors. The immediate reflex response is:",
   "options": [
    "Decreased baroreceptor firing, leading to increased sympathetic outflow and decreased vagal tone",
@@ -41129,6 +42990,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001862",
   "q": "The vasomotor center in the medulla and lower pons contains a vasoconstrictor area whose tonic activity maintains basal vascular tone. This area is located:",
   "options": [
    "In the cerebral cortex",
@@ -41151,6 +43013,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001863",
   "q": "Strong parasympathetic (vagal) stimulation of the heart primarily:",
   "options": [
    "Greatly increases contractility",
@@ -41173,6 +43036,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001864",
   "q": "A patient with a rapidly expanding intracranial hemorrhage develops rising blood pressure with widening pulse pressure, bradycardia, and irregular respirations. This Cushing response is triggered by:",
   "options": [
    "Carotid sinus stimulation",
@@ -41195,6 +43059,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001865",
   "q": "The peripheral chemoreceptors in the carotid and aortic bodies respond most sensitively to:",
   "options": [
    "Decreased arterial PO2 (with lesser responses to increased PCO2 and decreased pH)",
@@ -41217,6 +43082,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001866",
   "q": "Rapid intravenous infusion of fluid stretches the atrial walls. The Bainbridge reflex in response to this atrial stretch causes:",
   "options": [
    "Bradycardia and vasodilation",
@@ -41239,6 +43105,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001867",
   "q": "During the strain phase (phase II) of a Valsalva maneuver, the pulse pressure typically:",
   "options": [
    "Widens markedly",
@@ -41261,6 +43128,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001868",
   "q": "Firm massage of the carotid sinus in a patient with supraventricular tachycardia is expected to:",
   "options": [
    "Increase heart rate",
@@ -41283,6 +43151,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001869",
   "q": "In chronic hypertension, the baroreceptor reflex becomes less effective at lowering blood pressure over days because:",
   "options": [
    "The baroreceptors reset (adapt) to the higher pressure level",
@@ -41305,6 +43174,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001870",
   "q": "Stretch of the cardiac atria by volume expansion causes all of the following EXCEPT:",
   "options": [
    "Suppression of ADH release",
@@ -41327,6 +43197,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001871",
   "q": "Sympathetic stimulation constricts most arterioles through ______ receptors and increases heart rate and contractility through ______ receptors.",
   "options": [
    "Beta-2; alpha-1",
@@ -41349,6 +43220,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001872",
   "q": "The resting heart rate of a transplanted (denervated) human heart is about 100 beats/min, higher than normal. This is because:",
   "options": [
    "Sympathetic nerves are overactive",
@@ -41371,6 +43243,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001873",
   "q": "A patient with pure autonomic failure faints on standing. The primary circulatory defect is:",
   "options": [
    "Failure of baroreceptor-mediated sympathetic vasoconstriction on standing, causing blood to pool in the legs",
@@ -41393,6 +43266,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001874",
   "q": "A young blood donor becomes pale, sweaty, and nauseated, then faints at the sight of blood. The faint (vasovagal syncope) is caused by:",
   "options": [
    "Sympathetic overactivity",
@@ -41415,6 +43289,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001875",
   "q": "Stimulation of chemosensitive vagal C-fiber receptors in the ventricular walls (Bezold-Jarisch reflex), as in inferior myocardial infarction, produces:",
   "options": [
    "Tachycardia and hypertension",
@@ -41437,6 +43312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001876",
   "q": "Compared with norepinephrine, an epinephrine infusion tends to produce a wider pulse pressure because epinephrine:",
   "options": [
    "Is a stronger alpha agonist",
@@ -41459,6 +43335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001877",
   "q": "After high spinal anesthesia blocks sympathetic outflow, a patient becomes hypotensive mainly because of:",
   "options": [
    "Loss of sympathetic vasoconstrictor tone causing arteriolar and venous dilation",
@@ -41481,6 +43358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001878",
   "q": "A trauma patient loses 800 mL of blood rapidly. Which control system responds within seconds to defend arterial pressure?",
   "options": [
    "The renin-angiotensin-aldosterone system",
@@ -41503,6 +43381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001879",
   "q": "A 25-year-old man with acute blood loss has cold, clammy skin, tachycardia of 130/min, and a narrow pulse pressure. These findings reflect:",
   "options": [
    "Parasympathetic activation",
@@ -41525,6 +43404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001880",
   "q": "When arterial pressure rises above normal, the kidneys excrete more sodium and water; when pressure falls, they retain sodium and water. This phenomenon is called:",
   "options": [
    "Tubuloglomerular feedback",
@@ -41547,6 +43427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001881",
   "q": "The renal-body fluid feedback system is said to have 'infinite gain' because:",
   "options": [
    "It keeps correcting until arterial pressure returns precisely to its set point, no matter how large the disturbance",
@@ -41569,6 +43450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001882",
   "q": "The correct sequence of the renin-angiotensin-aldosterone cascade is:",
   "options": [
    "Aldosterone → renin → angiotensin I → angiotensin II",
@@ -41591,6 +43473,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001883",
   "q": "Angiotensin II raises arterial pressure through all of the following EXCEPT:",
   "options": [
    "Direct arteriolar vasoconstriction",
@@ -41613,6 +43496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001884",
   "q": "Aldosterone increases renal sodium reabsorption in the principal cells of the collecting duct mainly by:",
   "options": [
    "Blocking ADH receptors",
@@ -41635,6 +43519,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001885",
   "q": "Renin release from juxtaglomerular cells is stimulated by all of the following EXCEPT:",
   "options": [
    "Increased renal perfusion pressure",
@@ -41657,6 +43542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001886",
   "q": "In the two-kidney, one-clip Goldblatt model of hypertension, the clipped kidney releases excess renin. If the OTHER (unclipped) kidney is then removed (one-kidney, one-clip), the hypertension becomes primarily:",
   "options": [
    "Renin-dependent forever",
@@ -41679,6 +43565,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001887",
   "q": "In most patients with established essential hypertension, the hemodynamic pattern is:",
   "options": [
    "Low cardiac output with low peripheral resistance",
@@ -41701,6 +43588,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001888",
   "q": "A hypertensive patient started on an ACE inhibitor develops a persistent dry cough. The cough is attributed to:",
   "options": [
    "Allergic reaction to the drug",
@@ -41723,6 +43611,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001889",
   "q": "Atrial natriuretic peptide, released from stretched atria, lowers arterial pressure by:",
   "options": [
    "Promoting renal sodium and water excretion, vasodilation, and suppressing RAAS and ADH",
@@ -41745,6 +43634,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001890",
   "q": "Salt-sensitive individuals develop hypertension on high salt intake mainly because their kidneys:",
   "options": [
    "Excrete salt too rapidly",
@@ -41767,6 +43657,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001891",
   "q": "In chronic hypertension, the renal function (pressure-natriuresis) curve is typically:",
   "options": [
    "Shifted left, so less pressure is needed",
@@ -41789,6 +43680,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001892",
   "q": "ADH (vasopressin) promotes water reabsorption in the collecting duct by:",
   "options": [
    "Blocking ENaC channels",
@@ -41811,6 +43703,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001893",
   "q": "Increased renal sympathetic nerve activity raises long-term arterial pressure primarily by:",
   "options": [
    "Stimulating renin release and increasing tubular sodium reabsorption",
@@ -41833,6 +43726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001894",
   "q": "A 58-year-old smoker with resistant hypertension has an abdominal bruit and worsening renal function after starting an ACE inhibitor. Serum potassium is low. The most likely diagnosis is:",
   "options": [
    "Essential hypertension",
@@ -41855,6 +43749,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001895",
   "q": "The juxtaglomerular apparatus, which regulates renin release and tubuloglomerular feedback, consists of:",
   "options": [
    "Podocytes, mesangium, and Bowman's capsule",
@@ -41877,6 +43772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001896",
   "q": "When NaCl delivery to the macula densa decreases (as in reduced GFR), the macula densa signals:",
   "options": [
    "Afferent arteriolar constriction only",
@@ -41899,6 +43795,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001897",
   "q": "Why can't the arterial baroreceptor reflex correct chronic hypertension?",
   "options": [
    "Baroreceptors are destroyed by high pressure",
@@ -41921,6 +43818,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001898",
   "q": "Excess mineralocorticoid (as in primary hyperaldosteronism or heavy licorice ingestion) causes hypertension mainly through:",
   "options": [
    "Renal sodium and water retention expanding extracellular fluid volume",
@@ -41943,6 +43841,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001899",
   "q": "Thiazide diuretics lower arterial pressure in hypertension primarily by:",
   "options": [
    "Direct arteriolar dilation",
@@ -41965,6 +43864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001900",
   "q": "A healthy young man has a heart rate of 72 beats/min and a stroke volume of 70 mL. His cardiac output is approximately:",
   "options": [
    "5.0 L/min",
@@ -41987,6 +43887,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001901",
   "q": "Cardiac index (cardiac output per square meter of body surface area) is used instead of raw cardiac output because:",
   "options": [
    "It is easier to measure",
@@ -42009,6 +43910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001902",
   "q": "The Frank-Starling law of the heart states that:",
   "options": [
    "Heart rate increases with exercise",
@@ -42031,6 +43933,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001903",
   "q": "Venous return to the heart is determined by the pressure gradient between the mean systemic filling pressure and the right atrial pressure, divided by the resistance to venous return. If mean systemic filling pressure is 7 mmHg, right atrial pressure is 2 mmHg, and resistance is 1 mmHg.min/L, venous return is:",
   "options": [
    "9 L/min",
@@ -42053,6 +43956,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001904",
   "q": "Mean systemic filling pressure (normally about 7 mmHg) is increased by:",
   "options": [
    "Blood transfusion and sympathetic venoconstriction",
@@ -42075,6 +43979,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001905",
   "q": "On the Guyton cardiac output curve, when right atrial pressure rises above about 4 mmHg, further increases in atrial pressure produce little additional cardiac output because:",
   "options": [
    "The heart stops beating",
@@ -42097,6 +44002,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001906",
   "q": "Maximal sympathetic stimulation shifts the cardiac output curve:",
   "options": [
    "Downward and rightward",
@@ -42119,6 +44025,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001907",
   "q": "After acute loss of 1 liter of blood, the venous return curve shifts leftward (lower MSFP) and sympathetic activation shifts the cardiac output curve upward. The net effect on the circulatory operating point is:",
   "options": [
    "Markedly increased cardiac output",
@@ -42141,6 +44048,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001908",
   "q": "During maximal exercise in a healthy young adult, cardiac output can rise to approximately:",
   "options": [
    "20-25 L/min (4-5 times resting)",
@@ -42163,6 +44071,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001909",
   "q": "Which condition can produce a HIGH cardiac output state that may progress to high-output heart failure?",
   "options": [
    "Cardiac tamponade",
@@ -42185,6 +44094,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001910",
   "q": "In cardiac tamponade, fluid in the pericardial sac compresses the heart. The characteristic hemodynamic finding is:",
   "options": [
    "Low right atrial pressure",
@@ -42207,6 +44117,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001911",
   "q": "At extremely high heart rates (e.g., 220 beats/min), cardiac output may paradoxically fall because:",
   "options": [
    "Contractility decreases",
@@ -42229,6 +44140,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001912",
   "q": "At rest, which organs receive the largest fractions of cardiac output?",
   "options": [
    "Liver/splanchnic bed, kidneys, skeletal muscle, and brain share the bulk; the coronary circulation receives about 4-5%",
@@ -42251,6 +44163,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001913",
   "q": "During normal inspiration, venous return to the right heart transiently increases because:",
   "options": [
    "The heart beats faster",
@@ -42273,6 +44186,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001914",
   "q": "During walking, venous return from the legs is augmented by the skeletal muscle pump. This mechanism requires:",
   "options": [
    "Arterial pulsation only",
@@ -42295,6 +44209,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001915",
   "q": "Rapid transfusion of 1 liter of blood in a normovolemic patient will:",
   "options": [
    "Raise mean systemic filling pressure and increase venous return",
@@ -42317,6 +44232,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001916",
   "q": "Positive inotropic agents such as catecholamines increase myocardial contractility mainly by:",
   "options": [
    "Decreasing heart rate",
@@ -42339,6 +44255,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001917",
   "q": "In compensated hemorrhage, venous return is defended by all of the following EXCEPT:",
   "options": [
    "Sympathetic venoconstriction raising MSFP",
@@ -42361,6 +44278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001918",
   "q": "Normal mean right atrial pressure is approximately:",
   "options": [
    "7 mmHg",
@@ -42383,6 +44301,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001919",
   "q": "In a patient with a low cardiac output but normal arterial oxygen content, tissue oxygen extraction:",
   "options": [
    "Increases, widening the arteriovenous oxygen difference",
@@ -42405,6 +44324,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001920",
   "q": "During maximal exercise, blood flow to active skeletal muscle can increase to about:",
   "options": [
    "20 times resting flow",
@@ -42427,6 +44347,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001921",
   "q": "During heavy exercise, blood flow to the splanchnic organs and kidneys:",
   "options": [
    "Increases markedly",
@@ -42449,6 +44370,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001922",
   "q": "The maximal cardiac output of an elite endurance athlete may reach:",
   "options": [
    "10 L/min",
@@ -42471,6 +44393,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001923",
   "q": "The left anterior descending (LAD) coronary artery is clinically the most important coronary branch because:",
   "options": [
    "It supplies the SA node",
@@ -42493,6 +44416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001924",
   "q": "Blood flow in the left coronary artery is markedly phasic, falling to near zero during systole. This occurs because:",
   "options": [
    "Systolic contraction compresses the intramyocardial vessels, especially in the subendocardium",
@@ -42515,6 +44439,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001925",
   "q": "Compared with the left coronary artery, right coronary blood flow is less phasic (flows well in systole too) because:",
   "options": [
    "The right coronary has no branches",
@@ -42537,6 +44462,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001926",
   "q": "The primary metabolic mediator matching coronary blood flow to myocardial oxygen demand is:",
   "options": [
    "Norepinephrine",
@@ -42559,6 +44485,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001927",
   "q": "At rest the heart extracts about 70-75% of the oxygen delivered by coronary blood (vs about 25% in most tissues). The physiological consequence is:",
   "options": [
    "The heart needs no blood flow increase in exercise",
@@ -42581,6 +44508,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001928",
   "q": "A 60-year-old man develops retrosternal pressure on climbing stairs, relieved within minutes by rest. ECG is normal at rest. This is most consistent with:",
   "options": [
    "Stable angina from fixed coronary stenosis with exertional supply-demand mismatch",
@@ -42603,6 +44531,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001929",
   "q": "Which feature distinguishes unstable angina from stable angina?",
   "options": [
    "Pain only on exertion",
@@ -42625,6 +44554,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001930",
   "q": "A 45-year-old woman has episodes of severe chest pain at rest, typically at night, with transient ST-segment elevation that resolves with sublingual nitroglycerin. Coronary angiography shows no fixed stenosis. Diagnosis:",
   "options": [
    "Stable angina",
@@ -42647,6 +44577,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001931",
   "q": "The most sensitive and specific blood marker for myocardial necrosis is:",
   "options": [
    "CK-MB",
@@ -42669,6 +44600,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001932",
   "q": "Sublingual nitroglycerin relieves angina primarily by:",
   "options": [
    "Venodilation reducing preload and myocardial oxygen demand, plus coronary dilation",
@@ -42691,6 +44623,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001933",
   "q": "Beta-blockers help angina and post-MI patients mainly by:",
   "options": [
    "Dilating coronary arteries",
@@ -42713,6 +44646,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001934",
   "q": "The earliest morphologic change in atherosclerosis is:",
   "options": [
    "Calcified plaque",
@@ -42735,6 +44669,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001935",
   "q": "During coronary hypoperfusion, the subendocardium suffers ischemia first because:",
   "options": [
    "It has the highest oxygen extraction",
@@ -42757,6 +44692,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001936",
   "q": "Tachycardia is particularly dangerous in coronary artery disease because:",
   "options": [
    "It shortens diastole, reducing coronary filling time while simultaneously increasing oxygen demand",
@@ -42779,6 +44715,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001937",
   "q": "Well-developed coronary collateral vessels are most likely to be found in:",
   "options": [
    "Acute plaque rupture",
@@ -42801,6 +44738,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001938",
   "q": "The three major determinants of myocardial oxygen consumption are:",
   "options": [
    "Blood glucose, cholesterol, and age",
@@ -42823,6 +44761,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001939",
   "q": "A 55-year-old diabetic man develops crushing retrosternal pain radiating to the left arm with sweating and nausea, lasting 45 minutes and unrelieved by rest. ECG shows ST elevation in anterior leads. The most likely diagnosis and immediate concern are:",
   "options": [
    "Stable angina; reassurance",
@@ -42845,6 +44784,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001940",
   "q": "In chronic heart failure, which compensatory mechanism initially maintains cardiac output but ultimately worsens the failure by increasing myocardial oxygen demand and promoting remodeling?",
   "options": [
    "Vagal withdrawal",
@@ -42867,6 +44807,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001941",
   "q": "A patient with left-sided heart failure develops dyspnea on exertion and pulmonary edema. Which hemodynamic change directly explains the transudation of fluid into alveoli?",
   "options": [
    "Increased pulmonary capillary hydrostatic pressure",
@@ -42889,6 +44830,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001942",
   "q": "Which finding distinguishes high-output cardiac failure from low-output failure?",
   "options": [
    "Low ejection fraction",
@@ -42911,6 +44853,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001943",
   "q": "In the Frank-Starling mechanism as applied to the failing heart, what happens when end-diastolic volume rises beyond the optimal sarcomere length (~2.2 µm)?",
   "options": [
    "Stroke volume keeps rising indefinitely",
@@ -42933,6 +44876,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001944",
   "q": "A 68-year-old with long-standing hypertension now has heart failure with preserved ejection fraction (HFpEF). The most likely underlying myocardial change is:",
   "options": [
    "Ventricular dilation with thin walls",
@@ -42955,6 +44899,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001945",
   "q": "Which neurohormonal system, activated in heart failure, causes BOTH vasoconstriction and aldosterone-mediated sodium/water retention?",
   "options": [
    "Natriuretic peptide system",
@@ -42977,6 +44922,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001946",
   "q": "Cardiac reserve is best defined as:",
   "options": [
    "The difference between resting and maximal cardiac output",
@@ -42999,6 +44945,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001947",
   "q": "A patient in acute decompensated heart failure has pink frothy sputum, crackles, and SpO2 82%. The immediate physiological goal of sitting upright and giving high-flow oxygen is to:",
   "options": [
    "Reduce preload and improve alveolar oxygenation",
@@ -43021,6 +44968,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001948",
   "q": "Which drug improves mortality in HFrEF primarily by blocking the maladaptive effects of chronic sympathetic activation?",
   "options": [
    "Digoxin",
@@ -43043,6 +44991,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001949",
   "q": "In right-sided heart failure, which sign reflects elevated systemic venous pressure?",
   "options": [
    "Pulmonary crackles",
@@ -43065,6 +45014,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001950",
   "q": "Digoxin helps in heart failure mainly by:",
   "options": [
    "Blocking beta receptors",
@@ -43087,6 +45037,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001951",
   "q": "A failing heart shows decreased ejection fraction with increased end-systolic volume. Which pressure-volume loop change is most characteristic?",
   "options": [
    "Loop shifts left with increased stroke volume",
@@ -43109,6 +45060,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001952",
   "q": "Cheyne-Stokes respiration in advanced heart failure is caused by:",
   "options": [
    "Metabolic acidosis",
@@ -43131,6 +45083,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001953",
   "q": "Which laboratory marker rises in heart failure due to ventricular wall stretch and promotes natriuresis?",
   "options": [
    "Troponin I",
@@ -43153,6 +45106,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001954",
   "q": "In cardiogenic shock complicating massive myocardial infarction, the primary hemodynamic defect is:",
   "options": [
    "Decreased systemic vascular resistance",
@@ -43175,6 +45129,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001955",
   "q": "Why do ACE inhibitors improve survival in heart failure with reduced ejection fraction?",
   "options": [
    "They directly increase contractility",
@@ -43197,6 +45152,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001956",
   "q": "A patient with chronic heart failure is on furosemide and develops muscle weakness with flattened T waves and prominent U waves on ECG. The most likely cause is:",
   "options": [
    "Hyperkalemia",
@@ -43219,6 +45175,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001957",
   "q": "Eccentric hypertrophy with chamber dilation in heart failure most often results from:",
   "options": [
    "Chronic pressure overload",
@@ -43241,6 +45198,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001958",
   "q": "In acute left heart failure, giving a venodilator such as nitroglycerin helps primarily by:",
   "options": [
    "Increasing contractility",
@@ -43263,6 +45221,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001959",
   "q": "Which statement about diastolic heart failure is correct?",
   "options": [
    "Ejection fraction is always below 40%",
@@ -43285,6 +45244,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001960",
   "q": "A 45-year-old painter presents with shoulder pain and weakness in lateral rotation of the arm. MRI shows a tear of one of the rotator cuff tendons. Which of the following muscles is most likely involved?",
   "options": [
    "Supraspinatus",
@@ -43309,6 +45269,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-001961",
   "q": "The lateral boundary of the cubital fossa is formed by which of the following muscles?",
   "options": [
    "Pronator teres",
@@ -43333,6 +45294,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-001962",
   "q": "The floor of the cubital fossa is formed by which of the following muscles?",
   "options": [
    "Biceps brachii and brachialis",
@@ -43357,6 +45319,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-001963",
   "q": "Subluxation of the radial head (nursemaid's elbow) commonly occurs due to sudden traction on the pronated forearm of a child, affecting which structure?",
   "options": [
    "Annular ligament",
@@ -43381,6 +45344,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-001964",
   "q": "The femoral canal transmits which structure?",
   "options": [
    "Femoral artery",
@@ -43405,6 +45369,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-001965",
   "q": "The obturator nerve injury leads to:",
   "options": [
    "Loss of thigh extension",
@@ -43429,6 +45394,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 4: Medial Side of Thigh"
  },
  {
+  "id": "fmu-001966",
   "q": "During intramuscular injection in the gluteal region, sciatic nerve injury is prevented by injecting:",
   "options": [
    "Lower medial quadrant",
@@ -43453,6 +45419,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-001967",
   "q": "The dorsalis pedis artery is a continuation of which artery?",
   "options": [
    "Posterior tibial artery",
@@ -43477,6 +45444,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-001968",
   "answer": 1,
   "explanation": "The pale-staining centre of a secondary lymphoid nodule is the germinal centre, where activated B lymphocytes proliferate and mature. The paracortex is the T-cell zone between nodules, not the pale centre itself.",
   "options": [
@@ -43499,6 +45467,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001969",
   "answer": 2,
   "explanation": "The paracortex is the T-lymphocyte zone of the lymph node and contains high endothelial venules through which lymphocytes enter from blood. Follicles are B-cell areas and do not contain HEVs.",
   "options": [
@@ -43521,6 +45490,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001970",
   "answer": 0,
   "explanation": "The periarteriolar lymphoid sheath (PALS) is the T-cell-rich sleeve around the central arteriole of splenic white pulp. Splenic cords and sinuses belong to the red pulp.",
   "options": [
@@ -43543,6 +45513,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001971",
   "answer": 1,
   "explanation": "Homologous chromosomes separate during meiosis I (reduction division), halving the chromosome number. Sister chromatids separate later, in meiosis II.",
   "options": [
@@ -43564,6 +45535,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001972",
   "answer": 3,
   "explanation": "Testosterone acts through androgen receptors on Sertoli cells, which then support spermatogenesis. Leydig cells produce testosterone but are regulated mainly by LH, not by their own androgen receptors.",
   "options": [
@@ -43586,6 +45558,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001973",
   "answer": 0,
   "explanation": "As the antrum expands, the oocyte is carried to one pole embedded in a mound of granulosa cells called the cumulus oophorus. The corona radiata is only the innermost layer directly around the zona pellucida.",
   "options": [
@@ -43608,6 +45581,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001974",
   "answer": 3,
   "explanation": "Primordial germ cells form in the epiblast (week 2), reside in the wall of the yolk sac (week 3), and begin migrating along the dorsal mesentery of the hindgut toward the developing gonads during the fourth week, arriving at the primitive gonads at the beginning of the fifth week (Langman, Medical Embryology, Ch. 2).",
   "options": [
@@ -43630,6 +45604,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001975",
   "answer": 0,
   "explanation": "Langerhans cells are the dendritic antigen-presenting cells of the epidermis. Merkel cells are touch receptors and melanocytes produce melanin; neither presents antigen.",
   "options": [
@@ -43650,6 +45625,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001976",
   "answer": 2,
   "explanation": "Repeated friction or stress produces an adventitious bursa, a fluid-filled sac that forms in connective tissue to reduce friction near joints and bony points.",
   "options": [
@@ -43673,6 +45649,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-001977",
   "answer": 2,
   "explanation": "IL-2, released by helper T cells, is the main growth factor driving proliferation of cytotoxic and regulatory (suppressor) T cells during an immune response.",
   "options": [
@@ -43693,6 +45670,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001978",
   "answer": 0,
   "explanation": "Neutrophils are the first recruited cells to reach an injured or infected site, arriving within hours to phagocytose bacteria. Resident macrophages are already in the tissue, but the first cells to arrive from the blood are neutrophils.",
   "options": [
@@ -43714,6 +45692,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001979",
   "answer": 4,
   "explanation": "The component of a muscle's pull acting at right angles to the long axis of the bone is the transaxial (rotatory) vector, which produces movement/rotation; the component along the axis only compresses the joint. The identical item in the keyed Batch 29 paper is keyed 'Transaxial Vector'.",
   "options": [
@@ -43738,6 +45717,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-001980",
   "answer": 4,
   "explanation": "Amniotic fluid is mainly fetal urine in later pregnancy, so bilateral renal agenesis (Potter sequence) is a classic primary cause of severe oligohydramnios. Esophageal and GI defects impair swallowing and tend to cause polyhydramnios instead.",
   "options": [
@@ -43760,6 +45740,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001981",
   "answer": 0,
   "explanation": "With ageing the dermis loses elastic fibres, and the lines produced over underlying muscles become permanent as expression (wrinkle) lines. Langer/tension lines follow collagen orientation and matter for incisions, while papillary lines form fingerprints.",
   "options": [
@@ -43784,6 +45765,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-001982",
   "answer": 0,
   "explanation": "Celiac disease blunts the intestinal villi and damages the microvillus brush border, sharply reducing absorptive surface. Stereocilia and kinocilia are found in the inner ear and reproductive tract, not the gut.",
   "options": [
@@ -43804,6 +45786,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001983",
   "answer": 1,
   "explanation": "The distal convoluted tubule is lined by simple cuboidal epithelium with few short microvilli, suited to active ion transport under aldosterone control.",
   "options": [
@@ -43825,6 +45808,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001984",
   "answer": 3,
   "explanation": "The vocal ligament is made of elastic tissue, allowing it to stretch and recoil during phonation. The other listed ligaments are mainly collagenous.",
   "options": [
@@ -43849,6 +45833,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-001985",
   "answer": 0,
   "explanation": "When villous capillaries link up with those of the chorionic plate and connecting stalk, the extraembryonic vascular system is established, later joining the embryonic circulation.",
   "options": [
@@ -43869,6 +45854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001986",
   "answer": 4,
   "explanation": "The palatine tonsil is covered by stratified squamous epithelium on its free surface and has only a partial capsule on its deep side, unlike the fully encapsulated lymph node and spleen.",
   "options": [
@@ -43891,6 +45877,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001987",
   "answer": 1,
   "explanation": "The bicarbonate-carbonic acid system is the principal buffer of plasma and extracellular fluid because both its components are regulated (CO2 by lungs, bicarbonate by kidneys).",
   "options": [
@@ -43912,6 +45899,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001988",
   "answer": 0,
   "explanation": "Cold exposure triggers sympathetic vasoconstriction in the skin, reducing blood flow to conserve core heat, which makes the hands pale, cold and numb.",
   "options": [
@@ -43932,6 +45920,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001989",
   "answer": 3,
   "explanation": "Polycythemia vera is a myeloproliferative disorder of a pluripotent stem cell, so platelets and WBCs rise along with red cell mass. In secondary polycythemia only the red cell line increases, driven by erythropoietin.",
   "options": [
@@ -43954,6 +45943,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001990",
   "answer": 2,
   "explanation": "Skilled, practised movements are controlled anticipatorily by feed-forward control, in which commands are issued in advance of feedback. This is the mechanism keyed in the source paper.",
   "options": [
@@ -43975,6 +45965,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001991",
   "answer": 1,
   "explanation": "Acute cellular rejection is mediated by cytotoxic T lymphocytes that directly attack and kill graft cells. Antibody-mediated (hyperacute) rejection occurs within minutes to hours instead.",
   "options": [
@@ -43996,6 +45987,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001992",
   "answer": 2,
   "explanation": "Screening detects disease early, before symptoms, so the Pap smear is secondary prevention. Primary prevention (e.g. HPV vaccination) stops the disease from occurring at all.",
   "options": [
@@ -44018,6 +46010,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001993",
   "answer": 2,
   "explanation": "Prioritising tasks is the core of time management in self-management; delegation hands tasks to others and multitasking splits attention rather than ranking tasks by importance.",
   "options": [
@@ -44038,6 +46031,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001994",
   "answer": 0,
   "explanation": "IL-2 is the principal T-cell growth factor; therapeutically it expands cytotoxic T-cell populations against the tumour.",
   "options": [
@@ -44060,6 +46054,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001995",
   "answer": 2,
   "explanation": "The small volume of donor plasma is diluted in the recipient's circulation, so donor antibodies rarely harm recipient cells; the damage comes from recipient antibodies attacking donor RBCs.",
   "options": [
@@ -44082,6 +46077,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001996",
   "answer": 2,
   "explanation": "Dehydration concentrates HbS inside red cells, so deoxygenated HbS polymerizes faster, sickling the cells that then block microvessels. Raised viscosity is a consequence, not the primary event.",
   "options": [
@@ -44102,6 +46098,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001997",
   "answer": 2,
   "explanation": "Hemidesmosomes anchor epithelial cells to the basement membrane via integrins. Desmosomes join neighbouring cells to each other, so their defect causes cell-to-cell separation instead.",
   "options": [
@@ -44124,6 +46121,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001998",
   "answer": 1,
   "explanation": "HbA1c reflects average blood glucose over the preceding 2-3 months (the red cell lifespan), so it can be high even when a single fasting sample is normal.",
   "options": [
@@ -44146,6 +46144,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-001999",
   "answer": 2,
   "explanation": "The cytoplasmic (inner) leaflet is rich in phosphatidylethanolamine and phosphatidylserine, whereas phosphatidylcholine and sphingomyelin dominate the outer leaflet (Harper's Illustrated Biochemistry). Phosphatidylinositol is present in the inner leaflet only in small amounts for signalling, so phosphatidylethanolamine is the predominant inner-leaflet phospholipid.",
   "options": [
@@ -44166,6 +46165,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002000",
   "answer": 0,
   "explanation": "Phosphatidylcholine (with sphingomyelin) is the main phospholipid of the outer leaflet; phosphatidylserine and phosphatidylinositol are concentrated in the inner leaflet.",
   "options": [
@@ -44188,6 +46188,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002001",
   "answer": 1,
   "explanation": "Negatively charged DNA wraps about 1.65 turns around a positively charged histone octamer (H2A, H2B, H3, H4 x2) held by electrostatic attraction; H1 sits outside on linker DNA.",
   "options": [
@@ -44210,6 +46211,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002002",
   "answer": 4,
   "explanation": "The lungs adjust pH within minutes by changing CO2 excretion; the kidneys are more powerful but take hours to days to alter bicarbonate handling.",
   "options": [
@@ -44232,6 +46234,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002003",
   "answer": 3,
   "explanation": "The kidneys provide the long-term control of acid-base balance by secreting H+ and reabsorbing/generating bicarbonate over hours to days.",
   "options": [
@@ -44253,6 +46256,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002004",
   "answer": 2,
   "explanation": "The Henderson-Hasselbalch equation expresses pH through the ratio of bicarbonate to dissolved CO2 (carbonic acid) in the bicarbonate buffer system.",
   "options": [
@@ -44273,6 +46277,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002005",
   "answer": 0,
   "explanation": "A low MCV with a raised RDW (anisocytosis) in a young woman is classic for iron deficiency. B12 deficiency gives a high MCV, and anaemia of chronic disease usually has a normal RDW.",
   "options": [
@@ -44294,6 +46299,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002006",
   "answer": 3,
   "explanation": "Thermogenin (UCP-1) in brown fat mitochondria uncouples oxidation from phosphorylation so energy is released as heat. Porin sits in the outer membrane, and ATP synthase couples, rather than uncouples, the gradient.",
   "options": [
@@ -44315,6 +46321,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002007",
   "answer": 4,
   "explanation": "Membranes are built from phospholipids, cholesterol and proteins, not nucleotides. Nucleotides serve in nucleic acids, energy transfer, signalling and coenzymes.",
   "options": [
@@ -44337,6 +46344,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002008",
   "answer": 3,
   "explanation": "Acid phosphatase is the marker enzyme of lysosomes. Succinate dehydrogenase marks mitochondria and glucose-6-phosphatase marks the endoplasmic reticulum.",
   "options": [
@@ -44358,6 +46366,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002009",
   "answer": 3,
   "explanation": "Connexin proteins assemble into connexons that form gap junction channels for direct cell-to-cell passage of ions and small molecules. Tight junctions use claudins and occludin instead.",
   "options": [
@@ -44379,6 +46388,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002010",
   "answer": 2,
   "explanation": "C3b is the major opsonin of the complement system; without it, bacteria are poorly coated and phagocytosis fails, causing recurrent infections.",
   "options": [
@@ -44400,6 +46410,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002011",
   "answer": 0,
   "explanation": "With normal neutrophil numbers, recurrent infections point to a functional killing defect of neutrophils (as in chronic granulomatous disease), not to a numerical deficiency.",
   "options": [
@@ -44421,6 +46432,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002012",
   "answer": 0,
   "explanation": "Elimination means interruption of transmission within a defined geographical area; eradication is the permanent worldwide reduction to zero, as with smallpox.",
   "options": [
@@ -44442,6 +46454,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002013",
   "answer": 2,
   "explanation": "Alkaline urine ionizes weak acids (e.g. salicylates, phenobarbital), trapping them in the tubule and speeding excretion; weak bases are trapped by acidic urine instead.",
   "options": [
@@ -44463,6 +46476,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002014",
   "answer": 0,
   "explanation": "Most drugs are absorbed by passive diffusion across the lipid membrane, so lipid solubility and ionization govern how readily they are absorbed.",
   "options": [
@@ -44485,6 +46499,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002015",
   "answer": 1,
   "explanation": "Curare (tubocurarine) is a non-depolarizing blocker of nicotinic receptors at the neuromuscular junction. Anticholinesterases block acetylcholine breakdown, the opposite type of action.",
   "options": [
@@ -44506,6 +46521,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002016",
   "answer": 2,
   "explanation": "During exercise, metabolic heat production rises faster than the body can lose it, so temperature climbs; the hypothalamic set point is not raised as it is in fever.",
   "options": [
@@ -44526,6 +46542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002017",
   "answer": 0,
   "explanation": "A granuloma is an organised collection of activated (epithelioid) macrophages, which fuse into multinucleated giant cells under Th1 cytokine control. Neutrophils dominate acute, not granulomatous, inflammation.",
   "options": [
@@ -44546,6 +46563,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002018",
   "answer": 1,
   "explanation": "Neutrophil hypersegmentation (more than 5 lobes) is an early, sensitive sign of megaloblastic anaemia from B12 or folate deficiency, reflecting impaired DNA synthesis.",
   "options": [
@@ -44567,6 +46585,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002019",
   "answer": 4,
   "explanation": "Turning a screwdriver uses alternate pronation and supination at the radioulnar joints, the only forearm movements that rotate the hand around its long axis.",
   "options": [
@@ -44591,6 +46610,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002020",
   "answer": 2,
   "explanation": "Skin colour is decided in the stratum basale, where melanocytes sit and transfer melanin to surrounding keratinocytes. The superficial layers only carry the pigment upward.",
   "options": [
@@ -44612,6 +46632,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002021",
   "answer": 4,
   "explanation": "The fine surface markings of skin form a lattice of creases dividing it into small polygonal fields; these surface pattern lines are the creases. Tension (Langer) lines instead follow dermal collagen direction.",
   "options": [
@@ -44636,6 +46657,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002022",
   "answer": 0,
   "explanation": "The nutrient artery is the diaphyseal artery: it pierces the shaft and divides into ascending and descending branches supplying the diaphysis and metaphysis.",
   "options": [
@@ -44659,6 +46681,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002023",
   "answer": 1,
   "explanation": "Primary centres of ossification appear in the mid-shaft before birth and form the diaphysis; secondary centres appear after birth and form the epiphyses.",
   "options": [
@@ -44681,6 +46704,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002024",
   "answer": 4,
   "explanation": "A pivot joint permits rotation around a vertical (longitudinal) axis, as at the median atlanto-axial and superior radioulnar joints.",
   "options": [
@@ -44705,6 +46729,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002025",
   "answer": 0,
   "explanation": "Calcification and bone formation inside injured muscle after a sprain/haematoma is heterotopic ossification (myositis ossificans), i.e. bone formed at an abnormal site.",
   "options": [
@@ -44728,6 +46753,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002026",
   "answer": 4,
   "explanation": "The xiphoid process remains cartilaginous for long and the xiphisternal joint typically fuses in the 30-40 year age group (around the 40th year), much later than the sternal body segments.",
   "options": [
@@ -44752,6 +46778,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002027",
   "answer": 1,
   "explanation": "Metaphyseal arteries make characteristic hair-pin bends near the growth plate before entering the metaphysis, which is why metaphyseal osteomyelitis localises there in children.",
   "options": [
@@ -44774,6 +46801,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002028",
   "answer": 1,
   "explanation": "Without fertilisation the corpus luteum of menstruation survives about 12-14 days and degenerates in the 2nd week after ovulation, becoming the corpus albicans.",
   "options": [
@@ -44796,6 +46824,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002029",
   "answer": 2,
   "explanation": "Spermatids do not divide; they only mature by spermiogenesis. Spermatogonia and spermatocytes still undergo mitotic/meiotic divisions.",
   "options": [
@@ -44818,6 +46847,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002030",
   "answer": 4,
   "explanation": "The zona pellucida keeps the blastocyst unattached while it travels down the tube; only after hatching from the zona (around day 5-6) can implantation occur.",
   "options": [
@@ -44840,6 +46870,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002031",
   "answer": 4,
   "explanation": "Each myotome divides into a dorsal epimere (back muscles) and a ventral hypomere (body-wall and limb muscles), so myotomes give rise to both divisions.",
   "options": [
@@ -44862,6 +46893,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002032",
   "answer": 2,
   "explanation": "The intraembryonic coelom appears within the lateral plate mesoderm and splits it into somatic (parietal) and splanchnic (visceral) layers.",
   "options": [
@@ -44884,6 +46916,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002033",
   "answer": 4,
   "explanation": "A midline sacral tumour containing all three germ layers in a newborn is a sacrococcygeal teratoma, arising from remnants of the primitive streak at the coccygeal region.",
   "options": [
@@ -44906,6 +46939,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002034",
   "answer": 3,
   "explanation": "The embryonic period of organogenesis (about weeks 3-8, keyed 4th-8th in the source) is when teratogen exposure produces major structural anomalies; exposure in the first 2 weeks usually causes death or no effect.",
   "options": [
@@ -44928,6 +46962,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002035",
   "answer": 0,
   "explanation": "In the first trimester the crown-rump length is the most accurate ultrasound measurement for gestational age; femur length and head circumference become more useful later.",
   "options": [
@@ -44950,6 +46985,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002036",
   "answer": 1,
   "explanation": "At 24-26 weeks the lungs are still in the canalicular stage and type II pneumocytes make too little surfactant, so respiratory distress makes survival very unlikely.",
   "options": [
@@ -44972,6 +47008,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002037",
   "answer": 4,
   "explanation": "Low maternal AFP is associated with Down syndrome (and trisomy 18), whereas raised AFP points to open neural tube defects and abdominal wall defects.",
   "options": [
@@ -44994,6 +47031,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002038",
   "answer": 2,
   "explanation": "Primary villi (trophoblast only) become secondary villi when extraembryonic mesoderm grows into them as a core; they become tertiary villi once fetal vessels develop inside.",
   "options": [
@@ -45016,6 +47054,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002039",
   "answer": 1,
   "explanation": "As the capsularis is stretched and pressed against the parietalis during the 2nd trimester, its blood supply fails and the decidua capsularis degenerates and disappears.",
   "options": [
@@ -45038,6 +47077,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002040",
   "answer": 0,
   "explanation": "A denticulate suture has margins with alternating tooth-like projections and depressions (e.g. lambdoid region). A serrate suture has saw-like bevelled edges, as in the sagittal suture.",
   "options": [
@@ -45062,6 +47102,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002041",
   "answer": 2,
   "explanation": "Type I alveolar cells are extremely thin simple squamous cells forming most of the alveolar lining and the air-blood barrier.",
   "options": [
@@ -45084,6 +47125,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002042",
   "answer": 3,
   "explanation": "Daily training increases the size of existing muscle fibres (hypertrophy) because adult skeletal muscle fibres cannot divide to produce hyperplasia.",
   "options": [
@@ -45105,6 +47147,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002043",
   "answer": 0,
   "explanation": "A bursa is a fibrous sac lined by synovial membrane and filled with synovial fluid, placed where tendons or muscles glide over bone or skin to reduce friction.",
   "options": [
@@ -45129,6 +47172,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002044",
   "answer": 0,
   "explanation": "An aponeurosis is a flat sheet of regularly arranged collagen fibres that attaches muscle to bone over a broad area, e.g. the external oblique aponeurosis.",
   "options": [
@@ -45153,6 +47197,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002045",
   "answer": 1,
   "explanation": "In venous blood, CO2 hydration produces bicarbonate that leaves the red cell in exchange for chloride entering (the chloride shift/Hamburger phenomenon), so venous RBCs contain more chloride than arterial ones.",
   "options": [
@@ -45175,6 +47220,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002046",
   "answer": 1,
   "explanation": "Carrier and channel proteins span the lipid bilayer, so they are integral (intrinsic) membrane proteins; peripheral proteins sit on the surface and buffer/signal proteins do not form transport pathways.",
   "options": [
@@ -45197,6 +47243,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002047",
   "answer": 0,
   "explanation": "The INR was introduced to standardise prothrombin time results between laboratories using different thromboplastin reagents, especially for warfarin monitoring.",
   "options": [
@@ -45219,6 +47266,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002048",
   "answer": 1,
   "explanation": "In the resting state the interior negativity holds the voltage-gated sodium channel's activation gate — located toward the outside of the membrane — tightly closed, as described by Guyton.",
   "options": [
@@ -45241,6 +47289,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002049",
   "answer": 1,
   "explanation": "The Na-K ATPase behaves as a reversible enzyme whose rate is governed largely by the relative availability of ATP and ADP (and intracellular Na+), speeding up when ADP accumulates.",
   "options": [
@@ -45263,6 +47312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002050",
   "answer": 2,
   "explanation": "Parasympathetic activity conserves energy and does not generate metabolic heat; heat comes from muscle contraction, basal metabolism, thyroid/growth hormones and the thermic effect of food.",
   "options": [
@@ -45285,6 +47335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002051",
   "answer": 1,
   "explanation": "Radiation is the major route of heat loss at rest; all objects above absolute zero emit electromagnetic radiation, and the body radiates more than it receives in a cool environment.",
   "options": [
@@ -45307,6 +47358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002052",
   "answer": 1,
   "explanation": "Sympathetic nerves to brown fat release norepinephrine, which switches on thermogenin (uncoupling protein-1) expression and non-shivering thermogenesis.",
   "options": [
@@ -45329,6 +47381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002053",
   "answer": 4,
   "explanation": "Internal cold receptors are distributed in the spinal cord, abdominal viscera and around the great veins, so all the listed deep sites contribute — the keyed collective answer is retained.",
   "options": [
@@ -45351,6 +47404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002054",
   "answer": 0,
   "explanation": "Guyton defines the feedback gain of the temperature control system as (change in environmental temperature / change in core temperature) minus 1.",
   "options": [
@@ -45373,6 +47427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002055",
   "answer": 1,
   "explanation": "Bacterial pyrogens reset the hypothalamic thermostat to a higher set point; the body then shivers and vasoconstricts to raise temperature to that new level, producing fever.",
   "options": [
@@ -45395,6 +47450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002056",
   "answer": 1,
   "explanation": "Prothrombin activator is a complex of activated factor X with factor V, platelet phospholipids and Ca2+, formed at the end of the intrinsic/extrinsic pathways; it converts prothrombin to thrombin.",
   "options": [
@@ -45417,6 +47473,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002057",
   "answer": 1,
   "explanation": "Human leukocyte antigens (HLA/MHC) are the dominant epitopes recognised in graft rejection; matching them is the basis of tissue typing before transplantation.",
   "options": [
@@ -45439,6 +47496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002058",
   "answer": 2,
   "explanation": "Claudins are the backbone proteins of tight junctions and determine their seal and charge selectivity. Connexin belongs to gap junctions, not occluding junctions.",
   "options": [
@@ -45461,6 +47519,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002059",
   "answer": 2,
   "explanation": "Disuse atrophy after prolonged bed rest is executed mainly by lysosomal autophagy (with the ubiquitin-proteasome system), which breaks down the muscle cell's own structures.",
   "options": [
@@ -45483,6 +47542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002060",
   "answer": 2,
   "explanation": "The alternative pathway is activated directly by microbial polysaccharides (e.g. endotoxin) without any antibody, unlike the classical pathway which needs antigen-antibody complexes.",
   "options": [
@@ -45505,6 +47565,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002061",
   "answer": 0,
   "explanation": "Succinyl-CoA and glycine condense (ALA synthase, the rate-limiting step) inside mitochondria; the middle steps are cytosolic and the final steps return to mitochondria.",
   "options": [
@@ -45527,6 +47588,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002062",
   "answer": 1,
   "explanation": "Glycophorin is the major sialoglycoprotein spanning the red cell membrane, carrying most of its surface negative charge and blood-group antigens.",
   "options": [
@@ -45548,6 +47610,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002063",
   "answer": 1,
   "explanation": "When a patient develops transference toward the physician, the professional response is to discuss it and seek help/guidance from a colleague rather than avoiding, discharging or becoming harsh with the patient.",
   "options": [
@@ -45570,6 +47633,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002064",
   "answer": 3,
   "explanation": "Low haemoglobin with low ferritin (empty iron stores) and high TIBC (more transferrin made to capture iron) is the classic biochemical pattern of iron deficiency anaemia.",
   "options": [
@@ -45592,6 +47656,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002065",
   "answer": 0,
   "explanation": "Heparin works by binding antithrombin III and greatly accelerating its inactivation of thrombin and factor Xa.",
   "options": [
@@ -45614,6 +47679,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002066",
   "answer": 1,
   "explanation": "Rising oestrogen from the mature follicle switches to positive feedback on the pituitary, eliciting the mid-cycle LH surge that triggers ovulation.",
   "options": [
@@ -45636,6 +47702,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002067",
   "answer": 4,
   "explanation": "During gastrulation the disc grows mainly by cranial-caudal elongation while the primitive streak stays relatively constant in size, effectively shifting caudally.",
   "options": [
@@ -45658,6 +47725,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002068",
   "answer": 0,
   "explanation": "The chorion consists of extraembryonic somatic mesoderm lined by the two trophoblast layers (cyto- and syncytiotrophoblast).",
   "options": [
@@ -45680,6 +47748,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002069",
   "answer": 4,
   "explanation": "Where hypoblast cells become tall and columnar they form the prochordal (prechordal) plate, marking the future mouth region and the cranial end of the disc.",
   "options": [
@@ -45702,6 +47771,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002070",
   "answer": 3,
   "explanation": "A gestational sac can be detected by transabdominal ultrasound at about the 5th week of pregnancy (earlier by transvaginal scan).",
   "options": [
@@ -45724,6 +47794,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002071",
   "answer": 2,
   "explanation": "Mesoblast (mesenchyme) passing through the primitive streak forms the intraembryonic (embryonic) mesoderm; cells that remain outside form extraembryonic mesoderm.",
   "options": [
@@ -45746,6 +47817,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002072",
   "answer": 0,
   "explanation": "Mesenchymal cells from the primitive streak migrate cranially on each side of the notochordal process and around the prechordal plate. They meet cranially to form cardiogenic mesoderm in the cardiogenic area, where the heart primordium develops. The prechordal plate itself is the midline area they pass around, not what they develop into.",
   "options": [
@@ -45768,6 +47840,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002073",
   "answer": 1,
   "explanation": "Somites first appear at about day 20 at the cranial end, in the future occipital region, and then form in a craniocaudal sequence.",
   "options": [
@@ -45790,6 +47863,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002074",
   "answer": 0,
   "explanation": "The fetal placenta attaches to the maternal decidua through the outer cytotrophoblast shell that covers the chorionic sac and anchors the stem villi.",
   "options": [
@@ -45812,6 +47886,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002075",
   "answer": 1,
   "explanation": "One placenta with two amniotic sacs is a monochorionic-diamniotic pregnancy, which only monozygotic twins (splitting at the blastocyst stage) can produce; dizygotic twins always have two placentas (which may fuse but remain dichorionic).",
   "options": [
@@ -45834,6 +47909,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002076",
   "answer": 2,
   "explanation": "The actin microfilament network anchored to urothelial plaques lets the bladder lining fold and unfold as it stretches and relaxes. (Stem as in source paper.)",
   "options": [
@@ -45856,6 +47932,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002077",
   "answer": 3,
   "explanation": "Actin filaments of microvilli interact with myosin II in the terminal web, giving microvilli a gentle oscillatory contractile movement that keeps the brush border active.",
   "options": [
@@ -45878,6 +47955,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002078",
   "answer": 1,
   "explanation": "Intestinal glands (crypts of Lieberkuhn) are simple straight tubular glands opening between the villi. Sweat glands are coiled tubular and uterine glands are branched tubular.",
   "options": [
@@ -45900,6 +47978,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002079",
   "answer": 1,
   "explanation": "Inactive fibroblast (fibrocyte) is the small ovoid connective-tissue cell with a small condensed rod-shaped nucleus. The active fibroblast is larger and spindle-shaped, with a large pale ovoid nucleus, prominent nucleolus and abundant rough endoplasmic reticulum for collagen synthesis.",
   "options": [
@@ -45922,6 +48001,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002080",
   "answer": 4,
   "explanation": "Beneath the capsule of a lymph node lies the subcapsular (marginal) sinus, which receives afferent lymph and separates capsule from cortical lymphoid tissue.",
   "options": [
@@ -45944,6 +48024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002081",
   "answer": 0,
   "explanation": "Type I epithelial reticular cells completely surround the cortical capillaries, forming the blood-thymus barrier sheath.",
   "options": [
@@ -45966,6 +48047,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002082",
   "answer": 4,
   "explanation": "Lymphoid tissue is densely packed with lymphocytes whose basophilic, ribosome-rich cytoplasm and dark nuclei give the basophilia; capsules, fibres and sinuses are pale by comparison.",
   "options": [
@@ -45988,6 +48070,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002083",
   "answer": 2,
   "explanation": "At the hair root the epithelial sheaths converge into the actively dividing hair matrix, whose cells produce the hair shaft. The papilla is the connective tissue core inside it.",
   "options": [
@@ -46010,6 +48093,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002084",
   "answer": 0,
   "explanation": "The clavicle is the classic example given for a dermal (exoskeletal) element incorporated into the skeleton; the other listed bones are endoskeletal (endochondral).",
   "options": [
@@ -46034,6 +48118,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002085",
   "answer": 3,
   "explanation": "Before skeletal maturity, epiphyseal and metaphyseal arteries do not anastomose across the growth (epiphyseal) plate, which is why the metaphysis is vulnerable to haematogenous osteomyelitis.",
   "options": [
@@ -46058,6 +48143,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002086",
   "answer": 1,
   "explanation": "The metopic (frontal) suture between the two halves of the frontal bone is present at birth and normally disappears (fuses) in childhood.",
   "options": [
@@ -46082,6 +48168,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 1: Introduction and Osteology"
  },
  {
+  "id": "fmu-002087",
   "answer": 4,
   "explanation": "In rotation the bone turns around its own long axis without changing the angle between the parts; flexion, extension, abduction and adduction all involve angulation.",
   "options": [
@@ -46106,6 +48193,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002088",
   "answer": 1,
   "explanation": "Ageing, obesity, narrowed joint space and osteophyte formation are the classic picture of osteoarthritis (degenerative joint disease), not the autoimmune synovitis of rheumatoid arthritis.",
   "options": [
@@ -46128,6 +48216,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002089",
   "answer": 1,
   "explanation": "The motor unit — one motor neuron plus all the muscle fibres it supplies — is the functional unit of skeletal muscle contraction. The sarcomere is the contractile unit and the muscle fibre the structural unit.",
   "options": [
@@ -46150,6 +48239,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002090",
   "answer": 3,
   "explanation": "While sitting, postural muscles hold position by isometric contraction — tension rises without change in muscle length or joint movement.",
   "options": [
@@ -46172,6 +48262,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002091",
   "answer": 4,
   "explanation": "Vasa vasorum are the tiny nutrient vessels within the walls (tunica adventitia/media) of large blood vessels themselves.",
   "options": [
@@ -46196,6 +48287,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002092",
   "answer": 0,
   "explanation": "The coronary arteries behave as functional end arteries: their anastomoses exist but are insufficient (potential anastomosis), so sudden blockage causes infarction.",
   "options": [
@@ -46220,6 +48312,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002093",
   "answer": 2,
   "explanation": "Blastomeres at the 4-cell stage are totipotent and genetically identical, so each would develop into a complete, genetically identical baby (the basis of identical twinning experiments).",
   "options": [
@@ -46242,6 +48335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002094",
   "answer": 1,
   "explanation": "The maturation-promoting factor is Cyclin B-CDK1; its activation at the G2-M boundary drives entry into mitosis. Cyclin D and E complexes act earlier, in G1 and at the G1-S transition.",
   "options": [
@@ -46264,6 +48358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002095",
   "answer": 3,
   "explanation": "The mid-cycle LH surge raises maturation-promoting factor (MPF) in the oocyte, completing meiosis I and starting meiosis II.",
   "options": [
@@ -46286,6 +48381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002096",
   "answer": 3,
   "explanation": "Prader-Willi syndrome results from microdeletion of the paternal copy of chromosome 15q11-13 (genomic imprinting); deletion of the maternal copy gives Angelman syndrome instead.",
   "options": [
@@ -46308,6 +48404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002097",
   "answer": 2,
   "explanation": "Embryonic stem cells are harvested from the inner cell mass (embryoblast) of the blastocyst, whose cells are pluripotent.",
   "options": [
@@ -46330,6 +48427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002098",
   "answer": 1,
   "explanation": "Coalescing spaces in the extraembryonic mesoderm form the chorionic (extraembryonic coelomic) cavity surrounding the amnion and yolk sac.",
   "options": [
@@ -46352,6 +48450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002099",
   "answer": 0,
   "explanation": "Guyton (Ch. 33): each differentiation inducer causes one type of committed stem cell to differentiate one or more steps toward a final adult blood cell. So they act on committed stem cells and the steps ahead (committed stem cell to CFU-E, CFU-E to proerythroblast, proerythroblast to basophilic, basophilic to polychromatophilic). Conversion of multipotent hematopoietic stem cells into committed stem cells happens before that stage, so it is the exception. Erythropoietin also stimulates CFU-E to differentiate into proerythroblasts, which is still a differentiation step.",
   "options": [
@@ -46374,6 +48473,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002100",
   "answer": 1,
   "explanation": "When B12/folate is deficient, maturation failure produces large, fragile red cells whose lifespan falls to about one-half to one-third of normal (Guyton).",
   "options": [
@@ -46396,6 +48496,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002101",
   "answer": 0,
   "explanation": "Endocrine glands are ductless and discharge hormones into the extracellular fluid/blood, whereas exocrine glands pour their secretions through ducts onto a surface.",
   "options": [
@@ -46418,6 +48519,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002102",
   "answer": 1,
   "explanation": "Sphingolipids of the membrane serve in protection, adhesion, junctions and signalling/recognition — not in cell movement, which depends on the cytoskeleton.",
   "options": [
@@ -46440,6 +48542,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002103",
   "answer": 3,
   "explanation": "Channel selectivity is set by both the diameter of the pore and the electrical charges lining it; water permeability alone does not select ions.",
   "options": [
@@ -46462,6 +48565,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002104",
   "answer": 1,
   "explanation": "Each gram of water evaporated from skin/respiratory surfaces removes about 0.58 kcal of heat, a major route of heat loss.",
   "options": [
@@ -46484,6 +48588,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002105",
   "answer": 2,
   "explanation": "TRP (transient receptor potential) cation channels in somatosensory neurons are the molecular sensors for hot and cold, mediating thermal sensation.",
   "options": [
@@ -46506,6 +48611,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002106",
   "answer": 1,
   "explanation": "Severe/prolonged cold paralyses vascular smooth muscle, so vessels passively dilate (cold vasodilation), which is why frozen parts become flushed and lose their protective vasoconstriction.",
   "options": [
@@ -46528,6 +48634,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002107",
   "answer": 1,
   "explanation": "Hyperpyrexia/heat stroke is treated immediately by rapid external cooling, e.g. a cold water (ice-water) bath, to bring core temperature down before organ damage occurs.",
   "options": [
@@ -46550,6 +48657,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002108",
   "answer": 4,
   "explanation": "Per Guyton, the platelet plug is especially effective at sealing the countless tiny vascular holes (petechial-sized openings) that develop daily, through platelet adhesion and aggregation.",
   "options": [
@@ -46572,6 +48680,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002109",
   "answer": 4,
   "explanation": "Streptococcal antigens cross-react (molecular mimicry) with joint and cardiac valve tissue, triggering the autoimmune rheumatic fever after pharyngitis.",
   "options": [
@@ -46594,6 +48703,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002110",
   "answer": 0,
   "explanation": "Histamine from mast cells dilates local vessels, increases capillary permeability and attracts WBCs — the basis of the allergic (wheal-and-flare) response.",
   "options": [
@@ -46616,6 +48726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002111",
   "answer": 4,
   "explanation": "Low Hb with low MCV, MCH and MCHC is microcytic hypochromic anaemia, most commonly iron deficiency. Thalassaemia also gives microcytosis but with a normal/high RBC count and different clinical picture.",
   "options": [
@@ -46638,6 +48749,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002112",
   "answer": 3,
   "explanation": "Steroid-secreting cells (e.g. adrenal cortex in Conn syndrome) are rich in smooth endoplasmic reticulum because steroid synthesis from cholesterol occurs there.",
   "options": [
@@ -46660,6 +48772,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002113",
   "answer": 3,
   "explanation": "Falling T3/T4 removes inhibitory feedback on the pituitary, so TSH rises — straightforward negative feedback control of the thyroid axis.",
   "options": [
@@ -46682,6 +48795,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002114",
   "answer": 1,
   "explanation": "A reticulocyte count of 24% with jaundice indicates massive compensatory red cell production for haemolysis — haemolytic anaemia. In aplastic anaemia and B12/iron deficiency reticulocytes are low.",
   "options": [
@@ -46704,6 +48818,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002115",
   "answer": 2,
   "explanation": "The selectivity filter of voltage-gated sodium channels is lined by negatively charged amino acid residues, which attract Na+ and exclude other ions.",
   "options": [
@@ -46726,6 +48841,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002116",
   "answer": 2,
   "explanation": "Stimulating the preoptic (heat-loss) area of the hypothalamus activates sweating and vasodilation to shed heat; shivering is driven from the posterior hypothalamus.",
   "options": [
@@ -46748,6 +48864,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002117",
   "answer": 0,
   "explanation": "Cancer cells lose contact inhibition and cell adhesion molecules, so they are less adhesive, invade surrounding tissue and metastasise; normal cells stay confined and anchored.",
   "options": [
@@ -46770,6 +48887,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002118",
   "answer": 1,
   "explanation": "Coated pits on the cell membrane are lined by clathrin, which drives receptor-mediated endocytosis; actin assists the invagination.",
   "options": [
@@ -46792,6 +48910,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002119",
   "answer": 1,
   "explanation": "Tissue hypoxia stimulates the kidneys to secrete erythropoietin, which drives red cell production in the bone marrow (HIF is the intracellular oxygen sensor upstream of this).",
   "options": [
@@ -46814,6 +48933,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002120",
   "answer": 4,
   "explanation": "Raised haematocrit in an otherwise well acclimatised young man reflects secondary polycythaemia (physiological response to high-altitude hypoxia), not polycythaemia vera (a neoplasm).",
   "options": [
@@ -46836,6 +48956,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002121",
   "answer": 1,
   "explanation": "Pernicious anaemia is B12 malabsorption from lack of intrinsic factor (autoimmune gastritis); glossitis, numbness/tingling and poor wound healing fit B12 deficiency.",
   "options": [
@@ -46858,6 +48979,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002122",
   "answer": 0,
   "explanation": "Per the source paper's key (Guyton's transfusion-reaction discussion), the usual immediate cause of death after a severe mismatched transfusion is circulatory shock from toxic reaction products and vasomotor collapse.",
   "options": [
@@ -46880,6 +49002,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002123",
   "answer": 1,
   "explanation": "Recipient antibodies agglutinate donor cells and activate complement, whose membrane attack complex punches holes and haemolyses the red cells.",
   "options": [
@@ -46902,6 +49025,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002124",
   "answer": 1,
   "explanation": "Heme is broken down to biliverdin and then bilirubin (from the porphyrin ring); bilirubin is carried to the liver for conjugation and excretion.",
   "options": [
@@ -46924,6 +49048,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002125",
   "answer": 2,
   "explanation": "B12 deficiency blocks methylmalonyl-CoA mutase, so methylmalonic acid accumulates and is elevated in serum — a marker that separates B12 deficiency from folate deficiency.",
   "options": [
@@ -46946,6 +49071,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002126",
   "answer": 2,
   "explanation": "Intrinsic factor is secreted by the parietal cells of the stomach and is essential for B12 absorption in the ileum.",
   "options": [
@@ -46968,6 +49094,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002127",
   "answer": 2,
   "explanation": "Vegetarians who avoid meat can still obtain vitamin B12 from animal products they do eat — eggs, milk and dairy — since plant foods contain essentially no B12.",
   "options": [
@@ -46990,6 +49117,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002128",
   "answer": 2,
   "explanation": "In the folate trap, folate accumulates as N5-methyl tetrahydrofolate, which cannot be recycled without B12 — this is why B12 deficiency causes a functional folate deficiency.",
   "options": [
@@ -47012,6 +49140,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002129",
   "answer": 4,
   "explanation": "Each heme iron stays in the ferrous (Fe2+) state and binds one O2 molecule reversibly; oxidation to Fe3+ (methaemoglobin) would make binding irreversible and useless.",
   "options": [
@@ -47034,6 +49163,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002130",
   "answer": 2,
   "explanation": "A right shift (from heat, CO2, H+ or 2,3-DPG) lowers haemoglobin's oxygen affinity, so more O2 is released — enhanced unloading — exactly where hard-working tissues need it.",
   "options": [
@@ -47056,6 +49186,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002131",
   "answer": 3,
   "explanation": "Increased 2,3-DPG binds deoxyhaemoglobin and stabilises the T state, shifting the curve right and increasing oxygen unloading to tissues.",
   "options": [
@@ -47078,6 +49209,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002132",
   "answer": 0,
   "explanation": "Respiratory alkalosis (low CO2, high pH — the Bohr effect in reverse) shifts the curve left: haemoglobin holds O2 more tightly and unloads less at the tissues.",
   "options": [
@@ -47100,6 +49232,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002133",
   "answer": 0,
   "explanation": "Onset before 1 year, transfusion dependence, Hb 5 g/dL and HbF raised to 65% (with absent HbA) define beta-thalassaemia major; in minor, Hb is near normal.",
   "options": [
@@ -47122,6 +49255,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002134",
   "answer": 2,
   "explanation": "The final step of heme synthesis inserts Fe2+ into protoporphyrin IX via ferrochelatase; its deficiency (or lead inhibition) makes protoporphyrin IX accumulate.",
   "options": [
@@ -47144,6 +49278,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002135",
   "answer": 0,
   "explanation": "Hepcidin, a liver peptide hormone, blocks ferroportin and thereby controls intestinal iron absorption and iron release from stores — the master regulator of iron homeostasis.",
   "options": [
@@ -47166,6 +49301,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002136",
   "answer": 0,
   "explanation": "Anaemia is Hb below 130 g/L in men and below 120 g/L in non-pregnant women (WHO), so the 120-130 g/L option is correct.",
   "options": [
@@ -47188,6 +49324,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002137",
   "answer": 0,
   "explanation": "Dietary iron exists as heme iron (from animal foods, absorbed well) and non-heme iron (from plant foods, absorbed poorly).",
   "options": [
@@ -47210,6 +49347,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002138",
   "answer": 1,
   "explanation": "Chronic menstrual blood loss depletes iron, giving the classic hypochromic microcytic picture of iron deficiency anaemia on the blood film.",
   "options": [
@@ -47232,6 +49370,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002139",
   "answer": 4,
   "explanation": "The membrane's primary job is selective barrier function — regulating entry and exit of substances; energy production and protein synthesis belong to mitochondria and ribosomes.",
   "options": [
@@ -47254,6 +49393,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002140",
   "answer": 3,
   "explanation": "In cholinergic crisis, excess acetylcholine acts on muscarinic receptors; M3 receptors work through the Gq-PLC-IP3 pathway (the source paper keys Gq).",
   "options": [
@@ -47276,6 +49416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002141",
   "answer": 2,
   "explanation": "The fluid mosaic membrane is fundamentally a lipid bilayer with embedded proteins; carbohydrates occur only as a minor glycocalyx component.",
   "options": [
@@ -47298,6 +49439,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002142",
   "answer": 1,
   "explanation": "Channel and carrier (transport) proteins span the membrane and move specific ions and molecules across it; receptors bind signals and anchor proteins attach to the cytoskeleton.",
   "options": [
@@ -47320,6 +49462,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002143",
   "answer": 0,
   "explanation": "The Golgi apparatus adds carbohydrate groups to proteins (glycoprotein formation) and packages secretory products; synthesis itself occurs on the rough ER.",
   "options": [
@@ -47342,6 +49485,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002144",
   "answer": 1,
   "explanation": "Allopurinol is the standard long-term (urate-lowering) treatment for chronic gout; it prevents further uric acid formation rather than treating the acute attack.",
   "options": [
@@ -47364,6 +49508,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002145",
   "answer": 4,
   "explanation": "Allopurinol (and its metabolite oxypurinol) inhibits xanthine oxidase, blocking conversion of hypoxanthine/xanthine to uric acid.",
   "options": [
@@ -47386,6 +49531,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002146",
   "answer": 0,
   "explanation": "Gout from uric acid overproduction is managed long-term with allopurinol, a xanthine oxidase inhibitor that cuts uric acid production.",
   "options": [
@@ -47408,6 +49554,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002147",
   "answer": 3,
   "explanation": "N6-methyladenosine (m6A) is the classic modified base found in mRNA. The others listed are largely synthetic or rare analogues.",
   "options": [
@@ -47430,6 +49577,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002148",
   "answer": 4,
   "explanation": "Histone H1 binds the linker DNA between nucleosomes (the 'beads on a string'), sealing the entry/exit DNA; H2A, H2B, H3 and H4 form the core octamer.",
   "options": [
@@ -47452,6 +49600,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002149",
   "answer": 3,
   "explanation": "Neat, professional attire signals professionalism and makes patients comfortable and trusting; it is not about fashion or hierarchy.",
   "options": [
@@ -47474,6 +49623,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002150",
   "answer": 2,
   "explanation": "Core clinical competence includes identifying and prioritising which problems need intervention first, not merely memorising rare diseases or avoiding counselling.",
   "options": [
@@ -47496,6 +49646,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002151",
   "answer": 3,
   "explanation": "Misreporting findings and hiding omissions is dishonesty — a lack of integrity. Documenting carefully and admitting mistakes show integrity instead.",
   "options": [
@@ -47518,6 +49669,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002152",
   "answer": 2,
   "explanation": "The doctor-patient relationship should be therapeutic (aimed at healing) and ethical (respecting autonomy, beneficence and confidentiality).",
   "options": [
@@ -47540,6 +49692,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002153",
   "answer": 2,
   "explanation": "In the mutual participation model (Szasz and Hollender), doctor and patient work as equals: the patient is fully informed and actively participates in care decisions.",
   "options": [
@@ -47562,6 +49715,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002154",
   "answer": 2,
   "explanation": "Romantic/affection-based involvement with a patient crosses professional boundaries and is unprofessional; empathy and collaboration are professional attitudes.",
   "options": [
@@ -47584,6 +49738,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002155",
   "answer": 0,
   "explanation": "When the doctor's own past experiences and emotions are projected onto the patient, it is countertransference; the reverse direction (patient onto doctor) is transference.",
   "options": [
@@ -47606,6 +49761,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002156",
   "answer": 1,
   "explanation": "The Henderson-Hasselbalch equation relates pH, pKa and the ionised:non-ionised ratio, so in pharmacology it determines a drug's ionization state (and hence absorption).",
   "options": [
@@ -47628,6 +49784,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002157",
   "answer": 1,
   "explanation": "Aspirin irreversibly acetylates platelet cyclooxygenase, blocking thromboxane A2 for the platelet's whole life (~7-10 days) — the basis of its antiplatelet use.",
   "options": [
@@ -47650,6 +49807,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002158",
   "answer": 3,
   "explanation": "Long-standing smoking irritates the bronchial epithelium, which adapts by changing from ciliated columnar to tougher stratified squamous epithelium — squamous metaplasia.",
   "options": [
@@ -47672,6 +49830,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002159",
   "answer": 0,
   "explanation": "Rapid onset after gastroenteritis with neutrophil-rich diarrhoea, fever and abdominal pain is acute (bacterial/infective) inflammation, not chronic or granulomatous disease.",
   "options": [
@@ -47694,6 +49853,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002160",
   "answer": 2,
   "explanation": "Koilonychia (spoon-shaped nails), cheilosis and low serum ferritin with hypochromic microcytic indices point to iron deficiency anaemia.",
   "options": [
@@ -47716,6 +49876,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002161",
   "answer": 3,
   "explanation": "Undigested food, diarrhoea and weight loss indicate malabsorption; untreated coeliac disease damages jejunal villi and prevents folate absorption.",
   "options": [
@@ -47738,6 +49899,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002162",
   "answer": 3,
   "explanation": "In anaemia of chronic disease, inflammatory cytokines raise hepcidin, which traps (sequesters) iron inside macrophages and blocks its release to the marrow.",
   "options": [
@@ -47760,6 +49922,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002163",
   "answer": 0,
   "explanation": "Antibodies produced by the person's own immune system after a vaccine give active immunity (long-lasting, with memory); ready-made antibody transfer is passive immunity.",
   "options": [
@@ -47782,6 +49945,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002164",
   "answer": 1,
   "explanation": "Vaccination prevents disease before it occurs — primary prevention. Screening/early detection is secondary, and treatment/rehabilitation are tertiary prevention.",
   "options": [
@@ -47804,6 +49968,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002165",
   "answer": 1,
   "explanation": "A group O mother has no A or B antigen to pass on, and an A father cannot supply a B allele either — so a group B child is impossible for this couple and maternity (as recorded) is excluded.",
   "options": [
@@ -47826,6 +49991,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002166",
   "answer": 2,
   "explanation": "Ground substance contains GAGs, proteoglycans and glycoproteins like fibronectin (and hyaluronan), but collagen belongs to the fibrous part of the matrix, not the ground substance.",
   "options": [
@@ -47848,6 +50014,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002167",
   "answer": 0,
   "explanation": "When one vessel is blocked or damaged, pre-existing anastomotic channels enlarge to carry blood around it — this is collateral circulation.",
   "options": [
@@ -47870,6 +50037,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002168",
   "answer": 2,
   "explanation": "Alpha-fetoprotein leaks from the open defect into amniotic fluid, so maternal AFP is HIGH in open neural tube defects; it is low in Down syndrome and trisomy 18.",
   "options": [
@@ -47891,6 +50059,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002169",
   "answer": 0,
   "explanation": "Sternocleidomastoid is a cruciate muscle: its fasciculi are crossed (two heads crossing), as listed by BD Chaurasia along with masseter and adductor magnus. Spiral/twisted arrangement is seen in trapezius, pectoralis major, latissimus dorsi and supinator.",
   "options": [
@@ -47914,6 +50083,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002170",
   "answer": 0,
   "explanation": "There are 31 pairs of spinal nerves: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and only 1 coccygeal pair.",
   "options": [
@@ -47938,6 +50108,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 3: Spinal Cord"
  },
  {
+  "id": "fmu-002171",
   "answer": 2,
   "explanation": "An AB father gives A or B and an AO mother gives A or O, so children can be AA, AO, BO or AB — never OO, because the father has no O allele.",
   "options": [
@@ -47959,6 +50130,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002172",
   "answer": 0,
   "explanation": "Ferrochelatase inserts iron (Fe2+) into the porphyrin ring (protoporphyrin IX) to form heme; copper and calcium play no such role.",
   "options": [
@@ -47979,6 +50151,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002173",
   "answer": 3,
   "explanation": "Erythropoietin is secreted mainly by the endothelial cells of peritubular capillaries of the kidney in response to hypoxia.",
   "options": [
@@ -48000,6 +50173,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002174",
   "answer": 0,
   "explanation": "During elbow flexion the deltoid steadies the shoulder joint so the prime mover can act efficiently — a muscle that fixes the proximal joint like this is a fixator.",
   "options": [
@@ -48023,6 +50197,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002175",
   "answer": 0,
   "explanation": "Incisions along cleavage (Langer) lines divide fewer collagen fibres, gap less and heal faster with a finer scar than incisions across the lines.",
   "options": [
@@ -48045,6 +50220,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002176",
   "answer": 0,
   "explanation": "Turner syndrome is monosomy of the sex chromosome: 45,XO — the patient has only one X and no second sex chromosome.",
   "options": [
@@ -48066,6 +50242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002177",
   "answer": 0,
   "explanation": "A placenta implanted in the lower uterine segment, covering or near the internal os, is placenta previa — a cause of painless antepartum haemorrhage. Accreta/percreta are abnormal adherence/invasion, not position.",
   "options": [
@@ -48086,6 +50263,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002178",
   "answer": 2,
   "explanation": "After delivery the uterus involutes by autolysis of muscle and removal of debris by macrophages, returning close to its pre-pregnancy size.",
   "options": [
@@ -48107,6 +50285,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002179",
   "answer": 1,
   "explanation": "Diabetes care is not glucose numbers alone — diet (medical nutrition therapy) is a pillar of management along with drugs and monitoring.",
   "options": [
@@ -48128,6 +50307,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002180",
   "answer": 3,
   "explanation": "The basal lamina's network-forming collagen is type IV collagen (with laminin); types I-III form fibrils elsewhere in connective tissue.",
   "options": [
@@ -48149,6 +50329,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002181",
   "answer": 2,
   "explanation": "The oesophagus is lined by non-keratinised stratified squamous epithelium (built to resist friction); epidermis is the keratinised variety, stomach/uterus are columnar.",
   "options": [
@@ -48170,6 +50351,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002182",
   "answer": 2,
   "explanation": "FISH uses fluorescent DNA probes to detect specific chromosomes (ploidy) and microdeletions in interphase or metaphase cells, faster and more targeted than full karyotyping.",
   "options": [
@@ -48192,6 +50374,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002183",
   "answer": 0,
   "explanation": "In primary hypothyroidism the failing gland lowers T3/T4, and loss of negative feedback makes pituitary TSH rise.",
   "options": [
@@ -48213,6 +50396,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002184",
   "answer": 1,
   "explanation": "A primary villus is a core of cytotrophoblast covered by syncytiotrophoblast; mesoderm enters only in the secondary villus stage.",
   "options": [
@@ -48234,6 +50418,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002185",
   "answer": 0,
   "explanation": "Heme synthesis is regulated in the liver at ALA synthase (repressed/inhibited by heme); in marrow the regulation differs, but 'liver' is the classic answer for overall haem regulation.",
   "options": [
@@ -48255,6 +50440,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002186",
   "answer": 1,
   "explanation": "Only ferrous iron (Fe++) is absorbed at the brush border of the duodenum (via DMT1); ferric iron must first be reduced.",
   "options": [
@@ -48276,6 +50462,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002187",
   "answer": 0,
   "explanation": "Heme from worn-out red cells is degraded by macrophages of the reticuloendothelial system (spleen, liver, marrow), producing biliverdin then bilirubin.",
   "options": [
@@ -48297,6 +50484,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002188",
   "answer": 0,
   "explanation": "In Pakistan, newborn polio vaccination prevents disease before it can occur — the definition of primary prevention (immunisation).",
   "options": [
@@ -48317,6 +50505,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002189",
   "answer": 2,
   "explanation": "Epiblast cells ingressing through the primitive node move cranially in the midline to form the notochordal process — the notochord.",
   "options": [
@@ -48338,6 +50527,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002190",
   "answer": 0,
   "explanation": "Bleeding gums running in the family (grandfather affected — X-linked pattern) points to haemophilia A, deficiency of clotting factor VIII.",
   "options": [
@@ -48358,6 +50548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002191",
   "answer": 2,
   "explanation": "C1 (with C2 and C4) belongs only to the classical pathway; the alternative and lectin pathways start without C1.",
   "options": [
@@ -48379,6 +50570,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002192",
   "answer": 1,
   "explanation": "A mutation that shows its effect in a single dose, even with a normal allele present, is by definition a dominant mutation.",
   "options": [
@@ -48400,6 +50592,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002193",
   "answer": 0,
   "explanation": "The amniotic cavity appears as a small space within the inner cell mass (epiblast layer of the embryoblast) of the blastocyst.",
   "options": [
@@ -48421,6 +50614,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002194",
   "answer": 0,
   "explanation": "The red pulp of the spleen consists of venous sinusoids separated by the splenic cords (cords of Billroth), where old red cells are filtered and destroyed.",
   "options": [
@@ -48442,6 +50636,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002195",
   "answer": 0,
   "explanation": "Paralysis affecting one side/one half of the body is described as unilateral (hemiplegia/hemiparesis pattern); bilateral means both sides.",
   "options": [
@@ -48465,6 +50660,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002196",
   "answer": 2,
   "explanation": "Phagocytic pseudopodia are built and moved by actin microfilaments (the paper loosely calls them 'filaments'; true intermediate filaments like desmin/vimentin give mechanical strength, not movement).",
   "options": [
@@ -48486,6 +50682,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002197",
   "answer": 1,
   "explanation": "A phagocyte throws out pseudopodial processes (pseudopods) that flow around and engulf the bacterium into a phagosome.",
   "options": [
@@ -48506,6 +50703,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002198",
   "answer": 1,
   "explanation": "Photosensitivity, blistering skin rash and urine that darkens on standing is porphyria cutanea tarda, from deficiency of uroporphyrinogen decarboxylase.",
   "options": [
@@ -48527,6 +50725,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002199",
   "answer": 0,
   "explanation": "Oxygen binds the Fe2+ of heme, and the iron is coordinated to the globin chain through the proximal histidine residue — the link between heme and globin.",
   "options": [
@@ -48548,6 +50747,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002200",
   "answer": 0,
   "explanation": "Carbon monoxide in cigarette smoke produces tissue hypoxia, which stimulates erythropoietin and raises the RBC count in smokers. (HIF is the intracellular sensor that mediates this, but smoke CO is the trigger asked here.)",
   "options": [
@@ -48569,6 +50769,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002201",
   "answer": 4,
   "explanation": "The thymus grows until puberty and then progressively involutes, its lymphoid tissue being replaced by fat in old age.",
   "options": [
@@ -48591,6 +50792,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002202",
   "answer": 0,
   "explanation": "Unconjugated bilirubin crossing the immature blood-brain barrier stains the basal ganglia and depresses reflexes/tone — kernicterus, a bilirubin encephalopathy of the newborn.",
   "options": [
@@ -48612,6 +50814,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002203",
   "answer": 0,
   "explanation": "Poor social interaction with a preserved, isolated skill (savant-like ability, e.g. piano) is the classic presentation of autism spectrum disorder.",
   "options": [
@@ -48632,6 +50835,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002204",
   "q": "If the tibial nerve is severed, which of the following muscles will still be able to flex the knee?",
   "options": [
    "Semimembranosus",
@@ -48655,6 +50859,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002205",
   "q": "Bone marrow biopsy is commonly done through which of the following?",
   "options": [
    "Iliac crest",
@@ -48677,6 +50882,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002206",
   "q": "High lactic acid inside muscle cells causes a low intracellular pH, which is regulated mainly by:",
   "options": [
    "Protein buffer",
@@ -48697,6 +50903,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002207",
   "q": "A patient feels good after talking to the doctor. The doctor has good:",
   "options": [
    "Communication skills",
@@ -48717,6 +50924,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002208",
   "q": "The metacarpal arteries (except the first) are branches of the:",
   "options": [
    "Dorsal palmar arch",
@@ -48741,6 +50949,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002209",
   "q": "The brachialis muscle is supplied by:",
   "options": [
    "Musculocutaneous nerve",
@@ -48763,6 +50972,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-002210",
   "q": "The amount of iron in milk, a cause of anaemia in infants fed mainly on milk, is:",
   "options": [
    "More",
@@ -48784,6 +50994,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002211",
   "q": "Polysaccharide on the surface of an infecting organism can activate the complement system directly in the absence of:",
   "options": [
    "Antigen, by the alternative pathway",
@@ -48806,6 +51017,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002212",
   "q": "Blood was transfused to a newborn baby, and the baby died after 8 weeks. The death is most likely due to:",
   "options": [
    "Hypovolemic shock",
@@ -48826,6 +51038,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002213",
   "q": "The best whole (complete) protein recommended for a malnourished child is:",
   "options": [
    "Milk",
@@ -48846,6 +51059,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002214",
   "q": "Clavicle transmits shock from the upper limb to:",
   "options": [
    "Axial skeleton",
@@ -48870,6 +51084,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002215",
   "q": "A 15-year-old boy presented to a doctor for routine medical checkup. During examination doctor found abnormally placed nipple along with absent anterior fold of axilla. Doctor labelled it as Poland syndrome. Absence of which of the following muscle is responsible for this condition?",
   "options": [
    "Deltoid",
@@ -48894,6 +51109,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002216",
   "q": "A patient presented to doctor with complaints of loss of power and sensory loss on dorsal aspects of arm and forearm. He has a history of mid shaft fracture of humerus in a road traffic accident 3 months back. Which of the following nerve is damaged?",
   "options": [
    "Axillary",
@@ -48918,6 +51134,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-002217",
   "q": "Anterior and posterior walls of axilla converge laterally to the lips of intertubercular sulcus and transmits the tendon of:",
   "options": [
    "Pectoralis major",
@@ -48942,6 +51159,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002218",
   "q": "Which of the following group of lymph nodes present along the subscapular artery?",
   "options": [
    "Anterior",
@@ -48966,6 +51184,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002219",
   "q": "A patient presented to a doctor with arm hanging by side with complaints of weakness of movement at the shoulder joint. He has the history of intramuscular injection by some local quack 2 days back. Which of the following structures is damaged?",
   "options": [
    "Axillary nerve",
@@ -48990,6 +51209,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002220",
   "q": "A 3-year-old boy brought to the emergency for refusal to move his right upper limb after fall while holding hand and walking with his older sister 2 hours earlier. On examination doctor found extended elbow with pronated forearm, any movement on elbow produced pain. Which of the following structure is injured?",
   "options": [
    "Interosseous membrane",
@@ -49014,6 +51234,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002221",
   "q": "Joint capsule of acromioclavicular joint is strengthened superiorly by the fibers of:",
   "options": [
    "Deltoid",
@@ -49038,6 +51259,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002222",
   "q": "Sudden severe tension on long extensor tendons may avulse parts of its attachment to the phalanx. This condition is known as:",
   "options": [
    "Tenosynovitis",
@@ -49062,6 +51284,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002223",
   "q": "Which of the following structure passes through Guyon's canal:",
   "options": [
    "Palmar cutaneous branch of ulnar nerve",
@@ -49086,6 +51309,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002224",
   "q": "Anterior interosseous membrane is pierced by:",
   "options": [
    "Anterior interosseous artery",
@@ -49110,6 +51334,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002225",
   "q": "In Erb's Duchenne paralysis, sensory loss will affect:",
   "options": [
    "Lateral side of arm",
@@ -49134,6 +51359,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002226",
   "q": "A patient came to doctor while holding his right upper limb with left hand. On asking he told about the weakness of limb. Doctor examined and found wrist drop. It occurs mostly at the level of:",
   "options": [
    "Cubital tunnel",
@@ -49158,6 +51384,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002227",
   "q": "Patient cannot abduct and adduct his 2nd to 4th fingers of a hand. And he also has clawing of the 4th and 5th finger, which nerve is involved:",
   "options": [
    "Anterior interosseous",
@@ -49182,6 +51409,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002228",
   "q": "A 20-year-old boy came to OPD with the swelling of the palm, he has a cut in the index finger, now the infection has spread to the radial side of the palm. Which one of the following spaces is related to the lateral side of the palm?",
   "options": [
    "Thenar",
@@ -49206,6 +51434,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002229",
   "q": "A patient presented to a doctor after falling on outstretched hand. X-ray showed dislocated carpal bone. Which one of the carpal bones is commonly dislocated?",
   "options": [
    "Lunate",
@@ -49230,6 +51459,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002230",
   "q": "A 25-year-old boy came to emergency after fall on outstretched hand. His wrist was swollen and was unable to perform movement on wrist joint. X-ray showed fracture of lower end of radius with distal segment displaced upward and backward. He labelled this fracture as:",
   "options": [
    "Pott's",
@@ -49254,6 +51484,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002231",
   "q": "The reference finger for adduction & abduction is:",
   "options": [
    "1st",
@@ -49278,6 +51509,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002232",
   "q": "Which segment of spinal nerves give dermatomal supply to the thumb:",
   "options": [
    "C4",
@@ -49302,6 +51534,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002233",
   "q": "When median cubital vein is absent, the vein of choice is basilic because of:",
   "options": [
    "It is short in length",
@@ -49326,6 +51559,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 7: Cutaneous Nerves, Superficial Veins and Lymphatic Drainage"
  },
  {
+  "id": "fmu-002234",
   "q": "The overhead abduction at the shoulder joint occurs mainly due to the action of:",
   "options": [
    "Levator scapulae",
@@ -49350,6 +51584,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-002235",
   "q": "While playing tennis the abrupt pronation with fully extended elbow causes tear of extensor muscles. The most commonly involved muscle is:",
   "options": [
    "Extensor digitorum",
@@ -49374,6 +51609,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002236",
   "q": "A 40-year-old male came to doctor that he was unable to make fist. While examination doctor noticed flattened medial border of forearm and while flexion at wrist produces abduction of hand. This is because of involvement of which nerve?",
   "options": [
    "Median nerve",
@@ -49398,6 +51634,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002237",
   "q": "The movement at the shoulder joint in the plane parallel to the glenoid cavity is:",
   "options": [
    "Flexion",
@@ -49422,6 +51659,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002238",
   "q": "The main bond of union between clavicle and manubrium is:",
   "options": [
    "Interclavicular ligament",
@@ -49446,6 +51684,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002239",
   "q": "While asking the patient to raise his both arms above the head and bring the two palms together shows intact:",
   "options": [
    "Deltoid",
@@ -49470,6 +51709,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002240",
   "q": "The posterior compartment of thigh is separated from medial compartment through:",
   "options": [
    "Medial intermuscular septum",
@@ -49494,6 +51734,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 7: Back of Thigh"
  },
  {
+  "id": "fmu-002241",
   "q": "A 60-year-old patient is presented with history of fall at home. On examination right leg is shortened, abducted and laterally rotated. Most likely this is caused by:",
   "options": [
    "Perthes disease",
@@ -49518,6 +51759,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002242",
   "q": "The ligament which prevent backward dislocation of hip joint while standing in erect posture and is strongest among all:",
   "options": [
    "Ischiofemoral",
@@ -49542,6 +51784,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002243",
   "q": "The transverse septa end as reinforcing transverse fibers that extend between medial malleolus and calcaneus to form?",
   "options": [
    "Plantar aponeurosis",
@@ -49566,6 +51809,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002244",
   "q": "A cricket player fell while playing in such a way that his foot abruptly everted. He was feeling severe pain. X-ray showed fracture of medial and lateral malleoli. Doctor examined and diagnosed rupture of deltoid ligament. This condition is called as:",
   "options": [
    "March fracture",
@@ -49590,6 +51834,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002245",
   "q": "Fracture of the head of talus resulting from heavy compression of sole of foot against the ground could result in non-functioning of:",
   "options": [
    "Lateral longitudinal arch",
@@ -49614,6 +51859,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002246",
   "q": "Impairment of plantar flexion and inversion of foot could result from damage of which muscle?",
   "options": [
    "Tibialis posterior",
@@ -49638,6 +51884,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002247",
   "q": "Damage/injury to which of the following muscle could result in weakened flexion of leg at knee joint and plantar flexion of foot at ankle joint?",
   "options": [
    "Soleus",
@@ -49662,6 +51909,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002248",
   "q": "After a lesion of the tibial part of the sciatic nerve, some active flexion may still be possible at the knee joint; the muscles responsible for this remaining flexion include which?",
   "options": [
    "Long head of biceps femoris",
@@ -49686,6 +51934,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 7: Back of Thigh"
  },
  {
+  "id": "fmu-002249",
   "q": "Walking on toes is called as:",
   "options": [
    "Talipes valgus",
@@ -49710,6 +51959,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 31: Female Reproductive Organs"
  },
  {
+  "id": "fmu-002250",
   "q": "A soldier came to doctor with complaints of severe pain in his foot. X-ray was done and doctor found fracture of metatarsals and label it as march fracture. In this condition which metatarsal will be affected?",
   "options": [
    "1 & 2",
@@ -49734,6 +51984,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002251",
   "q": "Lymph from the nail bed of big toe drains into:",
   "options": [
    "Lower vertical",
@@ -49758,6 +52009,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 11: Venous and Lymphatic Drainage; Segmental and Sympathetic Innervation; and Comparison of Lower and Upper Limbs"
  },
  {
+  "id": "fmu-002252",
   "q": "The root value of ankle jerk is:",
   "options": [
    "L4, 5",
@@ -49782,6 +52034,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 11: Venous and Lymphatic Drainage; Segmental and Sympathetic Innervation; and Comparison of Lower and Upper Limbs"
  },
  {
+  "id": "fmu-002253",
   "q": "A patient came to hospital after road traffic injury, doctor found rupture of tendon of Achilles. Treatment was given. On recovery which movement will be absent?",
   "options": [
    "Walking",
@@ -49806,6 +52059,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002254",
   "q": "A policeman who used to stand for a longer time advised by a doctor to often stretch his leg to prevent pooling of blood in veins mainly present beneath?",
   "options": [
    "Gastrocnemius",
@@ -49830,6 +52084,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002255",
   "q": "A 3-year-old child was brought to a doctor who has some congenital abnormalities of foot. Doctor examined and found dorsiflexed and everted foot. Doctor diagnosed it as:",
   "options": [
    "Foot drop",
@@ -49854,6 +52109,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 31: Female Reproductive Organs"
  },
  {
+  "id": "fmu-002256",
   "q": "Tarsal tunnel syndrome involve which nerve?",
   "options": [
    "Tibial",
@@ -49878,6 +52134,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002257",
   "q": "1st plantar interosseous is supplied by which nerve?",
   "options": [
    "Superficial branch of lateral plantar",
@@ -49902,6 +52159,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002258",
   "q": "The plantar venous network converge on medial border of foot and form marginal vein which is drained upward as?",
   "options": [
    "Dorsal metatarsal vein",
@@ -49926,6 +52184,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002259",
   "q": "The medial plantar nerve enters into sole by passing deep to flexor retinaculum and pierce?",
   "options": [
    "Adductor hallucis",
@@ -49949,6 +52208,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002260",
   "q": "When the foot is on the ground, the terminal phase of extension is associated with:",
   "options": [
    "Medial rotation of tibia",
@@ -49973,6 +52233,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002261",
   "q": "The Hunter's canal is located between?",
   "options": [
    "Vastus lateralis & medialis",
@@ -49997,6 +52258,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002262",
   "q": "Fracture of the groove on the under surface of sustentaculum tali of calcaneus bone can damage tendon of which muscle?",
   "options": [
    "Flexor digitorum",
@@ -50021,6 +52283,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002263",
   "q": "The boundary of ruffled border is known as clear zone which mainly contains:",
   "options": [
    "Collagen fibers",
@@ -50043,6 +52306,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002264",
   "q": "A histologist was observing a bone slide under electron microscope, he noticed ellipsoid cells with oval nucleus and few organelles. He labelled these cells as:",
   "options": [
    "Osteoblast",
@@ -50065,6 +52329,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002265",
   "q": "The irregular interval between the neighboring osteon contains which type of lamellae?",
   "options": [
    "Inner circumferential",
@@ -50087,6 +52352,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002266",
   "q": "Which layer of compact bone does NOT contain osteocytes?",
   "options": [
    "Inner circumferential",
@@ -50109,6 +52375,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002267",
   "q": "In one type of muscle, numerous gap junctions, desmosomes, and adherens junctions are specifically localized in which structures?",
   "options": [
    "Myofilaments",
@@ -50131,6 +52398,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002268",
   "q": "The adjacent smooth muscle fibers are connected through which junction:",
   "options": [
    "Gap",
@@ -50153,6 +52421,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002269",
   "q": "Which line bisect dark band in muscle?",
   "options": [
    "A band",
@@ -50175,6 +52444,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002270",
   "q": "Bony spicules of spongy bone is called as:",
   "options": [
    "Canaliculi",
@@ -50197,6 +52467,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002271",
   "q": "Which one is not a feature of achondroplasia:",
   "options": [
    "Dwarfism",
@@ -50219,6 +52490,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002272",
   "q": "Which type of mesoderm forms the vertebra?",
   "options": [
    "Lateral plate",
@@ -50241,6 +52513,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002273",
   "q": "A newborn was born with swelling on lower back. Doctor diagnosed it as case of meningomyelocele. In meningomyelocele which type of tissue is present?",
   "options": [
    "Skin",
@@ -50263,6 +52536,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002274",
   "q": "A researcher is studying the antioxidant properties of various vitamins. They observe that vitamin C plays a crucial role in regenerating another major antioxidant in its reduced form. Which of the following antioxidants is regenerated by vitamin C?",
   "options": [
    "Alpha-tocopherol",
@@ -50285,6 +52559,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002275",
   "q": "Vitamin D deficiency can lead to which of the following conditions in children?",
   "options": [
    "Osteocalcin",
@@ -50307,6 +52582,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002276",
   "q": "Which of the following enzymes is responsible for the conversion of 25-hydroxyvitamin D to its active form, 1,25-dihydroxyvitamin D, in the kidneys?",
   "options": [
    "25-hydroxylase",
@@ -50329,6 +52605,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002277",
   "q": "A 44-year-old male patient presents with fatigue, irritability, and numbness in his feet. Laboratory tests reveal a deficiency in coenzyme A (CoA). Given that pantothenic acid is a precursor for CoA, which of the following metabolic pathways would be directly impaired in this patient due to pantothenic acid deficiency?",
   "options": [
    "Conversion of pyruvate to acetate",
@@ -50351,6 +52628,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002278",
   "q": "Which of the following is the active form of vitamin A that is most directly involved in the visual cycle?",
   "options": [
    "Retinol",
@@ -50373,6 +52651,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002279",
   "q": "Based on axial ratio, proteins can be classified as fibrous and globular proteins. All the proteins are globular while the following is fibrous:",
   "options": [
    "Insulin",
@@ -50395,6 +52674,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002280",
   "q": "Protein denaturation refers to the loss of native structure it is important in biochemistry, medicine and biotechnology in which there is:",
   "options": [
    "The primary structure of protein is altered",
@@ -50417,6 +52697,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002281",
   "q": "It is an autosomal recessive disorder of microminerals affecting 1:35000 live births and results in hepatic and neurological symptoms. One of following minerals is involved:",
   "options": [
    "Co",
@@ -50439,6 +52720,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002282",
   "q": "It is an autosomal recessive disorder affecting 1:35000 live births and results in hepatic and neurological symptoms. The disorder is called:",
   "options": [
    "Menkes disease",
@@ -50461,6 +52743,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002283",
   "q": "It is an autosomal recessive disorder affecting 1:35000 live births and results in hepatic and neurological symptoms. The enzyme involved is:",
   "options": [
    "ATP7B",
@@ -50483,6 +52766,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002284",
   "q": "It is an autosomal recessive disorder affecting 1:35000 live births and results in hepatic and neurological symptoms. The treatment involves:",
   "options": [
    "Injectable iron",
@@ -50505,6 +52789,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002285",
   "q": "Smooth muscles of intestine differ from smooth muscles of blood vessels in response to nor-epinephrine that:",
   "options": [
    "Nor-epinephrine inhibits contraction of intestinal smooth muscles but promotes contraction in vascular smooth muscles",
@@ -50527,6 +52812,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002286",
   "q": "One of following is true:",
   "options": [
    "In concentric contraction: force < load",
@@ -50549,6 +52835,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002287",
   "q": "During one cross bridge cycle:",
   "options": [
    "ATP binds to actin binding site",
@@ -50571,6 +52858,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002288",
   "q": "Each acetylcholine gated channel has molecular weight of 275,000 and opens upon attachment of 2 ligand molecules to:",
   "options": [
    "2 alpha subunits",
@@ -50593,6 +52881,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002289",
   "q": "Malignant hyperthermia may be triggered by succinylcholine anesthesia in individuals with genetic aberration in:",
   "options": [
    "Calsequestrin receptor",
@@ -50615,6 +52904,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002290",
   "q": "Visceral smooth muscle differs from the skeletal muscle in that:",
   "options": [
    "It does not contain actin and myosin filaments",
@@ -50637,6 +52927,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002291",
   "q": "Which of the following statement is not true regarding the action potential?",
   "options": [
    "Abrupt or sudden in onset",
@@ -50659,6 +52950,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002292",
   "q": "Statement distinguishing graded potentials from action potentials is:",
   "options": [
    "Graded potentials are always excitatory, while action potentials can be either excitatory or inhibitory",
@@ -50681,6 +52973,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002293",
   "q": "The physiological significance of the refractory period is:",
   "options": [
    "Return of membrane potential to its resting state quickly",
@@ -50703,6 +52996,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002294",
   "q": "The voltage-gated sodium channels during the absolute refractory period are:",
   "options": [
    "Allowing continuous ion flow",
@@ -50725,6 +53019,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002295",
   "q": "The absolute refractory period occurs in the phase of the action potential:",
   "options": [
    "During the resting phase",
@@ -50747,6 +53042,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002296",
   "q": "A 75-year-old female falls from her bath-tub while taking bath and fractures her right radius (forearm bone). She was taken to the orthopedic surgeon who, after taking history and doing examination, informs her that her bones have become very weak and brittle and are more broken down than being replaced. The most likely condition this old lady is suffering from is:",
   "options": [
    "Arthritis",
@@ -50771,6 +53067,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002297",
   "q": "A 55-year-old male presents to surgical outdoor with localized bone pain, fever, and swelling in the lower leg for last one week. His blood tests reveal presence of increased inflammatory cells in the blood. Which of the following condition he is likely to have been suffering from?",
   "options": [
    "Arthritis",
@@ -50795,6 +53092,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002298",
   "q": "A violin player presents with pain, numbness, and paresthesia along the medial aspect of the forearm. He also experiences difficulty with abduction and medial rotation of the arm. While playing the violin, when he moves his arm backward and upward, his radial pulse becomes diminished. On examination, a bony projection arising from the cervical vertebra is noted, causing compression in the region of the scalene muscles. Which of the following structures is most likely compressed/affected?",
   "options": [
    "Inferior trunk of brachial plexus",
@@ -50818,6 +53116,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002299",
   "q": "Which structure passes through the caval opening with the inferior vena cava?",
   "options": [
    "Aorta",
@@ -50841,6 +53140,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002300",
   "q": "Which statement correctly describes the main bronchus in relation to tracheal bifurcation?",
   "options": [
    "At the level of T4/T5, the right main bronchus is more vertical.",
@@ -50864,6 +53164,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002301",
   "q": "A patient is brought to the hospital following a chest injury. The doctor diagnoses a pneumothorax with injury to the base of the neck. Which part of the lung is most likely damaged?",
   "options": [
    "Base",
@@ -50888,6 +53189,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002302",
   "q": "What is the best site for bone marrow biopsy?",
   "options": [
    "Sternal angle",
@@ -50912,6 +53214,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002303",
   "q": "A 70-year-old man is diagnosed with lung cancer near the cardiac notch. Which lobe of the lung will be removed?",
   "options": [
    "Inferior lobe of left lung",
@@ -50935,6 +53238,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002304",
   "q": "A \"Swiss cheese\" defect of the interventricular septum involves which part of the interventricular septum?",
   "options": [
    "Bulbar ridges",
@@ -50957,6 +53261,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002305",
   "q": "Failure of the spiral course of the aorticopulmonary septum leads to:",
   "options": [
    "Aorticopulmonary septal defect",
@@ -50979,6 +53284,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002306",
   "q": "The border between the diaphragmatic and sternocostal surfaces of the heart is formed by:",
   "options": [
    "Right ventricle",
@@ -51002,6 +53308,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002307",
   "q": "A patient sustains a knife wound at the left 5th intercostal space. Which part of the heart is most likely to be injured?",
   "options": [
    "Left atrium",
@@ -51026,6 +53333,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002308",
   "q": "During a heart transplant procedure, a surgeon inserts his left index finger into the transverse pericardial sinus, pulling forward on the two great vessels lying ventral to it. These two vessels are:",
   "options": [
    "Aorta and pulmonary trunk",
@@ -51049,6 +53357,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002309",
   "q": "In left heart dominance, the posterior interventricular artery arises from:",
   "options": [
    "Right coronary artery",
@@ -51072,6 +53381,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002310",
   "q": "In pericardiocentesis, the needle is inserted in which intercostal space to avoid injury to the pleural cavities?",
   "options": [
    "4th & 5th",
@@ -51096,6 +53406,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002311",
   "q": "The most common type of tracheoesophageal fistula is:",
   "options": [
    "Blind at both ends",
@@ -51117,6 +53428,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002312",
   "q": "Which structure is located within the intercalated discs of cardiac myocytes and allows direct electrical conductivity and rapid ion passage between adjacent heart muscle cells?",
   "options": [
    "Gap junctions",
@@ -51138,6 +53450,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002313",
   "q": "Which structure is the transition between the conducting and gaseous exchange pathways?",
   "options": [
    "Respiratory bronchioles",
@@ -51158,6 +53471,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002314",
   "q": "During a lung biopsy, it is found that the alveoli are made up of two types of cells: small squamous epithelial cells and some large cuboidal cells embedded between them. What is the function of the cuboidal cells?",
   "options": [
    "Gaseous exchange",
@@ -51180,6 +53494,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002315",
   "q": "A 45-year-old man presents with dizziness. ECG shows sinus rhythm, a PR interval of 0.26 second, and a normal QRS complex. Which normal physiological process is delayed?",
   "options": [
    "AV nodal conduction",
@@ -51200,6 +53515,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002316",
   "q": "A patient develops complete interruption of conduction through his Purkinje fibre system. The ventricles continue to generate a slow escape rhythm, but the QRS complexes are markedly wide. What is the physiological mechanism behind this?",
   "options": [
    "Rapid ventricular activation through intact Purkinje fibres",
@@ -51222,6 +53538,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002317",
   "q": "A person experiences brief dizziness after standing up from the supine position. Which rapid mechanism minimizes the fall in arterial pressure?",
   "options": [
    "Renin-angiotensin-aldosterone system",
@@ -51243,6 +53560,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002318",
   "q": "A patient presents with angina pectoris, but symptoms do not appear at rest. The appearance of chest pain specifically during exercise is due to:",
   "options": [
    "Inability to increase coronary blood flow to meet increased myocardial oxygen demand",
@@ -51264,6 +53582,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002319",
   "q": "A patient presents with pain localized to the left 5th intercostal space. Physical examination reveals a murmur heard loudest at the apex that radiates directly toward the left axilla. Which valvular pathology is the most likely cause?",
   "options": [
    "Mitral stenosis",
@@ -51286,6 +53605,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002320",
   "q": "A patient experiences acute severe asthma with bronchoconstriction and limited expiratory airflow. What primarily increases the work of breathing in this patient?",
   "options": [
    "Increased airway resistance requiring higher transpulmonary pressure gradients",
@@ -51307,6 +53627,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002321",
   "q": "A patient is diagnosed with aortic stenosis. Which feature regarding cardiac microanatomy or physiology explains compensation or structural characteristics associated with this valvular lesion?",
   "options": [
    "Presence of lymphatics in heart valves",
@@ -51328,6 +53649,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002322",
   "q": "A patient with carbon monoxide (CO) poisoning develops tissue hypoxia despite having a normal partial pressure of oxygen (PaO2). What is the primary explanation for this?",
   "options": [
    "CO binds hemoglobin with high affinity, reducing arterial oxygen content and shifting the oxygen-hemoglobin dissociation curve to the left",
@@ -51349,6 +53671,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002323",
   "q": "A patient with severe anemia maintains a normal systemic arterial pressure but develops increased blood flow to actively contracting skeletal muscle. Which local mechanism most directly mediates this increase in skeletal-muscle perfusion?",
   "options": [
    "Increased sympathetic vasoconstrictor activity in skeletal-muscle arterioles",
@@ -51371,6 +53694,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002324",
   "q": "A septic patient develops fever, metabolic acidosis, and increased oxygen demand by tissues. Which change in oxyhemoglobin facilitates oxygen unloading to tissues?",
   "options": [
    "Leftward shift due to decrease in temperature and H+ concentration",
@@ -51393,6 +53717,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002325",
   "q": "CO2 is mainly transported in the blood as:",
   "options": [
    "Carbaminohemoglobin",
@@ -51413,6 +53738,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002326",
   "q": "A 45-year-old man has an elevated plasma LDL cholesterol level although his diet does not contain much saturated fat. Genetic analysis reveals impaired LDL receptor functioning in hepatocytes. What is the biochemical cause of hypercholesterolemia?",
   "options": [
    "Enhanced LDL to HDL conversion",
@@ -51435,6 +53761,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002327",
   "q": "The number of substrate molecules converted to product per enzyme per minute is called:",
   "options": [
    "Vmax",
@@ -51456,6 +53783,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002328",
   "q": "Nitrates prevent angina by:",
   "options": [
    "Decreasing heart rate",
@@ -51476,6 +53804,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002329",
   "q": "A person presents with a blood pressure of 135/85 mmHg. What should be the primary prevention?",
   "options": [
    "Change in diet and salt intake",
@@ -51496,6 +53825,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002330",
   "q": "An old person with a smoking history presents with a respiratory disorder. Which of the following is a modifiable factor that can help prevent disease?",
   "options": [
    "Age",
@@ -51516,6 +53846,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002331",
   "q": "A 33-year-old man is found dead. His mouth and nose were tightly covered with tape. The reason is:",
   "options": [
    "Choking",
@@ -51538,6 +53869,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002332",
   "q": "A person is found dead near a theater. Autopsy reveals 300 mL of blood with a clot in the pericardial cavity and left-sided hemothorax. Dilatation of an aortic aneurysm is found to have ruptured near the heart region. What is the immediate mechanism responsible for death?",
   "options": [
    "Massive myocardial infarction",
@@ -51559,6 +53891,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002333",
   "q": "Statins inhibit cholesterol synthesis by inhibiting which enzyme?",
   "options": [
    "HMG-CoA reductase",
@@ -51580,6 +53913,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002334",
   "q": "Which one is the precursor of arachidonic acid?",
   "options": [
    "Alpha-linolenic acid",
@@ -51601,6 +53935,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002335",
   "q": "A patient with hypertrophy or dilation of the left ventricle presents with which types of hypertrophy, respectively?",
   "options": [
    "Concentric, eccentric hypertrophy",
@@ -51622,6 +53957,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002336",
   "q": "A patient presents with CNS degeneration and accumulation of GM2 gangliosides in the brain. Which enzyme is deficient?",
   "options": [
    "Hexosaminidase A",
@@ -51643,6 +53979,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002337",
   "q": "Gaucher disease is caused by deficiency of which enzyme, resulting in accumulation of glucocerebroside?",
   "options": [
    "Hexosaminidase A",
@@ -51664,6 +54001,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002338",
   "q": "What are the components of ceramide?",
   "options": [
    "Fatty acid + sphingosine",
@@ -51685,6 +54023,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002339",
   "q": "A patient develops a pneumothorax following an injury to the base of the neck. Which structure is most likely injured?",
   "options": [
    "Costodiaphragmatic recess",
@@ -51708,6 +54047,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-002340",
   "q": "Between glucokinase and hexokinase, which enzyme has a higher Km for glucose?",
   "options": [
    "Glucokinase",
@@ -51729,6 +54069,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002341",
   "q": "Which specialized muscle cells contain abundant glycogen and fewer myofibrils?",
   "options": [
    "Purkinje fibres",
@@ -51750,6 +54091,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002342",
   "q": "Which sphingophospholipid is a component of pulmonary surfactant?",
   "options": [
    "Cardiolipin",
@@ -51771,6 +54113,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002343",
   "q": "Which phospholipid is present exclusively in the inner mitochondrial membrane?",
   "options": [
    "Cardiolipin",
@@ -51792,6 +54135,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002344",
   "q": "In normal anatomical orientation during quiet respiration, the trachea divides at approximately:",
   "options": [
    "T2-T3",
@@ -51815,6 +54159,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002345",
   "q": "The laryngeal ventricles are associated with:",
   "options": [
    "True vocal cords only",
@@ -51839,6 +54184,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 16: Larynx"
  },
  {
+  "id": "fmu-002346",
   "q": "Which cells produce surfactant and also have antimicrobial and detoxifying functions?",
   "options": [
    "Type I pneumocytes",
@@ -51861,6 +54207,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002347",
   "q": "A section of the respiratory tract shows pseudostratified ciliated columnar epithelium with seromucous glands. Which structure is most likely?",
   "options": [
    "Alveolus",
@@ -51883,6 +54230,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002348",
   "q": "What is the major role of HDL in lipid metabolism?",
   "options": [
    "Transport of dietary triglycerides",
@@ -51905,6 +54253,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002349",
   "q": "Which essential surfactant component is mainly responsible for maintaining normal alveolar stability?",
   "options": [
    "Cholesterol",
@@ -51927,6 +54276,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002350",
   "q": "In competitive enzyme inhibition, which change is seen on a Lineweaver-Burk plot?",
   "options": [
    "Decreased Km and unchanged Vmax",
@@ -51949,6 +54299,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002351",
   "q": "A section of the bronchial tree shows pseudostratified ciliated columnar epithelium and irregular plates of cartilage. Which structure is most likely?",
   "options": [
    "Alveolus",
@@ -51971,6 +54322,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002352",
   "q": "Which cells are involved in surfactant production and detoxification of inhaled substances in the bronchioles?",
   "options": [
    "Type I pneumocytes",
@@ -51993,6 +54345,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002353",
   "q": "A carcinoma is located in a structure passing superior to the root of the right lung. Which structure is most likely involved?",
   "options": [
    "Arch of aorta",
@@ -52017,6 +54370,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002354",
   "q": "Which cells line most of the alveolar surface and are specialized for gas exchange?",
   "options": [
    "Type I pneumocytes",
@@ -52039,6 +54393,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002355",
   "q": "A patient presents with cough and fever. Sputum shows lancet-shaped, Gram-positive diplococci. Which organism is most likely responsible?",
   "options": [
    "Staphylococcus aureus",
@@ -52061,6 +54416,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002356",
   "q": "The caudal part of the umbilical vein contributes to the formation of:",
   "options": [
    "Ductus arteriosus",
@@ -52083,6 +54439,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002357",
   "q": "The radius of a blood vessel decreases by 40%. According to Poiseuille's law, approximately what percentage of the original blood flow will remain?",
   "options": [
    "40%",
@@ -52105,6 +54462,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002358",
   "q": "Why does pulse pressure generally increase with age?",
   "options": [
    "Increased arterial compliance",
@@ -52127,6 +54485,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002359",
   "q": "Injury to which structure would decrease tension on the atrioventricular valves during ventricular systole?",
   "options": [
    "Chordae tendineae",
@@ -52151,6 +54510,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002360",
   "q": "A patient has a pansystolic murmur best heard at the apex and radiating to the left axilla. Which lesion is most likely?",
   "options": [
    "Aortic stenosis",
@@ -52173,6 +54533,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002361",
   "q": "A patient has progressively prolonged PR intervals followed by a dropped QRS complex. Which conduction abnormality is present?",
   "options": [
    "First-degree AV block",
@@ -52195,6 +54556,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002362",
   "q": "An ECG shows characteristic sawtooth waves. Which mechanism best explains this finding?",
   "options": [
    "Multiple chaotic atrial impulses",
@@ -52217,6 +54579,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002363",
   "q": "Nitrates are used in the treatment of angina mainly because they produce:",
   "options": [
    "Vasoconstriction",
@@ -52239,6 +54602,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002364",
   "q": "Which cranial nerve provides parasympathetic innervation to the pericardium?",
   "options": [
    "Trigeminal nerve",
@@ -52263,6 +54627,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002365",
   "q": "The spongy appearance of the ventricular walls is mainly due to:",
   "options": [
    "Pectinate muscles",
@@ -52287,6 +54652,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002366",
   "q": "Which statement correctly describes the right main bronchus?",
   "options": [
    "It is longer and more horizontal",
@@ -52311,6 +54677,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002367",
   "q": "The preferred site for obtaining a bone marrow biopsy in an adult is:",
   "options": [
    "Body of sternum",
@@ -52335,6 +54702,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002368",
   "q": "Which lifestyle modification is appropriate for the primary prevention of hypertension?",
   "options": [
    "Increase dietary salt",
@@ -52357,6 +54725,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002369",
   "q": "The germ cell formed by mitotic division that prepares to undergo the first meiotic division is called:",
   "options": [
    "Primary spermatocyte",
@@ -52379,6 +54748,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002370",
   "q": "After ovulation, the secondary oocyte remains arrested in which phase until fertilization occurs?",
   "options": [
    "Prophase I",
@@ -52401,6 +54771,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002371",
   "q": "A mature Graafian follicle is close to ovulation. Which layer of granulosa cells immediately surrounds the oocyte?",
   "options": [
    "Cumulus oophorus",
@@ -52423,6 +54794,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002372",
   "q": "Sperm undergo chemical and physiological changes after entering the female reproductive tract that enable them to fertilize the oocyte. This process is called:",
   "options": [
    "Capacitation",
@@ -52445,6 +54817,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002373",
   "q": "Primordial germ cells begin migrating toward the developing gonads during which week of embryonic development?",
   "options": [
    "First week",
@@ -52467,6 +54840,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002374",
   "q": "A pregnant woman undergoes an ultrasound that reveals implantation of the embryo in the uterine tube. Which part of the uterine tube is the most common site of ectopic pregnancy?",
   "options": [
    "Infundibulum",
@@ -52489,6 +54863,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002375",
   "q": "During the third week of development, epiblast cells migrate toward the midline and form the three primary germ layers. Which structure initiates this migration?",
   "options": [
    "Notochord",
@@ -52511,6 +54886,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002376",
   "q": "A newborn presents with a firm mass in the sacral region. Histological examination demonstrates tissues derived from ectoderm, mesoderm, and endoderm. What is the most likely diagnosis?",
   "options": [
    "Sacral chordoma",
@@ -52533,6 +54909,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002377",
   "q": "During the third week of embryonic development, the lateral edges of the neural plate elevate, approach each other, and fuse in the midline to form the:",
   "options": [
    "Notochord",
@@ -52555,6 +54932,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002378",
   "q": "A newborn has a cranial abnormality and defective brain development due to failure of closure of the cranial neuropore. Which condition is most likely present?",
   "options": [
    "Spina bifida occulta",
@@ -52577,6 +54955,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002379",
   "q": "A newborn has hypotonia, characteristic facial features, and a single transverse palmar crease. Karyotyping shows 47 chromosomes. What is the chromosomal abnormality?",
   "options": [
    "Trisomy 13",
@@ -52599,6 +54978,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002380",
   "q": "During placental development, a vascular network appears in the chorionic villi and continues with the extraembryonic mesoderm of the chorion and connecting stalk. This network forms the:",
   "options": [
    "Extraembryonic vascular system",
@@ -52621,6 +55001,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002381",
   "q": "Defective remodeling of maternal spiral arteries during placental development is associated with which condition?",
   "options": [
    "Preeclampsia",
@@ -52643,6 +55024,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002382",
   "q": "At 28 weeks of gestation, ultrasound reveals oligohydramnios due to decreased fetal urine production and renal disturbance. Which is the most likely underlying cause?",
   "options": [
    "Anencephaly",
@@ -52665,6 +55047,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002383",
   "q": "A patient sustains a knee injury. The articular surface is intact, but a fibrous structure surrounding the synovial joint is responsible for preventing abnormal movements. Which structure performs this function?",
   "options": [
    "Ligament",
@@ -52689,6 +55072,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002384",
   "q": "A histological examination compares sphincter muscles, which contract rapidly, with postural muscles, which resist fatigue. Which statement about red muscle fibers is correct?",
   "options": [
    "Red muscle fibers contract rapidly and fatigue quickly",
@@ -52713,6 +55097,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002385",
   "q": "A 35-year-old man performs resistance training for several months. His muscle fibers increase in size, but the number of fibers remains unchanged. Which process explains this change?",
   "options": [
    "Hyperplasia",
@@ -52737,6 +55122,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002386",
   "q": "A force is applied perpendicular to the longitudinal axis of a long bone, causing movement in the horizontal direction. Which type of vector is primarily responsible for this movement?",
   "options": [
    "Transaxial vector",
@@ -52759,6 +55145,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002387",
   "q": "Small blood vessels present in the outer wall of a large artery and supplying nutrients to the vascular wall itself are called:",
   "options": [
    "Vasa vasorum",
@@ -52783,6 +55170,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002388",
   "q": "Potential arterial anastomoses are found in which of the following arteries?",
   "options": [
    "Renal arteries",
@@ -52805,6 +55193,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002389",
   "q": "A runner develops a fluid-filled sac between a tendon and a bony prominence, reducing friction during movement. This structure is called:",
   "options": [
    "Bursa",
@@ -52829,6 +55218,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002390",
   "q": "A broad, flat sheet of connective tissue that attaches a muscle to bone or other structures instead of a cord-like structure is called:",
   "options": [
    "Ligament",
@@ -52853,6 +55243,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002391",
   "q": "A patient develops longitudinal lines on the skin after rapid weight gain. These lines appear due to stretching and loss of elasticity of the dermis. They are called:",
   "options": [
    "Expression lines",
@@ -52875,6 +55266,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002392",
   "q": "A person with celiac disease develops malabsorption in the small intestine. Which cell-surface modification is primarily responsible for increasing the absorptive surface area and is affected in this condition?",
   "options": [
    "Cilia",
@@ -52897,6 +55289,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002393",
   "q": "Which type of connective tissue is capable of giving rise to various specialized connective tissue cells?",
   "options": [
    "Mesenchymal connective tissue",
@@ -52919,6 +55312,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002394",
   "q": "During inflammation, histamine is released from which connective tissue cell?",
   "options": [
    "Mast cell",
@@ -52941,6 +55335,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002395",
   "q": "Basal cell carcinoma originates from which layer of the epidermis?",
   "options": [
    "Stratum spinosum",
@@ -52963,6 +55358,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002396",
   "q": "Which type of epithelium is found in the alveolar walls of the lungs?",
   "options": [
    "Simple squamous",
@@ -52985,6 +55381,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002397",
   "q": "A small artery in the spleen is surrounded by a dense cuff of lymphocytes. This structure is called:",
   "options": [
    "Splenic sinusoids",
@@ -53007,6 +55404,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002398",
   "q": "Excess thyroid hormone causes increased heat production in the body. Which cellular metabolic change explains this finding?",
   "options": [
    "Reduced blood flow to the skin",
@@ -53029,6 +55427,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002399",
   "q": "A person is exposed to extremely cold weather and begins shivering. Which mechanism is responsible for shivering?",
   "options": [
    "Increased involuntary contractions of skeletal muscles",
@@ -53053,6 +55452,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002400",
   "q": "Cardiac muscle cells fail to transmit electrical excitation efficiently to neighboring cells due to impaired intracellular ion exchange. Which cell junction is affected?",
   "options": [
    "Tight junction",
@@ -53077,6 +55477,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002401",
   "q": "Which cell junction prevents the mixing of apical and basolateral membrane proteins in renal epithelial cells?",
   "options": [
    "Gap junction",
@@ -53099,6 +55500,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002402",
   "q": "After a road accident, a patient loses a large volume of blood. Several days later, laboratory tests show an increased reticulocyte count. Which physiological response explains this finding?",
   "options": [
    "Hypoxia → Kidney → Erythropoietin → Bone marrow → Increased RBC production",
@@ -53123,6 +55525,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002403",
   "q": "A child receives a vaccine against a viral infection. Months later, exposure to the same antigen produces a rapid and effective immune response. Which cellular change explains this finding?",
   "options": [
    "Persistent activation of neutrophils",
@@ -53145,6 +55548,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002404",
   "q": "A bacterium becomes coated with complement component C3b before coming into contact with a phagocyte. What is the consequence?",
   "options": [
    "Inhibition of phagocytosis",
@@ -53167,6 +55571,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002405",
   "q": "A patient develops a minor wound and has prolonged bleeding despite a normal platelet count. Platelet aggregation is defective. Which platelet function is primarily affected?",
   "options": [
    "Dissolution of the clot",
@@ -53189,6 +55594,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002406",
   "q": "A blood-thinning drug, aspirin, blocks the cyclooxygenase pathway. Which platelet-derived mediator decreases, leading to reduced platelet aggregation?",
   "options": [
    "Prostacyclin",
@@ -53211,6 +55617,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002407",
   "q": "Following platelet activation, intracellular calcium increases and platelet granules release their contents. Which substance promotes further platelet recruitment and aggregation?",
   "options": [
    "Protein C",
@@ -53233,6 +55640,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002408",
   "q": "Which platelet membrane receptor mediates initial adhesion to subendothelial von Willebrand factor under high shear stress?",
   "options": [
    "Glycoprotein IIb/IIIa",
@@ -53255,6 +55663,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002409",
   "q": "A patient with severe diarrhea loses a large amount of extracellular fluid. Which change most directly threatens normal cellular function?",
   "options": [
    "Increased extracellular fluid volume",
@@ -53277,6 +55686,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002410",
   "q": "Severe ATP depletion causes intracellular sodium accumulation and cellular swelling. Which mechanism normally maintains intracellular sodium and potassium gradients?",
   "options": [
    "Na+/Ca2+ exchanger",
@@ -53299,6 +55709,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002411",
   "q": "A patient presents with eosinophilia. Which mechanism best explains the role of eosinophils in defense against parasites?",
   "options": [
    "Phagocytosis by macrophages",
@@ -53321,6 +55732,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002412",
   "q": "In myocardial ischemia, which finding is characteristic of necrosis rather than apoptosis?",
   "options": [
    "Activation of caspases",
@@ -53343,6 +55755,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002413",
   "q": "A patient requires an emergency packed RBC transfusion. His blood group is unknown, so group O RBCs are transfused. Why are group O RBCs used?",
   "options": [
    "Group O RBCs lack both A and B antigens",
@@ -53365,6 +55778,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002414",
   "q": "Which phospholipid is predominantly present on the inner leaflet of the plasma membrane?",
   "options": [
    "Sphingomyelin",
@@ -53387,6 +55801,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002415",
   "q": "During the conversion of ribose into deoxyribose, the oxygen at carbon 2 is removed. Which type of reaction is involved?",
   "options": [
    "Oxidation of primary alcohol",
@@ -53411,6 +55826,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002416",
   "q": "A drug resembling a normal nucleotide but lacking a 3′-OH group is incorporated into viral DNA. What will be the result?",
   "options": [
    "Increased DNA replication",
@@ -53433,6 +55849,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002417",
   "q": "Which purine analogue is used as an immunosuppressive drug to prevent transplant rejection?",
   "options": [
    "Azathioprine",
@@ -53457,6 +55874,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002418",
   "q": "A patient with gout develops urate crystal deposition in joints and kidneys. Which dietary component should be limited because its metabolism produces uric acid?",
   "options": [
    "Cytosine",
@@ -53481,6 +55899,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002419",
   "q": "D-Glucose and D-galactose differ only in configuration around carbon number 4. What is the relationship between these two sugars?",
   "options": [
    "Enantiomers",
@@ -53503,6 +55922,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002420",
   "q": "A patient with hepatocellular carcinoma undergoes post-transcriptional modification of RNA without altering DNA. Which type of RNA undergoes processing such as capping, splicing, and polyadenylation?",
   "options": [
    "tRNA",
@@ -53525,6 +55945,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002421",
   "q": "Which type of RNA forms an essential structural and functional part of ribosomes?",
   "options": [
    "rRNA",
@@ -53549,6 +55970,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002422",
   "q": "Hyaluronic acid, an important component of the extracellular matrix, belongs to which class of carbohydrates?",
   "options": [
    "Oligosaccharides",
@@ -53571,6 +55993,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002423",
   "q": "A patient has metabolic acidosis. Which of the following conditions can cause this acid-base disturbance?",
   "options": [
    "Fever",
@@ -53593,6 +56016,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002424",
   "q": "Synthetic analogues of purines and pyrimidines are used in medicine. Which of the following is an important therapeutic application of these compounds?",
   "options": [
    "Antiviral therapy",
@@ -53615,6 +56039,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002425",
   "q": "A patient has been diagnosed with glucagonoma, a pancreatic tumor that secretes glucagon independently. Which of the following changes is expected?",
   "options": [
    "Low serum glucose",
@@ -53639,6 +56064,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002426",
   "q": "Which buffer system mainly functions inside cells?",
   "options": [
    "Phosphate buffer",
@@ -53661,6 +56087,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002427",
   "q": "Metabolic alkalosis can occur due to which of the following conditions?",
   "options": [
    "Prolonged vomiting",
@@ -53683,6 +56110,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002428",
   "q": "The ability to focus attention on a particular task or stimulus over a prolonged period is called:",
   "options": [
    "Learning",
@@ -53705,6 +56133,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002429",
   "q": "Maintaining patient confidentiality is an important part of:",
   "options": [
    "Anger management",
@@ -53727,6 +56156,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002430",
   "q": "A good doctor-patient relationship is maintained through:",
   "options": [
    "Doctor's height",
@@ -53749,6 +56179,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002431",
   "q": "Histopathological examination of a liver biopsy shows cytoplasmic blebs, cell shrinkage, and Councilman bodies. Which type of cell injury is most likely?",
   "options": [
    "Necrosis",
@@ -53771,6 +56202,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002432",
   "q": "A patient has long-standing rheumatoid arthritis with severe joint pain and deformity. Which type of inflammation is most likely present?",
   "options": [
    "Acute inflammation",
@@ -53795,6 +56227,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002433",
   "q": "A patient presents with anemia, hepatosplenomegaly, increased HbF levels, and target cells on peripheral blood smear. What is the most likely diagnosis?",
   "options": [
    "Sickle cell anemia",
@@ -53817,6 +56250,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002434",
   "q": "Which level of prevention aims to reduce disabilities and discomfort resulting from an established disease?",
   "options": [
    "Primordial prevention",
@@ -53839,6 +56273,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002435",
   "q": "Vaccination generally produces which type of immunity?",
   "options": [
    "Active immunity",
@@ -53861,6 +56296,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002436",
   "q": "A child has blood group O, while the mother has blood group A and the alleged father has blood group B. What is the correct statement regarding paternity?",
   "options": [
    "Paternity is confirmed by blood grouping alone",
@@ -53883,6 +56319,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002437",
   "q": "Why is blood group O considered the universal red blood cell donor in the ABO system?",
   "options": [
    "RBCs lack both A and B antigens",
@@ -53905,6 +56342,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002438",
   "q": "When a cell is deprived of nutrients, which cellular process helps it recycle damaged organelles and intracellular components?",
   "options": [
    "Necrosis",
@@ -53927,6 +56365,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002439",
   "q": "A patient develops a skin allergy. Which epidermal cell acts as an antigen-presenting cell?",
   "options": [
    "Keratinocyte",
@@ -53949,6 +56388,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002440",
   "q": "The tooth-like interlocking projections between bones forming a serrated type of suture are called:",
   "options": [
    "Denticulate margins",
@@ -53971,6 +56411,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002441",
   "q": "Which tonsil is characterized by deep epithelial invaginations called tonsillar crypts?",
   "options": [
    "Pharyngeal tonsil",
@@ -53993,6 +56434,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002442",
   "q": "Which hormone primarily uses the cAMP second-messenger pathway to produce its effects?",
   "options": [
    "Glucagon",
@@ -54015,6 +56457,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002443",
   "q": "Before a blood transfusion, which procedure is performed to check compatibility between donor and recipient blood?",
   "options": [
    "Complete blood count",
@@ -54037,6 +56480,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002444",
   "q": "Thermogenin, also known as uncoupling protein 1, is present in which tissue?",
   "options": [
    "White adipose tissue",
@@ -54061,6 +56505,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002445",
   "q": "Which type of anemia is characterized by small, pale red blood cells?",
   "options": [
    "Macrocytic normochromic anemia",
@@ -54083,6 +56528,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002446",
   "q": "The Na+/Ca2+ exchanger present in the cell membrane is an example of which transport mechanism?",
   "options": [
    "Simple diffusion",
@@ -54105,6 +56551,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002447",
   "q": "Heparin is a naturally occurring anticoagulant that belongs to which class of carbohydrates?",
   "options": [
    "Glycoproteins",
@@ -54127,6 +56574,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002448",
   "q": "Sorbitol is formed from glucose by reduction. It belongs to which class of compounds?",
   "options": [
    "Amino sugars",
@@ -54149,6 +56597,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002449",
   "q": "A newborn develops jaundice due to increased red blood cell destruction associated with glucose-6-phosphate dehydrogenase deficiency. Which enzyme is deficient?",
   "options": [
    "Pyruvate kinase",
@@ -54171,6 +56620,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002450",
   "q": "Methylation of cytosine in DNA is an example of which process?",
   "options": [
    "DNA replication",
@@ -54193,6 +56643,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002451",
   "q": "A pregnant woman develops megaloblastic anemia. Her vitamin B12 level is normal, but her serum folate level is low. What is the most likely cause?",
   "options": [
    "Increased folate requirement during pregnancy",
@@ -54215,6 +56666,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002452",
   "q": "A medical student repeatedly arrives late for clinical duties. Which professional attribute is lacking?",
   "options": [
    "Empathy",
@@ -54239,6 +56691,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002453",
   "q": "A patient has difficulty transmitting signals from the spinal cord to skeletal muscles. Which type of nerve fiber is most likely affected?",
   "options": [
    "Somatic motor fiber",
@@ -54263,6 +56716,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002454",
   "q": "A patient develops an acute hemolytic transfusion reaction due to incompatibility involving IgM antibodies. Which antibodies are most commonly responsible in the ABO blood group system?",
   "options": [
    "Anti-A and anti-B",
@@ -54285,6 +56739,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002455",
   "q": "A patient with HIV has a marked reduction in CD4+ T lymphocytes. Which immune function is impaired as a result?",
   "options": [
    "Activation of B cells and macrophages",
@@ -54307,6 +56762,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002456",
   "q": "The central pale area of the thymus is known as:",
   "options": [
    "Thymic medulla",
@@ -54329,6 +56785,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002457",
   "q": "A histological section of a lymph node shows abundant T lymphocytes and high endothelial venules. Which region is being viewed?",
   "options": [
    "Thymic cortex",
@@ -54351,6 +56808,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002458",
   "q": "Malnutrition of which vitamin causes defects in transketolase and α-ketoglutarate dehydrogenase reactions?",
   "options": [
    "Vitamin B1",
@@ -54373,6 +56831,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002459",
   "q": "Which one of the following is an essential amino acid?",
   "options": [
    "Aspartate",
@@ -54395,6 +56854,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002460",
   "q": "At the isoelectric point of an amino acid:",
   "options": [
    "Positive charges exceed negative charges",
@@ -54417,6 +56877,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002461",
   "q": "The primary source of energy for active transport of iodide from the blood into thyroid follicular cells is:",
   "options": [
    "Na+/K+ ATPase",
@@ -54439,6 +56900,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002462",
   "q": "Chromium is a component of glucose tolerance factor (GTF). GTF plays a role in glucose tolerance by:",
   "options": [
    "Directly converting glucose into glucose-6-phosphate",
@@ -54461,6 +56923,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002463",
   "q": "Which drug is most likely responsible for initial muscle fasciculations after administration?",
   "options": [
    "Atracurium",
@@ -54483,6 +56946,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002464",
   "q": "Which vein runs along the lateral side of the forearm and arm?",
   "options": [
    "Basilic vein",
@@ -54507,6 +56971,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002465",
   "q": "A patient presents with clawing of fingers and pain following a crush injury to the forearm. Which structure prevents the expansion of swelling?",
   "options": [
    "Superficial fascia",
@@ -54531,6 +56996,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002466",
   "q": "Which bone forms the base of the first carpometacarpal joint?",
   "options": [
    "Trapezium",
@@ -54555,6 +57021,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002467",
   "q": "Injury to the ulnar nerve results in which deformity?",
   "options": [
    "Wrist drop",
@@ -54579,6 +57046,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002468",
   "q": "Injury to the obturator nerve will most likely cause which functional deficit?",
   "options": [
    "Loss of thigh flexion",
@@ -54603,6 +57071,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002469",
   "q": "A patient with a deep wound in the buttock walks with a waddling gait characterized by the pelvis falling towards one side during each step. Which nerve is damaged?",
   "options": [
    "Obturator nerve",
@@ -54627,6 +57096,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002470",
   "q": "A patient sustains a fracture of the neck of the femur. Which artery is most important for the blood supply to the head of the femur in adults and is most likely to be damaged?",
   "options": [
    "Obturator artery",
@@ -54651,6 +57121,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002471",
   "q": "A newborn presents with an arm that is adducted and medially rotated, with the forearm extended, due to birth trauma. Which part of the brachial plexus is most likely injured?",
   "options": [
    "Upper trunk",
@@ -54675,6 +57146,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002472",
   "q": "In Klumpke's paralysis, damage to the lower trunk of the brachial plexus (C8–T1) produces which deformity?",
   "options": [
    "Claw hand",
@@ -54699,6 +57171,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002473",
   "q": "A boy sustains a mid-shaft fracture of the humerus involving the spiral groove. Which artery is most likely to be injured?",
   "options": [
    "Profunda brachii artery",
@@ -54723,6 +57196,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-002474",
   "q": "Triceps muscle loses its function due to nerve injury. Which nerve is injured?",
   "options": [
    "Radial nerve",
@@ -54747,6 +57221,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002475",
   "q": "A patient presents with a puncture wound in the axilla and numbness over the lateral aspect of the forearm. Which nerve is most likely affected?",
   "options": [
    "Median nerve",
@@ -54771,6 +57246,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002476",
   "q": "The anterior interosseous artery is a branch of which vessel?",
   "options": [
    "Radial artery",
@@ -54795,6 +57271,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002477",
   "q": "A patient has difficulty extending the fingers and wrist due to damage to the extensor compartment of the forearm. Which nerve is most likely injured?",
   "options": [
    "Median nerve",
@@ -54819,6 +57296,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002478",
   "q": "The lateral side of the forearm is supplied by which nerve?",
   "options": [
    "Radial nerve",
@@ -54843,6 +57321,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 7: Cutaneous Nerves, Superficial Veins and Lymphatic Drainage"
  },
  {
+  "id": "fmu-002479",
   "q": "Which vein arises from the lateral side of the dorsal venous arch of the hand?",
   "options": [
    "Basilic vein",
@@ -54867,6 +57346,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002480",
   "q": "A patient complains of difficulty rising from a sitting position. Which muscle is primarily affected?",
   "options": [
    "Gluteus medius",
@@ -54891,6 +57371,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002481",
   "q": "Which of the following is a content of the adductor canal?",
   "options": [
    "Sciatic nerve",
@@ -54915,6 +57396,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002482",
   "q": "The main function of the lateral compartment of the leg is:",
   "options": [
    "Dorsiflexion",
@@ -54937,6 +57419,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002483",
   "q": "A patient experiences weakness in dorsiflexion and inversion of the foot. Which muscle is most likely damaged?",
   "options": [
    "Peroneus longus",
@@ -54961,6 +57444,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 13: Arches of Foot"
  },
  {
+  "id": "fmu-002484",
   "q": "Gastrocnemius and soleus are involved in which movement?",
   "options": [
    "Dorsiflexion",
@@ -54983,6 +57467,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002485",
   "q": "A patient presents with loss of skin sensation over the plantar aspect of the medial side of the foot. Which nerve is affected?",
   "options": [
    "Tibial nerve",
@@ -55007,6 +57492,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002486",
   "q": "The keystone of the medial longitudinal arch of the foot is formed by which bone?",
   "options": [
    "Lunate",
@@ -55031,6 +57517,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 13: Arches of Foot"
  },
  {
+  "id": "fmu-002487",
   "q": "Visceral smooth muscle maintains maximal tension with minimal ATP expenditure due to:",
   "options": [
    "Latch state mechanism",
@@ -55055,6 +57542,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002488",
   "q": "A peripheral nerve is completely transected, and the distal portion loses its connection with the cell body. Which change is expected in the distal portion?",
   "options": [
    "It regenerates without degeneration",
@@ -55079,6 +57567,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002489",
   "q": "According to the size principle, which type of muscle fibers are recruited first?",
   "options": [
    "Large fast glycolytic motor units",
@@ -55103,6 +57592,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002490",
   "q": "Which feature of smooth muscle allows rhythmicity without autonomic nerve output?",
   "options": [
    "Dependence on somatic nerves",
@@ -55127,6 +57617,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002491",
   "q": "Which amino acid is required for maintaining the flexibility of collagen structure?",
   "options": [
    "Glycine",
@@ -55149,6 +57640,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002492",
   "q": "In congenital posterior dislocation of the hip joint, which movement is most likely to be restricted?",
   "options": [
    "Flexion of thigh",
@@ -55173,6 +57665,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002493",
   "q": "In piriformis syndrome, which nerve is compressed?",
   "options": [
    "Femoral nerve",
@@ -55197,6 +57690,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002494",
   "q": "The patellar reflex is mainly associated with which spinal nerve roots?",
   "options": [
    "L1–L2",
@@ -55221,6 +57715,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002495",
   "q": "Which vein arises from the medial aspect of the dorsal venous arch of the foot?",
   "options": [
    "Cephalic vein",
@@ -55245,6 +57740,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002496",
   "q": "In posterior dislocation of the elbow joint, which structure is particularly vulnerable to injury?",
   "options": [
    "Brachial artery",
@@ -55269,6 +57765,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002497",
   "q": "During ligation of the first part of the axillary artery, which anastomosis provides collateral circulation?",
   "options": [
    "Suprascapular and subscapular arteries",
@@ -55293,6 +57790,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002498",
   "q": "Which structure passes through the quadrangular space?",
   "options": [
    "Radial nerve",
@@ -55317,6 +57815,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002499",
   "q": "Which nerve supplies cutaneous sensation to the posterior arm and dorsolateral part of the hand?",
   "options": [
    "Radial nerve",
@@ -55341,6 +57840,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002500",
   "q": "Alpha-1 antitrypsin inhibits which enzyme responsible for degrading elastin in the lungs?",
   "options": [
    "Elastase",
@@ -55365,6 +57865,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002501",
   "q": "Which of the following is an aromatic amino acid?",
   "options": [
    "Valine",
@@ -55387,6 +57888,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002502",
   "q": "Which amino acid helps in disulfide bridge formation?",
   "options": [
    "Methionine",
@@ -55409,6 +57911,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002503",
   "q": "The great saphenous vein passes:",
   "options": [
    "Posterior to the lateral malleolus",
@@ -55433,6 +57936,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 6: Popliteal Fossa"
  },
  {
+  "id": "fmu-002504",
   "q": "A fracture of the surgical neck of the humerus may damage the axillary nerve. Which muscle loses its function?",
   "options": [
    "Deltoid",
@@ -55457,6 +57961,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002505",
   "q": "Which artery is the major source of blood supply to the head of the femur in adults?",
   "options": [
    "Obturator artery",
@@ -55481,6 +57986,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002506",
   "q": "What type of synovial joint is present between the clavicle and the acromial process?",
   "options": [
    "Saddle",
@@ -55505,6 +58011,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002507",
   "q": "Which type of collagen is present in the cartilage of the nasal septum?",
   "options": [
    "Type I",
@@ -55527,6 +58034,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002508",
   "q": "Regeneration of skeletal muscle primarily depends upon:",
   "options": [
    "Satellite cells",
@@ -55551,6 +58059,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002509",
   "q": "Collagen triple helix is stabilized by:",
   "options": [
    "Ionic bonds",
@@ -55573,6 +58082,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002510",
   "q": "Which regulatory protein is present in the grooves of the actin filament in skeletal muscle?",
   "options": [
    "Troponin",
@@ -55597,6 +58107,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002511",
   "q": "What is the name of cancer arising from smooth muscle?",
   "options": [
    "Rhabdomyosarcoma",
@@ -55621,6 +58132,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002512",
   "q": "Which ligament attaches to the conoid tubercle of the clavicle?",
   "options": [
    "Trapezoid ligament",
@@ -55645,6 +58157,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 10: Joints of Upper Limb"
  },
  {
+  "id": "fmu-002513",
   "q": "Most skeletal muscles are formed from which embryonic tissue?",
   "options": [
    "Paraxial mesoderm",
@@ -55667,6 +58180,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002514",
   "q": "Which specialized cardiac muscle cells contain abundant glycogen and relatively few myofibrils?",
   "options": [
    "Atrial myocytes",
@@ -55689,6 +58203,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002515",
   "q": "A tumor is found near the cardiac notch of the lung. Which lobe is most likely involved?",
   "options": [
    "Superior lobe of left lung",
@@ -55713,6 +58228,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002516",
   "q": "In an adult, the trachea begins at the level of the cricoid cartilage and bifurcates at approximately:",
   "options": [
    "T1",
@@ -55737,6 +58253,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002517",
   "q": "A patient feels pain in his shoulder. Radiological imaging shows occlusion of the anterior interventricular artery. In which part of the conducting system of the heart is degeneration most likely to occur?",
   "options": [
    "Sinoatrial node",
@@ -55759,6 +58276,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002518",
   "q": "During cardiac surgery, a resident injures the posterior interventricular artery. Which cardiac vein runs parallel to it within the same cardiac sulcus?",
   "options": [
    "Great cardiac vein",
@@ -55783,6 +58301,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002519",
   "q": "What is the precise anatomical position for auscultation of pulmonary valve closure?",
   "options": [
    "Right 2nd intercostal space, just adjacent to sternum",
@@ -55807,6 +58326,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002520",
   "q": "A resident is performing a clinical procedure on the mediastinum. Which of the following is a direct content of the posterior mediastinum?",
   "options": [
    "Ascending aorta",
@@ -55831,6 +58351,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 17: Mediastinum"
  },
  {
+  "id": "fmu-002521",
   "q": "The Angle of Louis is present at which level of thoracic vertebrae?",
   "options": [
    "T4–T5",
@@ -55855,6 +58376,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002522",
   "q": "A 50-year-old male suffers from esophageal carcinoma in the middle third of the thorax. During surgery, the surgeon notes a lymphatic vessel ascending between the thoracic aorta on the left and azygos vein on the right. What structure is this?",
   "options": [
    "Hemiazygos vein",
@@ -55879,6 +58401,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 19: Superior Vena Cava, Aorta and Pulmonary Trunk"
  },
  {
+  "id": "fmu-002523",
   "q": "A patient presents with hoarseness of voice following an aortic arch aneurysm. Compression of which nerve, as it loops around the aortic arch lateral to the ligamentum arteriosum, causes this presentation?",
   "options": [
    "Left sympathetic trunk",
@@ -55903,6 +58426,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 4: Cranial Nerves"
  },
  {
+  "id": "fmu-002524",
   "q": "A 3-year-old child accidentally inhales a small plastic bead. Where does it most likely lodge considering the bronchopulmonary anatomy?",
   "options": [
    "Apical segment of left superior lobe",
@@ -55927,6 +58451,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002525",
   "q": "During a lung segmentectomy, a surgeon identifies pulmonary arteries and veins. What is their anatomical relationship to the bronchopulmonary segments?",
   "options": [
    "Both pulmonary arteries and veins are intrasegmental.",
@@ -55951,6 +58476,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002526",
   "q": "What is the relationship of the pulmonary artery to the left main bronchus?",
   "options": [
    "Superior to left main bronchus",
@@ -55975,6 +58501,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002527",
   "q": "A 25-year-old male sustains a stab wound 2 cm superior to the medial border of the clavicle. He develops dyspnea and diminished breathing sounds. Which anatomical structure is most likely damaged?",
   "options": [
    "Costodiaphragmatic recess",
@@ -55999,6 +58526,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 2: Bones"
  },
  {
+  "id": "fmu-002528",
   "q": "A surgeon performs surgery near the inferior border of a rib. Which structure is most likely to be damaged?",
   "options": [
    "Intercostal vein",
@@ -56023,6 +58551,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002529",
   "q": "The continuity between visceral and parietal pleura between the lungs and mediastinum is called:",
   "options": [
    "Costodiaphragmatic recess",
@@ -56047,6 +58576,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-002530",
   "q": "A patient presents to the doctor with chest pain on exertion. On auscultation, the doctor hears a sound like a clump of hair rolling between the fingers. What is the most likely diagnosis?",
   "options": [
    "Pleural pain",
@@ -56071,6 +58601,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002531",
   "q": "Which set of junctions allows mechanical attachment between cardiac muscle cells and also allows the action potential to travel across the cells?",
   "options": [
    "Desmosomes, gap junctions and fascia adherens",
@@ -56093,6 +58624,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002532",
   "q": "Identify the artery and vein in the histological slides labelled X and Y. X: A blood vessel with a thick tunica media and relatively narrow lumen. Y: A blood vessel with a thinner tunica media and relatively wider lumen.",
   "options": [
    "X – Artery, Y – Vein",
@@ -56117,6 +58649,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002533",
   "q": "A microscopic slide reveals a structure having no cartilage plates and few cilia with simple cuboidal epithelium. The structure is:",
   "options": [
    "Trachea",
@@ -56139,6 +58672,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002534",
   "q": "A section of the trachea shows mucosa, submucosa, C-shaped hyaline cartilage rings and an outer layer of connective tissue. Which structure is responsible for maintaining the patency of the trachea?",
   "options": [
    "Elastic fibres",
@@ -56161,6 +58695,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002535",
   "q": "The blood-air barrier is formed by:",
   "options": [
    "Type II pneumocytes and macrophages",
@@ -56183,6 +58718,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002536",
   "q": "A 5-week embryo develops a defect in the muscular part of the interventricular septum. Which part normally contributes to its formation?",
   "options": [
    "Bulbus cordis",
@@ -56205,6 +58741,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002537",
   "q": "Fetal lung histology shows terminal bronchioles but no capillaries, and no gas exchange is possible. Which developmental stage is this?",
   "options": [
    "Pseudoglandular stage (5–17 weeks)",
@@ -56227,6 +58764,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002538",
   "q": "After a premature ventricular contraction, the next beat by the ventricles is stronger than before. It is due to:",
   "options": [
    "Decreased sympathetic discharge",
@@ -56249,6 +58787,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002539",
   "q": "A patient's ECG shows complete AV block with regular P waves and a slower independent ventricular rhythm. This is due to:",
   "options": [
    "Increased sympathetic stimulation of ventricles",
@@ -56271,6 +58810,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002540",
   "q": "A patient develops profound hypotension following spinal anesthesia. Which mechanism explains this effect?",
   "options": [
    "Increased sympathetic vasoconstriction",
@@ -56293,6 +58833,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002541",
   "q": "A child suffers from patent ductus arteriosus (PDA), which produces a machine-like murmur. Which hemodynamic change causes this murmur?",
   "options": [
    "Right-to-left flow of blood through ductus during ventricular systole",
@@ -56317,6 +58858,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002542",
   "q": "A cyanotic child is diagnosed with tetralogy of Fallot. Which of the following directly contributes to systemic hypoxemia?",
   "options": [
    "Pulmonary stenosis and right-to-left shunting of deoxygenated blood",
@@ -56341,6 +58883,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002543",
   "q": "During strenuous exercise, blood supply to actively contracting skeletal muscles decreases during each contraction due to:",
   "options": [
    "Increased systemic vasoconstriction",
@@ -56363,6 +58906,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002544",
   "q": "A patient experiences increased myocardial O2 consumption during exercise. The blood supply to the muscle is primarily increased by:",
   "options": [
    "Effect of sympathetic vasoconstriction to increase vascular tone",
@@ -56385,6 +58929,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002545",
   "q": "An adult human has a cardiac output of 5 L/min and a body surface area of 1.7 m2. What is the cardiac index?",
   "options": [
    "1.7 L/min/m2",
@@ -56407,6 +58952,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002546",
   "q": "A patient with primary aldosteronism develops persistent hypertension. The mechanism primarily responsible for the initial rise in arterial pressure is:",
   "options": [
    "Increased renal sodium excretion",
@@ -56429,6 +58975,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002547",
   "q": "A chronic smoker develops a condition in which regional alveolar ventilation falls to zero while capillary blood flow remains normal. The resulting ventilation/perfusion ratio will be:",
   "options": [
    "V/Q infinite, with alveolar dead space",
@@ -56451,6 +58998,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002548",
   "q": "Fast Na+ channels are permanently inactivated in normal sinoatrial nodal cells because of:",
   "options": [
    "The threshold voltage for sodium ions is never reached during diastole",
@@ -56473,6 +59021,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002549",
   "q": "In Zone 1 of the lungs:",
   "options": [
    "Alveolar pressure is greater than both pulmonary arterial and pulmonary venous pressures",
@@ -56495,6 +59044,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002550",
   "q": "The atrial repolarization wave is unable to appear on ECG. What is the reason?",
   "options": [
    "Atrial repolarization is weak",
@@ -56517,6 +59067,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002551",
   "q": "The body maintains normal basal arterial tone primarily by which of the following mechanisms?",
   "options": [
    "Tonic feedback sensory signals from the nucleus tractus solitarius (NTS)",
@@ -56539,6 +59090,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002552",
   "q": "Why are enzymes localized in specific organelles?",
   "options": [
    "To increase their solubility",
@@ -56561,6 +59113,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002553",
   "q": "If a substance binds to an allosteric site and inhibits an enzyme, this is a type of:",
   "options": [
    "Competitive inhibition",
@@ -56583,6 +59136,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002554",
   "q": "Phosphocholine, fatty acid and sphingosine are present in the structure of:",
   "options": [
    "Sphingomyelin",
@@ -56605,6 +59159,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002555",
   "q": "A 12-year-old boy is diagnosed with muscle weakness and exercise intolerance. This is due to defective transport of long-chain fatty acids. Which protein is defective?",
   "options": [
    "Coenzyme A",
@@ -56627,6 +59182,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002556",
   "q": "A marathon runner becomes unconscious after a race on a hot, humid day. He has been drinking excessive amounts of water. His serum sodium level is 112 mEq/L. What is the effect of water on CNS cells?",
   "options": [
    "Movement of fluid from ICF to ECF causes cell shrinkage",
@@ -56651,6 +59207,7 @@ const MCQ_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002557",
   "q": "A child presents with skin pigmentation, edema and fatty liver. The child is suffering from:",
   "options": [
    "Marasmus",
@@ -56673,6 +59230,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002558",
   "q": "Captopril reduces blood pressure by which mechanism?",
   "options": [
    "Angiotensin-converting enzyme inhibition",
@@ -56695,6 +59253,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002559",
   "q": "A patient with severe alcohol intoxication experiences excessive vomiting and dies due to airway obstruction by stomach contents. This mechanism of death is classified as:",
   "options": [
    "Burking",
@@ -56717,6 +59276,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002560",
   "q": "Lipid peroxidation occurs in:",
   "options": [
    "Saturated fatty acids",
@@ -56739,6 +59299,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002561",
   "q": "Fats with monohydric alcohol form:",
   "options": [
    "Phospholipids",
@@ -56761,6 +59322,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002562",
   "q": "Edema, scaly skin and fatty liver are observed in:",
   "options": [
    "Marasmus",
@@ -56783,6 +59345,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002563",
   "q": "Which lipid is present in bile?",
   "options": [
    "Phosphatidylcholine",
@@ -56805,6 +59368,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002564",
   "q": "What is the nitrogenous base in phosphatidylcholine?",
   "options": [
    "Ethanolamine",
@@ -56827,6 +59391,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002565",
   "q": "Medium-chain fatty acids are absorbed by:",
   "options": [
    "Active transport",
@@ -56849,6 +59414,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002566",
   "q": "The glycolipid containing NANA and associated with Tay-Sachs disease is:",
   "options": [
    "Cerebroside",
@@ -56871,6 +59437,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002567",
   "q": "Which class of enzymes causes the joining of two molecules using ATP?",
   "options": [
    "Oxidoreductases",
@@ -56893,6 +59460,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002568",
   "q": "The type of inhibition in which an inhibitor binds to an allosteric or other site and inhibits enzyme action is:",
   "options": [
    "Competitive inhibition",
@@ -56915,6 +59483,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002569",
   "q": "What is the normal hemodynamic profile of the pulmonary capillary bed at rest?",
   "options": [
    "High pulsatile systolic pressure of 25 mmHg",
@@ -56937,6 +59506,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002570",
   "q": "Phospholipase A2 causes cleavage of the bond at which position of glycerol in a phospholipid?",
   "options": [
    "C1",
@@ -56959,6 +59529,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002571",
   "q": "The bond between fatty acid and glycerol is:",
   "options": [
    "Ester bond",
@@ -56981,6 +59552,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002572",
   "q": "At high altitudes, the partial pressure of oxygen in the alveoli decreases because:",
   "options": [
    "Partial pressures of all gases decrease",
@@ -57003,6 +59575,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002573",
   "q": "Memory cells are produced by:",
   "options": [
    "Primary Response",
@@ -57023,6 +59596,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002574",
   "q": "Inductive signal for neural plate formation is?",
   "options": [
    "Notochord",
@@ -57044,6 +59618,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002575",
   "q": "A person is recovering from tendon injury, histological section of repairing tissue showed abundant fibres, resistance to stretch yet flexible. Which tissue component possesses these features?",
   "options": [
    "Collagen",
@@ -57065,6 +59640,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002576",
   "q": "Which is included in methods of enteral administration?",
   "options": [
    "Intramuscular",
@@ -57087,6 +59663,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002577",
   "q": "Function of glycoprotein and glycolipid present on cell membrane is?",
   "options": [
    "Cell recognition and binding",
@@ -57108,6 +59685,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002578",
   "q": "Depigmentation of skin, basal ganglia of enteric problem and face bones problem is due to developmental abnormality of?",
   "options": [
    "Neural crest cells",
@@ -57129,6 +59707,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002579",
   "q": "A thorax surgeon chooses a plane which divides the body into anterior and posterior portions. Which anatomical plane is it?",
   "options": [
    "Coronal",
@@ -57152,6 +59731,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002580",
   "q": "At which stage of erythropoiesis nucleus is absent?",
   "options": [
    "Reticulocyte",
@@ -57173,6 +59753,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002581",
   "q": "A subject reveals a plan to harm his neighbor. What should a doctor do?",
   "options": [
    "Keep information confidential",
@@ -57195,6 +59776,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002582",
   "q": "Structure present in intestine, having brush border-like projection?",
   "options": [
    "Cilia",
@@ -57216,6 +59798,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002583",
   "q": "Interleukins are released by which type of white blood cells?",
   "options": [
    "Helper T cells",
@@ -57237,6 +59820,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002584",
   "q": "Which antibodies are present normally in highest concentration in blood plasma?",
   "options": [
    "IgM",
@@ -57258,6 +59842,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002585",
   "q": "The child has a viral infection. The organ has a dark basophilic cortex rich in immature T lymphocytes and a paler medulla having layers of reticular epithelial cells. Which lymphoid organ is this?",
   "options": [
    "Thymus",
@@ -57278,6 +59863,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002586",
   "q": "At which specific point does a protein have no net charge and is most likely to precipitate out?",
   "options": [
    "pKa of side chain",
@@ -57300,6 +59886,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002587",
   "q": "The bond which connects a nitrogenous base with sugar is called?",
   "options": [
    "Phosphodiester bond",
@@ -57321,6 +59908,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002588",
   "q": "A woman suffering from osteoarthritis and she takes injections to improve the joint cavity and cartilaginous part of the joint. The connective tissues contain?",
   "options": [
    "Hyaluronic acid and chondroitin sulphate",
@@ -57340,6 +59928,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002589",
   "q": "Which of the following does not justify breaching confidentiality?",
   "options": [
    "Court order demanding medical records",
@@ -57360,6 +59949,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002590",
   "q": "In which process do antibodies block the toxic sites of bacteria as an immune response?",
   "options": [
    "Lysis",
@@ -57381,6 +59971,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002591",
   "q": "The iron of heme is transported as:",
   "options": [
    "DMT 1",
@@ -57403,6 +59994,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002592",
   "q": "Measles vaccine given to children up to 9 months to protect them from measles. The best description is:",
   "options": [
    "Health promotion",
@@ -57425,6 +60017,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002593",
   "q": "Anticoagulant ability of heparin is augmented by combining with?",
   "options": [
    "Antithrombin III",
@@ -57446,6 +60039,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002594",
   "q": "A woman presented to a doctor with pain and breathlessness. She was looking pale. Her serum level of ferritin was low and Hb was 9g/100ml. Which mineral is deficient?",
   "options": [
    "Iodine",
@@ -57466,6 +60060,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002595",
   "q": "Oral drug used to treat iron deficiency anemia?",
   "options": [
    "Vit b12",
@@ -57488,6 +60083,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002596",
   "q": "A soldier coming back from the Siachin glacier has developed polycythemia. It is due to:",
   "options": [
    "Anxiety",
@@ -57509,6 +60105,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002597",
   "q": "By inhibition of Na-K ATPase what changes occur in cell",
   "options": [
    "Sodium diffuse out of cell",
@@ -57530,6 +60127,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002598",
   "q": "The part of the embryo which attaches to the maternal body and blood then flows into the lacunae is:",
   "options": [
    "Cytotrophoblast",
@@ -57552,6 +60150,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002599",
   "q": "A newborn girl has a third nipple inferior to the normal on chest wall. Which of the following is responsible for this?",
   "options": [
    "Lateral plate mesoderm",
@@ -57574,6 +60173,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002600",
   "q": "A nurse pricks her finger accidentally during ward duties? She might develop?",
   "options": [
    "Hepatitis A and HIV",
@@ -57594,6 +60194,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002601",
   "q": "Due to intake of milk, the iron absorption is:",
   "options": [
    "Affected",
@@ -57616,6 +60217,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002602",
   "q": "Inhibition of Na/K ATPase pump causes?",
   "options": [
    "Cell Lysis",
@@ -57636,6 +60238,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002603",
   "q": "Macrophage activation is best described by?",
   "options": [
    "Activation by lymphokines released by T cells",
@@ -57656,6 +60259,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002604",
   "q": "Upon embryological examination of the embryo, Researchers found the epiblast cells migrating inward through a midline structure on the dorsal surface of embryo and displacing the hypoblast cells and forming different germ layers.This marks the initiation of which of the following processes:",
   "options": [
    "Notochord formation",
@@ -57678,6 +60282,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002605",
   "q": "A patient with cerebral edema is treated with mannitol. The biochemical role of mannitol is as follows:",
   "options": [
    "Rapidly metabolize to glucose",
@@ -57700,6 +60305,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002606",
   "q": "Among the following which statement best explains why hemoglobin unlike myoglobin shows cooperative binding?",
   "options": [
    "Hemoglobin contains four heme groups which bind O2 allosterically",
@@ -57720,6 +60326,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002607",
   "q": "The ultrasound of a female reveals a single placenta, and two amniotic sacs. The doctor says that it happens when the inner cell mass is forming before the formation of amniotic sacs. What is this condition called?",
   "options": [
    "Monochorionic diamniotic twinning",
@@ -57741,6 +60348,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002608",
   "q": "What is the zygosity of monochorionic diamniotic twins?",
   "options": [
    "Monozygotic",
@@ -57762,6 +60370,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002609",
   "q": "Which factor promotes iron absorption?",
   "options": [
    "Vitamin C",
@@ -57783,6 +60392,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002610",
   "q": "1st line of defense in blood?",
   "options": [
    "Neutrophils",
@@ -57804,6 +60414,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002611",
   "q": "The difference between intracellular and extracellular environments is?",
   "options": [
    "Potassium",
@@ -57825,6 +60436,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002612",
   "q": "Glucose and Na+ co-transport is an example of:",
   "options": [
    "Secondary active transport",
@@ -57846,6 +60458,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002613",
   "q": "Mammary glands are formed by which germ layer?",
   "options": [
    "Surface ectoderm",
@@ -57867,6 +60480,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002614",
   "q": "Germ layer forming lining of digestive and respiratory organs?",
   "options": [
    "Endoderm",
@@ -57888,6 +60502,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002615",
   "q": "Junction between apical surface of cell?",
   "options": [
    "Tight junctions (zonula occludens)",
@@ -57909,6 +60524,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002616",
   "q": "Muscles that fix the joints to prevent unwanted movements?",
   "options": [
    "Fixators",
@@ -57932,6 +60548,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002617",
   "q": "Central canal surrounded by lamellae?",
   "options": [
    "Haversian canal",
@@ -57953,6 +60570,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002618",
   "q": "Bipennate muscle example?",
   "options": [
    "Rectus femoris and gastrocnemius",
@@ -57976,6 +60594,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002619",
   "q": "Catalases are present in which organelle?",
   "options": [
    "Peroxisomes",
@@ -57997,6 +60616,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002620",
   "q": "Drug inhibiting GTP breakdown will lead to?",
   "options": [
    "Prolonged activation of G-protein coupled signaling",
@@ -58018,6 +60638,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002621",
   "q": "Problem in peripheral protein major effect?",
   "options": [
    "Impaired signal transduction across the membrane",
@@ -58039,6 +60660,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002622",
   "q": "Lead poisoning in heme synthesis affects which step?",
   "options": [
    "Inhibition of ALA dehydratase and ferrochelatase",
@@ -58060,6 +60682,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002623",
   "q": "Rate limiting step of Heme synthesis?",
   "options": [
    "Condensation of glycine and succinyl-CoA to form ALA",
@@ -58081,6 +60704,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002624",
   "q": "Inhibition of heme synthesis leads to which type of anemia?",
   "options": [
    "Microcytic hypochromic anemia",
@@ -58102,6 +60726,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002625",
   "q": "Adult Hb is?",
   "options": [
    "HbA",
@@ -58123,6 +60748,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002626",
   "q": "A child presents with recurrent throat infections. Tonsillar tissue was sent for histopathology. Examinations revealed tonsillar tissue with crypts covered by stratified squamous non keratinized epithelium with lymphoid nodules beneath it and scattered lymphocytes in connective tissue. Tissue examined is:",
   "options": [
    "Palatine tonsils",
@@ -58145,6 +60771,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002627",
   "q": "A patient has dark urine, abdominal pain, neuro symptoms and accumulation of porphobillionogen. Which enzyme is defective?",
   "options": [
    "Porphobilinogen deaminase",
@@ -58166,6 +60793,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002628",
   "q": "The binding of antibodies to antigens occur through",
   "options": [
    "Fc region",
@@ -58188,6 +60816,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002629",
   "q": "The drug that prevents the rate limiting enzyme of heme synthesis,the immediate effect then is?",
   "options": [
    "Increased synthesis of prophobilinogen",
@@ -58208,6 +60837,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002630",
   "q": "A man comes to OPD showing inability to cross one leg over the other. He feels pains when simultaneously flexing hip and knee joint also there is swelling along a band of muscle extending from anterior superior iliac spine to medial surface of tibia. Which muscle is injured?",
   "options": [
    "Gracilis",
@@ -58230,6 +60860,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002631",
   "q": "Patient with pain and swelling in right groin after laceration near foot, enlarged lymph nodes palpated just below inguinal ligament, no other enlarged lymph nodes found. The doctor suspects it is the first lymph node group that receives lymph from the lower limb. Which group of lymph nodes is it?",
   "options": [
    "Superficial inguinal lymph nodes",
@@ -58253,6 +60884,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 11: Venous and Lymphatic Drainage; Segmental and Sympathetic Innervation; and Comparison of Lower and Upper Limbs"
  },
  {
+  "id": "fmu-002632",
   "q": "A patient has difficulty in walking and weakness in flexion of the hip. Examination shows that there is inflammation of muscle that originates from lumber vertebrae and inserts on lesser trochanter. Which muscle might it be?",
   "options": [
    "Iliacus",
@@ -58275,6 +60907,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002633",
   "q": "For a glycoprotein in which its carbohydrate part is N acetyl glucosamine linked with protein, which of the following statements is true?",
   "options": [
    "Made up of a protein core",
@@ -58295,6 +60928,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002634",
   "q": "Riboflavin deficiency would directly affect which metabolic process?",
   "options": [
    "Decarboxylation in TCA cycle",
@@ -58317,6 +60951,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002635",
   "q": "Interaction between actin and myosin is controlled by:",
   "options": [
    "Tropomyosin",
@@ -58338,6 +60973,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002636",
   "q": "Regulatory proteins in myofibrils are?",
   "options": [
    "Troponin & tropomyosin",
@@ -58359,6 +60995,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002637",
   "q": "A student excites a muscle which contracts as a result of neurotransmitter release. After the contraction ends, the neurotransmitter is removed from the neuromuscular junction by:",
   "options": [
    "Moves away from NMJ",
@@ -58380,6 +61017,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002638",
   "q": "A 68 year old person visits OPD. He has osteoarthritis. Radiograph shows narrowing synovial cavity and osteophytes. Biopsy demonstrates metalloproteins. Cells responsible for this pain and inflammation?",
   "options": [
    "Adipocytes",
@@ -58402,6 +61040,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002639",
   "q": "A hematoma is seen in the front of the upper thigh. Blood flow in dorsalis pedis and posterior tibial is also reduced. The artery is pressed below the inguinal ligament to prevent blood loss. Which artery was damaged?",
   "options": [
    "External iliac",
@@ -58425,6 +61064,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002640",
   "q": "Which drug has a depolarizing effect on NMJ?",
   "options": [
    "Succinylcholine",
@@ -58446,6 +61086,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002641",
   "q": "A patient presents in OPD with loss of initiation of abduction, but when supported abduction occurs normally. Which muscle is likely to be injured?",
   "options": [
    "Deltoid",
@@ -58469,6 +61110,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-002642",
   "q": "Alkaline phosphatase is:",
   "options": [
    "Hydrolase",
@@ -58490,6 +61132,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002643",
   "q": "Fracture of the ischial tuberosity causes the loss of this movement at the knee?",
   "options": [
    "Adduction",
@@ -58513,6 +61156,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 7: Back of Thigh"
  },
  {
+  "id": "fmu-002644",
   "q": "Bleeding gums, poor wound healing. Which vitamin is deficient?",
   "options": [
    "Vitamin C",
@@ -58534,6 +61178,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002645",
   "q": "A 37 year old patient is represented with a stab just below her clavicle. There is a laceration of the thoracoacromial artery and reduced proliferation at the deltopectoral groove, which are supplied by the branches of this artery. But an artery that arises from the axilla remains intact Which artery is it?",
   "options": [
    "Acromial",
@@ -58558,6 +61203,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002646",
   "q": "There is a blockage of inferior vena cava. Blood is returned through an alternate route through the thoracoepigastric vein, it is formed by anastomosis with?",
   "options": [
    "Lateral thoracic vein",
@@ -58581,6 +61227,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 3: Pectoral Region"
  },
  {
+  "id": "fmu-002647",
   "q": "Unitary smooth muscle example?",
   "options": [
    "Visceral smooth muscle",
@@ -58602,6 +61249,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002648",
   "q": "End-plate potential is most closely related to?",
   "options": [
    "All or none principle",
@@ -58623,6 +61271,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002649",
   "q": "Accessory spinal nerve supplies which muscle",
   "options": [
    "Trapezius",
@@ -58646,6 +61295,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 6: Scapular Region"
  },
  {
+  "id": "fmu-002650",
   "q": "The structure under sustentaculum tali?",
   "options": [
    "Flexor hallucis longus",
@@ -58669,6 +61319,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 10: Sole of Foot"
  },
  {
+  "id": "fmu-002651",
   "q": "When calcium ion concentration is low, it affects contraction because:",
   "options": [
    "Calcium maintain resting potential",
@@ -58690,6 +61341,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002652",
   "q": "A person feels weakness in a plantar flexing foot while the knee is flexed. But athletic movements like running and jumping are unaffected. Which muscle is intact?",
   "options": [
    "Gastrocnemius",
@@ -58713,6 +61365,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002653",
   "q": "A man comes to the physician complaining about the weak flexion of his elbow. The flexion of the elbow is specifically very weak when the forearm is in mid-prone position. While there is overall weakness in elbow flexion, the flexion is almost fine when the forearm is in supine position. Weakness of which muscle shows these symptoms?",
   "options": [
    "Brachialis",
@@ -58737,6 +61390,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-002654",
   "q": "The patient has pain and paresthesia on the anterolateral part of the leg. He can flex the knee. He has preserved motor function but decreased sensory function. Wearing tight belts causes the condition to worsen. Which nerve is compressed under inguinal ligament?",
   "options": [
    "Femoral",
@@ -58761,6 +61415,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002655",
   "q": "In Erb's paralysis which nerve roots are damaged?",
   "options": [
    "C5 and C6",
@@ -58784,6 +61439,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002656",
   "q": "A person faces difficulty in standing from sitting position. Which nerve is most probably damaged ?",
   "options": [
    "Inferior Gluteal",
@@ -58806,6 +61462,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002657",
   "q": "Which of the following is an example of negative feedback?",
   "options": [
    "Blood pressure regulation",
@@ -58827,6 +61484,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002658",
   "q": "Sensory loss at the root of the penis, scrotum and labium majus. Which nerve is damaged?",
   "options": [
    "Ilioinguinal nerve",
@@ -58848,6 +61506,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002659",
   "q": "A man having pain in buttock, difficulty in flexion of knee and extension of hip, loss of dorsiflexion, plantar flexion, eversion, inversion and sensory loss over leg and foot except medial border of leg. Which nerve is being damaged?",
   "options": [
    "Medial plantar nerve",
@@ -58872,6 +61531,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002660",
   "q": "A 58 year old lady had surgery anterior to medial malleolus for the treatment of varicose veins. Next day she came with the complaint of loss of sensory function at the dorsal medial side of the foot. However the motor function is intact in this region. Which of the following nerves is likely to be damaged?",
   "options": [
    "Superficial peroneal",
@@ -58894,6 +61554,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-002661",
   "q": "Sensory loss in the first web space on the dorsum of the foot. Dorsiflexion and extension of the toes is weak. Eversion and plantar flexion are unaffected. Which nerve is damaged?",
   "options": [
    "Deep peroneal nerve",
@@ -58917,6 +61578,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-002662",
   "q": "During a research, the calcium was removed although the acetylcholine vesicle at the neuron terminal remains normal. What activity of acetylcholine vesicle release was interrupted?",
   "options": [
    "Acetylcholine synthesis from acetyl and Choline",
@@ -58937,6 +61599,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002663",
   "q": "A patient with long-term NSAID use presents with gastric irritation. Reduction of which eicosanoid is responsible for impaired gastric mucosal integrity?",
   "options": [
    "LKA4",
@@ -58959,6 +61622,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002664",
   "q": "Which lipoprotein carries cholesterol from liver to peripheral tissues?",
   "options": [
    "LDL",
@@ -58979,6 +61643,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002665",
   "q": "Tidal volume is:",
   "options": [
    "500 ml",
@@ -59000,6 +61665,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002666",
   "q": "A patient presents with disease of the chest wall and pleura with abdominal pain because of the nerve supply of parietal pleura. Which nerve is involved?",
   "options": [
    "Great splanchnic",
@@ -59024,6 +61690,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 15: Thoracic Cavity and Pleurae"
  },
  {
+  "id": "fmu-002667",
   "q": "Blockage of which nerve will have a cardio accelerator effect?",
   "options": [
    "Phrenic",
@@ -59045,6 +61712,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002668",
   "q": "Which enzyme combination is cardiac specific for confirming MI?",
   "options": [
    "CK-MB & AST",
@@ -59065,6 +61733,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002669",
   "q": "Which isoform of CK is present in abundance in cardiac muscle?",
   "options": [
    "CK-MB",
@@ -59086,6 +61755,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002670",
   "q": "Cofactors are basically:",
   "options": [
    "Nonprotein molecules which are required by enzymes for activity",
@@ -59108,6 +61778,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002671",
   "q": "Which of the following factors is responsible for diffusion of CO2 from blood to alveoli despite very low pressure gradient?",
   "options": [
    "Thickness of respiratory membrane",
@@ -59130,6 +61801,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002672",
   "q": "What will be found in a patient with failing dilated left ventricle and normal resting mean blood pressure?",
   "options": [
    "Decreased heart rate",
@@ -59152,6 +61824,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002673",
   "q": "Which force prevents the alveoli from collapsing?",
   "options": [
    "Trans pulmonary and atmospheric pressure",
@@ -59172,6 +61845,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002674",
   "q": "A child is born at the 24th week of gestation. He has to do increased work against:",
   "options": [
    "Tissue resistance",
@@ -59192,6 +61866,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002675",
   "q": "Dead space volume:",
   "options": [
    "100 ml",
@@ -59214,6 +61889,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002676",
   "q": "Ejection fraction of a patient is 40%, but normally it is:",
   "options": [
    "30%",
@@ -59235,6 +61911,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002677",
   "q": "The speed of action potential from fastest to slowest:",
   "options": [
    "Purkinje, atrium, AV node",
@@ -59256,6 +61933,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002678",
   "q": "Positive ionotropic drug digitalis reduce ischemic cardiac pain angina in case of dilated left ventricle by:",
   "options": [
    "Reducing ventricular filling time",
@@ -59276,6 +61954,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002679",
   "q": "Coronary blood regulation is controlled by?",
   "options": [
    "Autonomic nerves",
@@ -59297,6 +61976,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002680",
   "q": "A 65 years old woman has a sedentary lifestyle and is diabetic. She has difficulty while breathing. Which of the following factors is non modifiable?",
   "options": [
    "Old age",
@@ -59318,6 +61998,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002681",
   "q": "A patient was presented with low grade fever, night sweats, fatigue, persistent cough, and coughing with blood. Most susceptible diagnosis is:",
   "options": [
    "Asthma",
@@ -59340,6 +62021,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002682",
   "q": "First heart sound S1 is produced due to :",
   "options": [
    "Closure of AV valves",
@@ -59361,6 +62043,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002683",
   "q": "A patient sustains large amounts of blood loss. What will be the effect?",
   "options": [
    "Polyurea",
@@ -59382,6 +62065,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002684",
   "q": "It affects Vmax:",
   "options": [
    "Enzyme concentration",
@@ -59403,6 +62087,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002685",
   "q": "Ionotropic effect refers to:",
   "options": [
    "Increase in conduction velocity",
@@ -59423,6 +62108,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002686",
   "q": "Increased airway resistance in?",
   "options": [
    "Bronchi",
@@ -59445,6 +62131,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002687",
   "q": "Which cells of the respiratory system are representatives of the enteroendocrine system?",
   "options": [
    "Neuroendocrine cells",
@@ -59466,6 +62153,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002688",
   "q": "The second costal cartilage can be located by palpating which of the following structure:",
   "options": [
    "Sternal notch",
@@ -59488,6 +62176,7 @@ const MCQ_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002689",
   "q": "A woman suffers with mitral valve prolapse which results in mitral regurgitation. This condition leads to?",
   "options": [
    "Decreased cardiac output",
@@ -59508,6 +62197,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002690",
   "q": "If the femoral artery is ligated in the adductor canal, blood can still reach the leg mainly through which anastomosis?",
   "options": [
    "Cruciate anastomosis",
@@ -59529,6 +62219,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002691",
   "q": "The knee joint is which type of joint?",
   "options": [
    "Plane",
@@ -59551,6 +62242,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002692",
   "q": "Myosin light chain kinase undergoes phosphorylation-dependent activation in which type of muscle?",
   "options": [
    "Smooth muscle only",
@@ -59572,6 +62264,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002693",
   "q": "A person is unable to prevent anterior displacement of the tibia on the femur (posterior displacement of the femur on a fixed tibia) due to impairment of which ligament?",
   "options": [
    "Anterior cruciate ligament",
@@ -59594,6 +62287,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002694",
   "q": "The great saphenous vein drains into which vein?",
   "options": [
    "Femoral vein",
@@ -59615,6 +62309,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002695",
   "q": "In intense sprinting, fast adenosine triphosphate production for the first 10 seconds is derived mainly from:",
   "options": [
    "Glycolysis",
@@ -59637,6 +62332,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002696",
   "q": "Amyloid proteins are misfolded beta-pleated sheets which aggregate in the form of:",
   "options": [
    "Prions",
@@ -59658,6 +62354,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002697",
   "q": "In osteogenesis imperfecta, which of the following structures is primarily affected?",
   "options": [
    "Bone",
@@ -59679,6 +62376,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002698",
   "q": "The defective extracellular matrix component that causes Marfan syndrome is:",
   "options": [
    "Collagen type I",
@@ -59701,6 +62399,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002699",
   "q": "Which bone is formed mainly by intramembranous ossification?",
   "options": [
    "Femur",
@@ -59723,6 +62422,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002700",
   "q": "Ultrasound of a woman at the 20th week of pregnancy shows a fetus with multiple fractures of long bones. The fetus is suffering from:",
   "options": [
    "Achondroplasia",
@@ -59744,6 +62444,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002701",
   "q": "During surgery, a nerve carrying impulses to the muscle that holds the scapula against the thoracic wall is damaged. Which nerve is it?",
   "options": [
    "Long thoracic nerve",
@@ -59765,6 +62466,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002702",
   "q": "The muscle of the anterior wall of the axilla supplied by both lateral and medial pectoral nerves is:",
   "options": [
    "Pectoralis major",
@@ -59786,6 +62488,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002703",
   "q": "The quadrangular space transmits which artery?",
   "options": [
    "Posterior circumflex humeral artery",
@@ -59807,6 +62510,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002704",
   "q": "Several weeks after skeletal muscle denervation, which change occurs?",
   "options": [
    "Hypertrophy",
@@ -59829,6 +62533,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002705",
   "q": "Which cell type maintains bone matrix and is found in the lacunae of bone matrix?",
   "options": [
    "Osteoclasts",
@@ -59851,6 +62556,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002706",
   "q": "Osteocytes are connected to other osteocytes through:",
   "options": [
    "Lacunae",
@@ -59872,6 +62578,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002707",
   "q": "Which cartilage contains both type I and type II collagen and dense bundles visible under the microscope?",
   "options": [
    "Fibrous cartilage",
@@ -59894,6 +62601,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002708",
   "q": "Cartilage in the external ear and epiglottis is:",
   "options": [
    "Fibrocartilage",
@@ -59916,6 +62624,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002709",
   "q": "A histopathologist observed a slide of uterus and found a benign growth in the uterine smooth muscles. This could be a:",
   "options": [
    "Leiomyoma",
@@ -59937,6 +62646,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002710",
   "q": "A fetus shows multiple skeletal deformities due to defective type II collagen synthesis. The structure primarily affected is:",
   "options": [
    "Membranous bones of skull",
@@ -59959,6 +62669,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002711",
   "q": "If the elbow is dislocated posteriorly, which nerve is most at risk among the following?",
   "options": [
    "Ulnar nerve",
@@ -59980,6 +62691,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002712",
   "q": "The structure arising from the medial side of the dorsal venous arch of the hand and ascending on the medial side of the forearm and arm is the:",
   "options": [
    "Cephalic vein",
@@ -60002,6 +62714,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002713",
   "q": "Which one of the following is a muscle of the first layer of the sole of the foot?",
   "options": [
    "Flexor digitorum brevis",
@@ -60024,6 +62737,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002714",
   "q": "Which one of these is an intracapsular structure of the knee joint?",
   "options": [
    "Tibial collateral ligament",
@@ -60045,6 +62759,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002715",
   "q": "The anterior interosseous artery, supplying deep muscles of the anterior forearm, is a branch of which artery?",
   "options": [
    "Radial artery",
@@ -60067,6 +62782,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002716",
   "q": "The superior radioulnar joint is which type of joint?",
   "options": [
    "Plane",
@@ -60088,6 +62804,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002717",
   "q": "A patient with myasthenia gravis is given an acetylcholinesterase inhibitor. It proves beneficial by increasing:",
   "options": [
    "Amount of acetylcholine released from the nerve terminal",
@@ -60109,6 +62826,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002718",
   "q": "A 60-year-old man presents with tingling of hands and feet, positive Chvostek sign, and elevated parathyroid hormone and phosphorus. The most likely diagnosis is:",
   "options": [
    "Vitamin D deficiency",
@@ -60130,6 +62848,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002719",
   "q": "Which of the following is a non-essential amino acid?",
   "options": [
    "Histidine",
@@ -60151,6 +62870,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002720",
   "q": "The correct temporal sequence of events at the neuromuscular junction is:",
   "options": [
    "Action potential in motor nerve; depolarization of muscle end plate; calcium entry into presynaptic terminal",
@@ -60172,6 +62892,7 @@ const MCQ_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002721",
   "q": "The most medial structure passing deep to the extensor retinaculum of the foot is:",
   "options": [
    "Deep peroneal nerve",
@@ -60195,6 +62916,7 @@ const MCQ_BANK = [
 ];
 const PRACTICE_BANK = [
  {
+  "id": "fmu-002722",
   "answer": 1,
   "explanation": "The posterior interosseous nerve supplies extensor digitorum and extensor indicis after extensor carpi radialis longus has taken its radial branch, so finger extension is lost while wrist extension persists with radial deviation. Axillary radial injury would also abolish wrist extension and triceps action, while median and ulnar lesions do not cause finger drop.",
   "options": [
@@ -60217,6 +62939,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002723",
   "answer": 2,
   "explanation": "The subscapular artery is the largest branch of the third part of the axillary artery and gives the circumflex scapular and thoracodorsal branches. The circumflex humeral arteries are smaller terminal branches of the third part, and the thoracoacromial artery arises from the second part.",
   "options": [
@@ -60239,6 +62962,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002724",
   "answer": 3,
   "explanation": "The axillary nerve winds around the surgical neck with the posterior circumflex humeral vessels and supplies deltoid, the prime abductor from 15 to 90 degrees, with sensory supply to the skin over the lower deltoid. Suprascapular injury weakens initiation of abduction and lateral rotation, radial injury causes wrist drop, and musculocutaneous injury weakens elbow flexion.",
   "options": [
@@ -60261,6 +62985,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 4: Axilla"
  },
  {
+  "id": "fmu-002725",
   "answer": 0,
   "explanation": "Palmar interossei adduct the thumb, index, ring and little fingers toward the axial line through the third digit (PAD). Dorsal interossei abduct away from that line (DAB), while distal flexion is by flexor digitorum profundus and interphalangeal extension involves the interossei together with lumbricals.",
   "options": [
@@ -60283,6 +63008,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002726",
   "answer": 2,
   "explanation": "From lateral to medial the cubital fossa contains the biceps tendon, brachial artery and median nerve, so the brachial artery lies medial to the tendon and lateral to the median nerve. The bicipital aponeurosis passes superficial to the artery and nerve, separating them from the median cubital vein.",
   "options": [
@@ -60305,6 +63031,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002727",
   "answer": 2,
   "explanation": "The radial artery winds around the wrist beneath abductor pollicis longus and extensor pollicis brevis and crosses the floor of the snuffbox formed by scaphoid and trapezium. The ulnar artery enters the hand via Guyon's canal at the pisiform, and the brachial and anterior interosseous arteries do not reach the snuffbox.",
   "options": [
@@ -60327,6 +63054,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002728",
   "answer": 3,
   "explanation": "Biceps brachii inserts on the radial tuberosity and is a powerful supinator, most effective with the elbow flexed to about 90 degrees when its line of pull is optimal. Pronator teres pronates, brachioradialis returns the forearm to midposition, and supinator acts alone in unresisted supination with the elbow extended.",
   "options": [
@@ -60349,6 +63077,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-002729",
   "answer": 0,
   "explanation": "Adductor pollicis is supplied by the deep branch of the ulnar nerve; when it fails, flexor pollicis longus (median) compensates by flexing the thumb interphalangeal joint during pinch, giving Froment sign. The other thenar and long flexor muscles are median-supplied and remain intact in isolated ulnar injury.",
   "options": [
@@ -60371,6 +63100,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002730",
   "answer": 1,
   "explanation": "Trapezius paralysis from spinal accessory (CN XI) injury causes shoulder droop and lateral winging, worse on abduction because the scapula cannot rotate upward. Long thoracic injury causes medial winging on pushing against a wall, while thoracodorsal and dorsal scapular injuries affect latissimus dorsi and rhomboids respectively.",
   "options": [
@@ -60393,6 +63123,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 4: Cranial Nerves"
  },
  {
+  "id": "fmu-002731",
   "answer": 2,
   "explanation": "A femoral hernia protrudes through the femoral canal below the inguinal ligament and lateral to the pubic tubercle, and is commoner in multiparous women with a high strangulation risk. Inguinal hernias emerge above the ligament and medial to the pubic tubercle, while obturator hernia presents with medial thigh pain rather than a groin lump.",
   "options": [
@@ -60415,6 +63146,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 16: Anterior Abdominal Wall"
  },
  {
+  "id": "fmu-002732",
   "answer": 3,
   "explanation": "The saphenous nerve, the sensory continuation of the femoral nerve, pierces the vastoadductor membrane and emerges between sartorius and gracilis to supply the medial leg and foot. The femoral artery and vein pass through the adductor hiatus to become popliteal vessels, which the saphenous nerve does not follow.",
   "options": [
@@ -60437,6 +63169,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 3: Front of Thigh"
  },
  {
+  "id": "fmu-002733",
   "answer": 0,
   "explanation": "Popliteus unlocks the locked extended knee by laterally rotating the femur on the tibia, relaxing the cruciate and collateral ligaments. Medial rotation of the femur contributes to locking, and abnormal anterior tibial translation indicates anterior cruciate ligament failure rather than unlocking.",
   "options": [
@@ -60459,6 +63192,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002734",
   "answer": 1,
   "explanation": "The deep fibular nerve supplies the anterior compartment muscles that dorsiflex the ankle and gives a small cutaneous branch to the first web space. Superficial fibular injury affects eversion and most of the dorsum, saphenous loss is medial, and sural loss is posterolateral.",
   "options": [
@@ -60481,6 +63215,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-002735",
   "answer": 2,
   "explanation": "The tibial nerve supplies the posterior compartment of the leg (plantarflexors and invertors via tibialis posterior) and the skin of the sole via medial and lateral plantar branches. Common fibular injury causes foot drop with dorsal sensory loss, while femoral and obturator injuries affect the anterior and medial thigh compartments.",
   "options": [
@@ -60503,6 +63238,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 9: Back of Leg"
  },
  {
+  "id": "fmu-002736",
   "answer": 3,
   "explanation": "In most people the sciatic nerve leaves the pelvis through the greater sciatic foramen below piriformis, the key landmark of the gluteal region. Emergence above or through piriformis is a variant (piriformis syndrome), and the pudendal nerve hooks around the ischial spine medially.",
   "options": [
@@ -60525,6 +63261,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 5: Gluteal Region"
  },
  {
+  "id": "fmu-002737",
   "answer": 0,
   "explanation": "The anterior compartment contains tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius with the deep fibular nerve and anterior tibial vessels, all compressed when compartment pressure rises. Gastrocnemius, soleus and flexor digitorum longus are posterior, and the fibular muscles are lateral.",
   "options": [
@@ -60547,6 +63284,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Front of Leg with Dorsum of Foot; Lateral and Medial Sides of Leg"
  },
  {
+  "id": "fmu-002738",
   "answer": 1,
   "explanation": "The C-shaped medial meniscus is firmly fixed to the tibial (medial) collateral ligament and joint capsule, so it cannot glide away during twisting injuries and tears. The lateral meniscus is more closed (nearly O-shaped), more mobile, and separated from the fibular collateral ligament by popliteus.",
   "options": [
@@ -60569,6 +63307,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 12: Joints of Lower Limb"
  },
  {
+  "id": "fmu-002739",
   "answer": 2,
   "explanation": "The thoracic duct drains the whole body below the diaphragm plus the left half above it, emptying at the junction of the left subclavian and internal jugular veins. The right side of the head and neck, right upper limb and right thorax drain via the right lymphatic duct.",
   "options": [
@@ -60591,6 +63330,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002740",
   "answer": 3,
   "explanation": "The azygos vein arches forward over the root of the right lung, above the right main bronchus, to join the superior vena cava. On the left the aortic arch occupies the corresponding position, and the azygos does not arch over the left bronchus or lie anterior to the carina.",
   "options": [
@@ -60613,6 +63353,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002741",
   "answer": 0,
   "explanation": "Each bronchopulmonary segment is a pyramidal, surgically resectable unit supplied by a tertiary segmental bronchus with its own segmental pulmonary artery branch, separated by intersegmental veins. Lobar bronchi supply whole lobes and main bronchi supply whole lungs.",
   "options": [
@@ -60635,6 +63376,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 16: Lungs"
  },
  {
+  "id": "fmu-002742",
   "answer": 1,
   "explanation": "The phrenic nerve (C3, C4, C5) supplies sensory fibres to the fibrous and parietal serous pericardium and mediastinal pleura, and these cervical segments also supply the supraclavicular skin of the shoulder tip, causing referred pain. Thoracic dermatomes supply the chest wall itself, not the shoulder tip.",
   "options": [
@@ -60657,6 +63399,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 18: Pericardium and Heart"
  },
  {
+  "id": "fmu-002743",
   "answer": 3,
   "explanation": "The oesophagus is narrowest at its beginning, where cricopharyngeus forms the upper oesophageal sphincter at C6; a swallowed coin in a child most commonly lodges at this first constriction. Other constrictions are at the aortic arch/left main bronchus crossing and where it pierces the diaphragm at T10.",
   "options": [
@@ -60679,6 +63422,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 20: Trachea, Oesophagus and Thoracic Duct"
  },
  {
+  "id": "fmu-002744",
   "answer": 3,
   "explanation": "The main intercostal vein, artery and nerve run in the costal groove at the lower border of each rib (VAN from above down), so instruments are introduced just above the rib below to avoid them. The collateral branch runs near the upper border of the rib below but is much smaller.",
   "options": [
@@ -60701,6 +63445,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 13: Bones and Joints of Thorax"
  },
  {
+  "id": "fmu-002745",
   "answer": 0,
   "explanation": "The left recurrent laryngeal nerve hooks under the aortic arch beside the ligamentum arteriosum (the remnant of the ductus) and is vulnerable during ductus surgery, paralysing the left vocal fold. The right nerve hooks around the right subclavian artery in the neck, away from the operative field.",
   "options": [
@@ -60723,6 +63468,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 19: Superior Vena Cava, Aorta and Pulmonary Trunk"
  },
  {
+  "id": "fmu-002746",
   "answer": 1,
   "explanation": "The caval opening is highest at T8 in the central tendon and also transmits the right phrenic nerve branches. The oesophageal hiatus is at T10 and the aortic hiatus at T12, remembered as 'I ate ten eggs at twelve' (IVC T8, oesophagus T10, aorta T12).",
   "options": [
@@ -60745,6 +63491,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 26: Diaphragm"
  },
  {
+  "id": "fmu-002747",
   "answer": 2,
   "explanation": "The deep ring is an opening in transversalis fascia lateral to the inferior epigastric vessels, so an indirect hernia entering it lies lateral to the artery. A direct hernia pushes through Hesselbach's triangle medial to the inferior epigastric artery, and the femoral canal is below the inguinal ligament.",
   "options": [
@@ -60767,6 +63514,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 16: Anterior Abdominal Wall"
  },
  {
+  "id": "fmu-002748",
   "answer": 3,
   "explanation": "McBurney's point lies one-third along the line from the right anterior superior iliac spine to the umbilicus (two-thirds from the umbilicus), overlying the base of the appendix where appendicitis tenderness is maximal. The midpoint of the inguinal ligament marks the deep ring region, not the appendix.",
   "options": [
@@ -60789,6 +63537,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 20: Small and Large Intestines"
  },
  {
+  "id": "fmu-002749",
   "answer": 0,
   "explanation": "The portal vein forms behind the neck of the pancreas at L2 from the splenic and superior mesenteric veins, with the inferior mesenteric vein usually joining the splenic vein. The hepatic veins drain the liver into the inferior vena cava and take no part in portal formation.",
   "options": [
@@ -60811,6 +63560,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 23: Spleen, Pancreas and Liver"
  },
  {
+  "id": "fmu-002750",
   "answer": 1,
   "explanation": "The hepatorenal recess between the liver and right kidney is the most dependent part of the upper peritoneal cavity in the supine position and a common site for free fluid on FAST scanning. The rectovesical (not rectouterine) pouch is dependent when erect in males, and the lesser sac is behind the stomach.",
   "options": [
@@ -60833,6 +63583,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 24: Kidney and Ureter"
  },
  {
+  "id": "fmu-002751",
   "answer": 2,
   "explanation": "The coeliac trunk arises just below the aortic hiatus at T12 and trifurcates into left gastric, splenic and common hepatic arteries supplying foregut derivatives. The superior mesenteric artery arises at L1 and the inferior mesenteric at L3.",
   "options": [
@@ -60855,6 +63606,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 21: Large Blood Vessels of the Gut"
  },
  {
+  "id": "fmu-002752",
   "answer": 3,
   "explanation": "Below the arcuate line (about midway between umbilicus and pubic symphysis) the aponeuroses of all three flat muscles pass anterior to rectus, leaving only transversalis fascia posteriorly — a site of weakness. Above the line the aponeuroses split around the muscle.",
   "options": [
@@ -60877,6 +63629,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 16: Anterior Abdominal Wall"
  },
  {
+  "id": "fmu-002753",
   "answer": 0,
   "explanation": "The hepatoduodenal ligament containing the portal triad (bile duct, hepatic artery proper and portal vein) forms the anterior boundary of the epiploic foramen, which is why clamping it (Pringle manoeuvre) controls hepatic inflow. The IVC is the posterior boundary and the caudate lobe the superior boundary.",
   "options": [
@@ -60899,6 +63652,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 18: Abdominal Cavity and Peritoneum"
  },
  {
+  "id": "fmu-002754",
   "answer": 1,
   "explanation": "The third part of the duodenum crosses the midline at L3 in the angle between the aorta posteriorly and the superior mesenteric artery anteriorly, and is compressed when that angle narrows, causing proximal obstruction. The left renal vein can be compressed in the same angle (nutcracker phenomenon), but the bowel structure asked here is the third part of duodenum.",
   "options": [
@@ -60921,6 +63675,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 20: Small and Large Intestines"
  },
  {
+  "id": "fmu-002755",
   "answer": 2,
   "explanation": "A lower motor neuron facial lesion at the stylomastoid foramen paralyses the whole ipsilateral face including frontalis, because forehead muscles receive bilateral cortical input only at the upper motor neuron level. Forehead sparing would indicate an upper motor neuron lesion, and trigeminal or hypoglossal lesions do not move the face.",
   "options": [
@@ -60943,6 +63698,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 5: Parotid Region"
  },
  {
+  "id": "fmu-002756",
   "answer": 3,
   "explanation": "The abducent nerve lies freely inside the cavernous sinus beside the internal carotid artery, while III, IV, V1 and V2 are protected in the lateral dural wall, so VI fails first with loss of lateral gaze. The others are involved later as thrombosis expands.",
   "options": [
@@ -60965,6 +63721,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 4: Cranial Nerves"
  },
  {
+  "id": "fmu-002757",
   "answer": 0,
   "explanation": "The parotid duct crosses the masseter, pierces buccinator and opens on a papilla opposite the upper second molar tooth, a landmark palpated in parotid examination. Wharton's duct of the submandibular gland opens at the sublingual caruncle in the floor of mouth.",
   "options": [
@@ -60987,6 +63744,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 5: Parotid Region"
  },
  {
+  "id": "fmu-002758",
   "answer": 1,
   "explanation": "The recurrent laryngeal nerve ascends in the tracheo-oesophageal groove closely related to the inferior thyroid artery and supplies all intrinsic laryngeal muscles except cricothyroid, so its injury paralyses the vocal cord. The external laryngeal nerve runs with the superior thyroid artery and supplies cricothyroid, affecting pitch only.",
   "options": [
@@ -61009,6 +63767,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 16: Larynx"
  },
  {
+  "id": "fmu-002759",
   "answer": 2,
   "explanation": "The submandibular duct runs forward on hyoglossus (with the lingual nerve looping beneath it) and opens at the sublingual caruncle lateral to the lingual frenulum; its long, upward course and viscous secretion predispose to stones. The parotid papilla is the opening of Stensen's duct.",
   "options": [
@@ -61031,6 +63790,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 17: Tongue"
  },
  {
+  "id": "fmu-002760",
   "answer": 3,
   "explanation": "The pterion overlies the anterior branch of the middle meningeal artery in its groove on the inner table; fracture lacerates the artery, and arterial blood strips dura from bone as a lens-shaped extradural haematoma with a lucid interval. Subdural bleeding is venous from bridging veins, and berry aneurysms bleed into the subarachnoid space.",
   "options": [
@@ -61053,6 +63813,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 2: Meninges of the Brain and Cerebrospinal Fluid"
  },
  {
+  "id": "fmu-002761",
   "answer": 0,
   "explanation": "The veins of the nose and upper lip drain via the angular vein to the superior ophthalmic vein and cavernous sinus; lacking valves, they allow retrograde spread of infection (cavernous sinus thrombosis). Scalp infections spread via emissary veins to dural sinuses by a different route.",
   "options": [
@@ -61075,6 +63836,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 15: Nose, Paranasal Sinuses and Pterygopalatine Fossa"
  },
  {
+  "id": "fmu-002762",
   "answer": 1,
   "explanation": "The carotid sheath encloses the common/internal carotid artery medially, internal jugular vein laterally and vagus nerve posteriorly between them; the sympathetic trunk lies behind the sheath embedded in prevertebral fascia. The ansa cervicalis lies embedded in the anterior wall of the sheath.",
   "options": [
@@ -61097,6 +63859,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 3, Ch. 4: Anterior Triangle of the Neck"
  },
  {
+  "id": "fmu-002763",
   "answer": 2,
   "explanation": "The lateral convexity cortex supplied by the MCA represents face and upper limb predominantly on the motor homunculus, so MCA stroke weakens the contralateral face and arm more than the leg. Leg-predominant weakness suggests anterior cerebral artery territory, and cerebellar signs suggest posterior circulation.",
   "options": [
@@ -61119,6 +63882,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 8: Arm"
  },
  {
+  "id": "fmu-002764",
   "answer": 3,
   "explanation": "Corticospinal and corticobulbar fibres occupy the posterior limb (with corticobulbar fibres near the genu), so a small capsular lesion causes dense contralateral hemiplegia of face, arm and leg. The anterior limb carries frontopontine and thalamocortical fibres, and the retrolentiform part carries optic radiations.",
   "options": [
@@ -61141,6 +63905,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 8: Cerebrum, Diencephalon, Basal Nuclei and White Matter"
  },
  {
+  "id": "fmu-002765",
   "answer": 0,
   "explanation": "Spinothalamic fibres cross in the anterior white commissure within 1-2 segments of entry, so cord hemisection causes contralateral pain and temperature loss starting just below the lesion, with ipsilateral loss of proprioception and motor function from dorsal column and corticospinal damage. Glove-and-stocking loss is peripheral neuropathy.",
   "options": [
@@ -61163,6 +63928,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 3: Spinal Cord"
  },
  {
+  "id": "fmu-002766",
   "answer": 1,
   "explanation": "The vermis and flocculonodular lobe control axial and trunk musculature and balance, so midline lesions cause truncal ataxia and gait instability with relatively normal limbs. Limb intention tremor points to a cerebellar hemisphere lesion, and resting tremor with rigidity is parkinsonism.",
   "options": [
@@ -61185,6 +63951,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 6: Cerebellum"
  },
  {
+  "id": "fmu-002767",
   "answer": 2,
   "explanation": "The single anterior spinal artery supplies the anterior two-thirds of the cord including corticospinal and spinothalamic tracts, while the paired posterior spinal arteries supply the dorsal columns; hence motor and pain-temperature function is lost with proprioception preserved. The basilar artery supplies the brainstem and posterior cerebrum, not the cord columns.",
   "options": [
@@ -61207,6 +63974,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 5: Brainstem"
  },
  {
+  "id": "fmu-002768",
   "answer": 3,
   "explanation": "In adults the conus medullaris ends at about the L1/L2 disc, below which the thecal sac contains only cauda equina roots that float away from the needle; hence LP is done at L3/L4 or L4/L5. In neonates the cord ends lower (about L3), altering the safe level.",
   "options": [
@@ -61229,6 +63997,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 4, Ch. 3: Spinal Cord"
  },
  {
+  "id": "fmu-002769",
   "answer": 0,
   "explanation": "Synovial joint surfaces are covered by hyaline (articular) cartilage, which is avascular and nourished by synovial fluid. Fibrocartilage forms menisci and intervertebral discs, elastic cartilage forms the epiglottis and auricle, and periosteum covers non-articular bone.",
   "options": [
@@ -61251,6 +64020,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002770",
   "answer": 1,
   "explanation": "Sesamoid bones ossify within tendons where they glide over bone; the patella, the largest sesamoid, develops in the quadriceps femoris tendon and increases its leverage at the knee. Gastrocnemius may contain the small fabella, but the textbook classic example is the patella in quadriceps.",
   "options": [
@@ -61273,6 +64043,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002771",
   "answer": 2,
   "explanation": "Useful surface dermatome landmarks are T4 at the nipples, T7 at the xiphisternum and T10 at the umbilicus, with L1 over the groin. These landmarks guide localisation of spinal cord levels in sensory examination.",
   "options": [
@@ -61295,6 +64066,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002772",
   "answer": 3,
   "explanation": "Length growth occurs by endochondral ossification at the epiphyseal (growth) plate, where cartilage is progressively replaced by bone on the diaphyseal side until fusion. Intramembranous ossification forms flat skull bones and contributes to thickness growth via the periosteum.",
   "options": [
@@ -61317,6 +64089,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 1: Introduction"
  },
  {
+  "id": "fmu-002773",
   "answer": 0,
   "explanation": "The cranial neuropore normally closes about day 25; its failure leaves the forebrain exposed and degenerating as anencephaly, incompatible with life. Failure of the caudal neuropore (about day 27) causes spinal dysraphism such as meningomyelocele, while spina bifida occulta is a vertebral arch defect only.",
   "options": [
@@ -61339,6 +64112,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002774",
   "answer": 1,
   "explanation": "In the third week the primitive streak enables gastrulation: epiblast cells invaginate to form endoderm and mesoderm, leaving ectoderm above — the trilaminar disc from which all tissues derive. Neurulation follows in the late third and fourth weeks, and limb buds appear in the fourth week.",
   "options": [
@@ -61361,6 +64135,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002775",
   "answer": 2,
   "explanation": "Functional then anatomical closure of the ductus arteriosus after birth leaves the ligamentum arteriosum between the aortic arch and left pulmonary artery, with the left recurrent laryngeal nerve hooking beneath it. Ligamentum teres and venosum are remnants of the umbilical vein and ductus venosus.",
   "options": [
@@ -61383,6 +64158,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002776",
   "answer": 3,
   "explanation": "First (mandibular) arch mesoderm forms the muscles of mastication, mylohyoid, anterior digastric, tensor tympani and tensor veli palatini, all supplied by the mandibular division of the trigeminal nerve (arch nerve CN V3). Second arch muscles are supplied by the facial nerve and third arch stylopharyngeus by glossopharyngeal.",
   "options": [
@@ -61405,6 +64181,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002777",
   "answer": 0,
   "explanation": "A single flat layer (alveoli, endothelium, mesothelium) minimises diffusion distance for gases and filtrate exchange. The oesophagus is lined by stratified squamous non-keratinised epithelium to withstand abrasion from swallowed food.",
   "options": [
@@ -61427,6 +64204,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002778",
   "answer": 1,
   "explanation": "Keratinised stratified squamous epithelium forms the epidermis, where surface cells lose nuclei and fill with keratin to provide a dry waterproof barrier. Vagina and oesophagus are non-keratinised (living nucleated surface cells) and corneal epithelium is a thin non-keratinised stratified squamous type.",
   "options": [
@@ -61449,6 +64227,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002779",
   "answer": 2,
   "explanation": "Osteoclasts are large multinucleated cells of monocyte-macrophage lineage that occupy resorption pits (Howship's lacunae) and dissolve bone with acid and enzymes. Osteoblasts lay down osteoid, osteocytes are mature cells trapped in lacunae maintaining matrix, and neither resorbs bone.",
   "options": [
@@ -61471,6 +64250,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002780",
   "answer": 3,
   "explanation": "Goblet cells are single mucus-secreting cells interspersed in respiratory and intestinal epithelium and are the classic unicellular exocrine gland, discharging mucinogen granules by exocytosis. Multicellular glands have ducts and secretory units, and holocrine secretion (sebaceous) involves whole-cell rupture.",
   "options": [
@@ -61493,6 +64273,7 @@ const PRACTICE_BANK = [
   "chapter_bd": null
  },
  {
+  "id": "fmu-002781",
   "q": "In a healthy 70-kg adult man, total body water is approximately 42 litres. How is this water distributed between the intracellular and extracellular compartments?",
   "options": [
    "Intracellular 28 L, extracellular 14 L",
@@ -61513,6 +64294,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002782",
   "q": "A laboratory adds red blood cells to a solution that has the same total osmolarity as plasma but contains only urea, which freely crosses the red cell membrane. What will happen to the cells?",
   "options": [
    "They will shrink and crenate",
@@ -61533,6 +64315,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002783",
   "q": "Which of the following changes would most increase the rate of simple diffusion of a lipid-soluble substance across a cell membrane?",
   "options": [
    "Decreasing the membrane surface area",
@@ -61553,6 +64336,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002784",
   "q": "Cardiac glycosides such as ouabain inhibit the Na+-K+ ATPase pump. What is the most likely immediate consequence for a cell exposed to ouabain?",
   "options": [
    "The cell gains Na+, loses K+ and tends to swell",
@@ -61573,6 +64357,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002785",
   "q": "Glucose uptake into skeletal muscle and adipose tissue is greatly increased by insulin. Which transport mechanism is responsible?",
   "options": [
    "Simple diffusion through the lipid bilayer",
@@ -61593,6 +64378,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002786",
   "q": "A child with a defect in receptor-mediated endocytosis has very high plasma LDL cholesterol. Failure of which step best explains this finding?",
   "options": [
    "LDL particles cannot be recognised because coated pits fail to internalise the LDL-receptor complex",
@@ -61613,6 +64399,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002787",
   "q": "During recruitment of motor units for a gradually increasing voluntary contraction, which motor units are normally activated first?",
   "options": [
    "Small, slow, fatigue-resistant motor units",
@@ -61633,6 +64420,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002788",
   "q": "A muscle spindle is stretched passively. Which structure primarily detects the change in muscle length and initiates the stretch reflex?",
   "options": [
    "Intrafusal fibres whose sensory endings discharge with stretch",
@@ -61653,6 +64441,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002789",
   "q": "A skeletal muscle is stimulated repeatedly at a frequency so high that no relaxation occurs between stimuli and tension reaches a smooth maximum plateau. This state is called:",
   "options": [
    "Treppe (staircase phenomenon)",
@@ -61673,6 +64462,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002790",
   "q": "Which fibre type is most characteristic of postural muscles that must contract for long periods without fatigue?",
   "options": [
    "Slow oxidative (type I) fibres rich in myoglobin and mitochondria",
@@ -61693,6 +64483,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002791",
   "q": "At the neuromuscular junction, the small depolarisations produced spontaneously by release of single vesicles of acetylcholine are called:",
   "options": [
    "Miniature end-plate potentials",
@@ -61713,6 +64504,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002792",
   "q": "Which of the following nerve fibre types has the fastest conduction velocity in humans?",
   "options": [
    "Type C unmyelinated fibres carrying dull pain",
@@ -61733,6 +64525,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002793",
   "q": "A man living at high altitude develops a raised haemoglobin concentration. Which hormone, released mainly from the kidneys in response to hypoxia, drives this increase?",
   "options": [
    "Erythropoietin from peritubular cells of the kidney",
@@ -61753,6 +64546,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002794",
   "q": "A vegan patient develops a smooth, sore tongue, paraesthesiae and a macrocytic anaemia with hypersegmented neutrophils. Deficiency of which vitamin best explains this picture?",
   "options": [
    "Vitamin B12 (cobalamin)",
@@ -61773,6 +64567,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002795",
   "q": "After a blood vessel is injured, platelets adhere to exposed collagen and form a temporary plug. Which plasma protein acts as a bridge for platelet adhesion, especially under high shear stress?",
   "options": [
    "Fibrinogen alone, without any platelet receptor",
@@ -61793,6 +64588,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002796",
   "q": "During phagocytosis, a neutrophil kills ingested bacteria most effectively by:",
   "options": [
    "Releasing histamine from its specific granules only",
@@ -61813,6 +64609,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002797",
   "q": "A patient with blood group O Rh-negative urgently needs red cells, but no O Rh-negative units are available. Which statement about ABO transfusion reactions is correct?",
   "options": [
    "Group O red cells can be given to most recipients because they lack A and B antigens on their surface",
@@ -61833,6 +64630,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002798",
   "q": "A patient on long-term warfarin therapy has a prolonged prothrombin time. Warfarin impairs clotting mainly by reducing the functional levels of which factors?",
   "options": [
    "Factors VIII and IX only",
@@ -61853,6 +64651,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002799",
   "q": "An Rh-negative mother delivers her first Rh-positive baby without complications. To prevent haemolytic disease in a future Rh-positive pregnancy, she should receive:",
   "options": [
    "A transfusion of Rh-positive blood immediately after delivery",
@@ -61873,6 +64672,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002800",
   "q": "A resting adult has a heart rate of 70 beats/min and a stroke volume of 70 ml. What is his approximate cardiac output?",
   "options": [
    "2.5 L/min",
@@ -61893,6 +64693,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002801",
   "q": "An increase in ventricular end-diastolic volume stretches cardiac muscle fibres. According to the Frank-Starling mechanism, the immediate result is:",
   "options": [
    "Decreased stroke volume because the ventricle is overstretched at normal volumes",
@@ -61913,6 +64714,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002802",
   "q": "A man's blood pressure is 120/80 mmHg. What is his approximate mean arterial pressure?",
   "options": [
    "80 mmHg",
@@ -61933,6 +64735,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002803",
   "q": "If the radius of an arteriole is halved while the pressure gradient and vessel length remain unchanged, blood flow through it will fall to approximately:",
   "options": [
    "One-half of the original flow",
@@ -61953,6 +64756,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002804",
   "q": "At the arterial end of a typical systemic capillary, capillary hydrostatic pressure exceeds plasma oncotic pressure. The net result at this end is:",
   "options": [
    "Net reabsorption of fluid into the capillary",
@@ -61973,6 +64777,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002805",
   "q": "Veins are called capacitance (reservoir) vessels mainly because:",
   "options": [
    "They have the thickest smooth muscle layer in the circulation",
@@ -61993,6 +64798,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002806",
   "q": "The delay of about 0.1 second in conduction through the AV node is physiologically important because it:",
   "options": [
    "Allows the atria to empty blood into the ventricles before ventricular contraction begins",
@@ -62013,6 +64819,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002807",
   "q": "The second heart sound (S2) is produced by:",
   "options": [
    "Closure of the mitral and tricuspid valves at the start of systole",
@@ -62033,6 +64840,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002808",
   "q": "Which of the following conditions most favours turbulent rather than laminar blood flow?",
   "options": [
    "Low blood velocity in a small, smooth vessel",
@@ -62053,6 +64861,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002809",
   "q": "When arterial pressure rises suddenly, local blood flow in most tissues returns toward normal within seconds to minutes despite the higher pressure. This myogenic autoregulation occurs because:",
   "options": [
    "Stretch of arteriolar smooth muscle triggers its contraction, raising vascular resistance",
@@ -62073,6 +64882,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002810",
   "q": "A student breathes with a tidal volume of 500 ml at 12 breaths/min. If his anatomical dead space is 150 ml, what is his alveolar ventilation?",
   "options": [
    "6000 ml/min",
@@ -62093,6 +64903,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002811",
   "q": "Which lung volume cannot be measured directly by simple spirometry?",
   "options": [
    "Tidal volume",
@@ -62113,6 +64924,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002812",
   "q": "According to the law of Laplace, a small alveolus lined with surfactant tends to remain open because surfactant:",
   "options": [
    "Increases surface tension more in small alveoli than in large ones",
@@ -62133,6 +64945,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002813",
   "q": "At sea level, a healthy person breathing room air has an alveolar PO2 of about 100 mmHg. If he hyperventilates so that alveolar PCO2 falls, alveolar PO2 will:",
   "options": [
    "Fall in proportion to the fall in PCO2",
@@ -62153,6 +64966,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002814",
   "q": "Quiet expiration at rest is largely a passive process. This is mainly because:",
   "options": [
    "Expiratory muscles contract powerfully during every resting breath",
@@ -62173,6 +64987,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002815",
   "q": "A patient with asthma has severe airway narrowing. Airway resistance is increased most dramatically because resistance varies with:",
   "options": [
    "The first power of airway length only",
@@ -62193,6 +65008,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002816",
   "q": "Intrapleural pressure at the end of a quiet expiration is normally about -5 cm H2O (subatmospheric). The main significance of this negative pressure is that it:",
   "options": [
    "Pushes the lungs tightly against the chest wall so they follow chest expansion and do not collapse",
@@ -62213,6 +65029,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002817",
   "q": "Most oxygen transported in arterial blood is carried:",
   "options": [
    "Dissolved freely in plasma",
@@ -62233,6 +65050,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002818",
   "q": "A patient loses both parietal cell function and intrinsic factor secretion after autoimmune destruction of the gastric body. Which vitamin absorption will be most impaired?",
   "options": [
    "Vitamin C, absorbed in the stomach",
@@ -62253,6 +65071,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002819",
   "q": "Acid chyme entering the duodenum causes release of secretin from S cells. The principal action of secretin is to:",
   "options": [
    "Stimulate gallbladder contraction and relax the sphincter of Oddi",
@@ -62273,6 +65092,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002820",
   "q": "After a fatty meal, cholecystokinin (CCK) is released from the duodenal mucosa. Its most important digestive actions are to:",
   "options": [
    "Contract the gallbladder, relax the sphincter of Oddi and stimulate pancreatic enzyme secretion",
@@ -62293,6 +65113,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002821",
   "q": "Peristalsis in the small intestine is coordinated mainly by which nerve plexus, and what is its transmitter-mediated pattern?",
   "options": [
    "Submucosal (Meissner) plexus, which controls only glandular secretion",
@@ -62313,6 +65134,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002822",
   "q": "Most dietary long-chain fat, after digestion and absorption, leaves the enterocyte and enters the body mainly as:",
   "options": [
    "Free fatty acids dissolved directly in portal venous blood",
@@ -62333,6 +65155,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002823",
   "q": "Bile salts are efficiently reabsorbed in the terminal ileum and returned to the liver. The main physiological purpose of this enterohepatic circulation is to:",
   "options": [
    "Destroy bile salts so they never act twice",
@@ -62353,6 +65176,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002824",
   "q": "In a healthy young adult, the glomerular filtration rate (GFR) is closest to:",
   "options": [
    "12.5 ml/min",
@@ -62373,6 +65197,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002825",
   "q": "By the end of the proximal convoluted tubule, what fraction of the glomerular filtrate has normally been reabsorbed?",
   "options": [
    "About 10%",
@@ -62393,6 +65218,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002826",
   "q": "The countercurrent multiplier in the loop of Henle depends on a key difference between its two limbs. Which description is correct?",
   "options": [
    "The descending limb is impermeable to water but actively pumps out sodium",
@@ -62413,6 +65239,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002827",
   "q": "A dehydrated man has high plasma antidiuretic hormone (ADH, vasopressin). ADH concentrates his urine mainly by:",
   "options": [
    "Constricting the afferent arteriole to stop filtration completely",
@@ -62433,6 +65260,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002828",
   "q": "Aldosterone acts on principal cells of the late distal tubule and collecting duct. Its net effects on urinary excretion are:",
   "options": [
    "Increased sodium excretion and increased potassium retention",
@@ -62453,6 +65281,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002829",
   "q": "Renin is released from juxtaglomerular cells in response to which set of stimuli?",
   "options": [
    "High renal perfusion pressure, high NaCl delivery to the macula densa, and parasympathetic stimulation",
@@ -62473,6 +65302,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002830",
   "q": "Insulin lowers blood glucose in part by increasing glucose uptake into skeletal muscle and adipose tissue. It does this by:",
   "options": [
    "Opening sodium channels so glucose follows sodium into the cell",
@@ -62493,6 +65323,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002831",
   "q": "Which statement best describes the relationship between thyroxine (T4) and triiodothyronine (T3)?",
   "options": [
    "T3 is the main secretory product and is converted to the more active T4 in tissues",
@@ -62513,6 +65344,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002832",
   "q": "A patient under chronic physiological stress has persistently raised cortisol. Which metabolic action is most characteristic of cortisol?",
   "options": [
    "It lowers blood glucose by increasing muscle glucose uptake like insulin",
@@ -62533,6 +65365,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002833",
   "q": "Growth hormone exerts much of its growth-promoting effect on bone and soft tissues indirectly through:",
   "options": [
    "Direct destruction of cartilage at the epiphyseal plate",
@@ -62553,6 +65386,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002834",
   "q": "Parathyroid hormone (PTH) raises plasma calcium concentration through which combination of actions?",
   "options": [
    "It inhibits bone resorption and increases urinary calcium excretion",
@@ -62573,6 +65407,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002835",
   "q": "During suckling, a mother feels milk being ejected from the breast. Which hormone and action are responsible for the ejection (let-down) itself?",
   "options": [
    "Prolactin contracting myoepithelial cells to expel milk",
@@ -62593,6 +65428,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002836",
   "q": "In darkness, rod photoreceptors are relatively depolarised and continuously release glutamate. When light strikes rhodopsin, the rod cell response is to:",
   "options": [
    "Depolarise further and increase glutamate release",
@@ -62613,6 +65449,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002837",
   "q": "High-frequency sounds are detected most strongly at the base of the cochlea, while low-frequency sounds peak near the apex. This place principle occurs because:",
   "options": [
    "The basilar membrane is stiff and narrow at the base and wider and more flexible toward the apex",
@@ -62633,6 +65470,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002838",
   "q": "Fine touch, vibration and proprioception from the lower limb ascend to the sensory cortex mainly through which pathway?",
   "options": [
    "Lateral spinothalamic tract, crossing in the spinal cord at the level of entry",
@@ -62653,6 +65491,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002839",
   "q": "A patient can feel a pinprick (pain) normally on one side of the body but cannot tell whether his toe is moved up or down with his eyes closed. Loss of position sense with preserved pain most suggests dysfunction of:",
   "options": [
    "The lateral spinothalamic tract only",
@@ -62673,6 +65512,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002840",
   "q": "The semicircular canals of the vestibular apparatus primarily detect:",
   "options": [
    "The static position of the head relative to gravity when the head is still",
@@ -62693,6 +65533,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002841",
   "q": "Which of the following is the principal buffer system of extracellular fluid (plasma)?",
   "options": [
    "Bicarbonate buffer system",
@@ -62713,6 +65554,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002842",
   "q": "In normal arterial blood (pH 7.4), the ratio of bicarbonate to dissolved carbon dioxide (HCO3- : CO2) is approximately:",
   "options": [
    "1 : 1",
@@ -62733,6 +65575,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002843",
   "q": "The most important buffer system inside cells (intracellular fluid) is:",
   "options": [
    "Bicarbonate system",
@@ -62753,6 +65596,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002844",
   "q": "At its isoelectric point (pI), a protein characteristically shows:",
   "options": [
    "Maximum solubility in water",
@@ -62773,6 +65617,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002845",
   "q": "A patient with diabetic ketoacidosis has metabolic acidosis. The immediate respiratory compensation is:",
   "options": [
    "Hyperventilation with fall in pCO2",
@@ -62793,6 +65638,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002846",
   "q": "The most potent allosteric activator of phosphofructokinase-1 (PFK-1), the rate-limiting enzyme of glycolysis, is:",
   "options": [
    "ATP",
@@ -62813,6 +65659,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002847",
   "q": "A non-competitive inhibitor of an enzyme characteristically:",
   "options": [
    "Increases Km with no change in Vmax",
@@ -62833,6 +65680,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002848",
   "q": "Trypsinogen secreted by the pancreas is activated in the duodenum by:",
   "options": [
    "Hydrochloric acid",
@@ -62853,6 +65701,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002849",
   "q": "Carbonic anhydrase, which catalyses CO2 + H2O to H2CO3 in red cells, requires which metal ion as cofactor?",
   "options": [
    "Zn2+",
@@ -62873,6 +65722,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002850",
   "q": "After myocardial infarction, the lactate dehydrogenase (LDH) isoenzyme that rises predominantly in serum is:",
   "options": [
    "LDH-3 (H2M2)",
@@ -62893,6 +65743,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002851",
   "q": "Pepsinogen is converted to active pepsin in the stomach primarily by:",
   "options": [
    "Enteropeptidase",
@@ -62913,6 +65764,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002852",
   "q": "Pepsin, the gastric protease, shows maximum activity at an optimum pH of about:",
   "options": [
    "4.0-5.0",
@@ -62933,6 +65785,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002853",
   "q": "NADPH, as distinct from NADH, is characteristically used as the reducing agent in:",
   "options": [
    "Reductive biosyntheses such as fatty acid and cholesterol synthesis",
@@ -62953,6 +65806,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002854",
   "q": "The direct glucosyl donor for glycogen synthesis by glycogen synthase is:",
   "options": [
    "Glucose-1-phosphate",
@@ -62973,6 +65827,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002855",
   "q": "A child develops severe haemolytic anaemia after taking the antimalarial primaquine. The deficient enzyme, rate-limiting for the pentose phosphate pathway, is:",
   "options": [
    "Pyruvate kinase",
@@ -62993,6 +65848,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002856",
   "q": "An infant with cataracts, hepatomegaly, jaundice and E. coli sepsis has classic galactosaemia. The deficient enzyme is:",
   "options": [
    "Galactokinase",
@@ -63013,6 +65869,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002857",
   "q": "Vomiting, hypoglycaemia, jaundice and liver failure after eating fruit or honey in an infant indicate hereditary fructose intolerance, caused by deficiency of:",
   "options": [
    "Aldolase B",
@@ -63033,6 +65890,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002858",
   "q": "A teenager has exercise intolerance with muscle cramps and myoglobinuria, but a normal rise in blood lactate fails to occur during exercise. This is McArdle disease, due to deficiency of:",
   "options": [
    "Acid maltase (alpha-1,4-glucosidase)",
@@ -63053,6 +65911,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002859",
   "q": "An infant with massive cardiomegaly, hypotonia ('floppy baby') and early death has Pompe disease, caused by deficiency of the lysosomal enzyme:",
   "options": [
    "Branching enzyme",
@@ -63073,6 +65932,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002860",
   "q": "Pyruvate carboxylase, the first enzyme of gluconeogenesis, absolutely requires which vitamin-derived cofactor and is allosterically activated by acetyl-CoA?",
   "options": [
    "Thiamine pyrophosphate",
@@ -63093,6 +65953,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002861",
   "q": "In the pyruvate dehydrogenase complex, the coenzyme required by the E1 (pyruvate dehydrogenase) component for decarboxylation is:",
   "options": [
    "Thiamine pyrophosphate (TPP)",
@@ -63113,6 +65974,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002862",
   "q": "An adult develops bloating, flatulence and osmotic diarrhoea after drinking milk, relieved by avoiding dairy. The deficient brush-border enzyme is:",
   "options": [
    "Sucrase",
@@ -63133,6 +65995,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002863",
   "q": "Insulin promotes glucose uptake in skeletal muscle and adipose tissue by translocating which glucose transporter to the cell surface?",
   "options": [
    "GLUT-1",
@@ -63153,6 +66016,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002864",
   "q": "The rate-limiting, committed step of cytosolic fatty acid synthesis, catalysed by acetyl-CoA carboxylase, produces:",
   "options": [
    "Acetoacetyl-CoA",
@@ -63173,6 +66037,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002865",
   "q": "Malonyl-CoA, besides being the donor in fatty acid synthesis, prevents futile cycling by inhibiting:",
   "options": [
    "Carnitine palmitoyltransferase-I (CPT-I)",
@@ -63193,6 +66058,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002866",
   "q": "An infant presents with vomiting, lethargy and hypoketotic hypoglycaemia during fasting, with dicarboxylic aciduria. The most likely defect is in:",
   "options": [
    "HMG-CoA lyase",
@@ -63213,6 +66079,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002867",
   "q": "The liver produces ketone bodies but cannot utilise them because it lacks the enzyme:",
   "options": [
    "HMG-CoA synthase",
@@ -63233,6 +66100,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002868",
   "q": "HMG-CoA reductase, the rate-limiting enzyme of cholesterol synthesis, is primarily down-regulated (feedback-inhibited and degraded) by:",
   "options": [
    "Insulin",
@@ -63253,6 +66121,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002869",
   "q": "A young adult with tendon xanthomas and premature coronary disease has familial hypercholesterolaemia, caused by a defective:",
   "options": [
    "LDL receptor",
@@ -63273,6 +66142,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002870",
   "q": "A child with eruptive xanthomas, milky (lipemic) serum, recurrent pancreatitis and massively raised chylomicrons has deficiency of:",
   "options": [
    "Hepatic lipase",
@@ -63293,6 +66163,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002871",
   "q": "Lecithin-cholesterol acyltransferase (LCAT), activated by apoA-I on HDL, is essential for reverse cholesterol transport because it:",
   "options": [
    "Hydrolyses chylomicron triglyceride",
@@ -63313,6 +66184,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002872",
   "q": "The rate-limiting enzyme of the urea cycle, carbamoyl phosphate synthetase-I (CPS-I), is allosterically activated by:",
   "options": [
    "Arginine directly",
@@ -63333,6 +66205,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002873",
   "q": "A newborn with mousy/musty body odour, eczema, fair pigmentation and later intellectual disability has phenylketonuria, due to deficiency of:",
   "options": [
    "Phenylalanine hydroxylase",
@@ -63353,6 +66226,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002874",
   "q": "A tall, marfanoid young man with downward dislocation of the lens, osteoporosis and thromboembolism most likely has homocystinuria from deficiency of:",
   "options": [
    "Methionine synthase",
@@ -63373,6 +66247,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002875",
   "q": "Urine that turns black on standing, with arthritis and dark ear cartilage (ochronosis) in an adult, indicates alkaptonuria from deficiency of:",
   "options": [
    "Tyrosine aminotransferase",
@@ -63393,6 +66268,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002876",
   "q": "Which pair of amino acids is purely ketogenic (yields only acetyl-CoA/acetoacetate, never glucose)?",
   "options": [
    "Alanine and glutamine",
@@ -63413,6 +66289,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002877",
   "q": "The repeating triplet of the collagen alpha-chain, essential for its triple helix, is:",
   "options": [
    "Gly-X-Y, with glycine every third residue",
@@ -63433,6 +66310,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002878",
   "q": "Generalised oedema in nephrotic syndrome and kwashiorkor is largely explained by hypoalbuminaemia causing:",
   "options": [
    "Increased capillary hydrostatic pressure",
@@ -63453,6 +66331,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002879",
   "q": "A neonate with hyperammonaemia, coma and markedly raised urinary orotic acid most likely has deficiency of:",
   "options": [
    "Carbamoyl phosphate synthetase-I",
@@ -63473,6 +66352,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002880",
   "q": "The rate-limiting, regulated step of de novo pyrimidine synthesis in mammals is catalysed by cytosolic:",
   "options": [
    "Orotidylic acid decarboxylase",
@@ -63493,6 +66373,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002881",
   "q": "The proofreading function that removes misincorporated bases during DNA replication is the:",
   "options": [
    "3' to 5' exonuclease activity of DNA polymerase",
@@ -63513,6 +66394,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002882",
   "q": "Telomerase maintains chromosome ends during replication because it is a:",
   "options": [
    "DNA polymerase requiring an external DNA template",
@@ -63533,6 +66415,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002883",
   "q": "The initiation (start) codon of eukaryotic mRNA, which specifies methionine, is:",
   "options": [
    "UAA",
@@ -63553,6 +66436,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002884",
   "q": "Which of the following is NOT a stop (termination) codon?",
   "options": [
    "UAA",
@@ -63573,6 +66457,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002885",
   "q": "Heterogeneous nuclear RNA (the precursor of mature mRNA) in eukaryotes is synthesised by:",
   "options": [
    "RNA polymerase II",
@@ -63593,6 +66478,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002886",
   "q": "An enhancer element regulates transcription of a gene even though it:",
   "options": [
    "Must lie immediately upstream of the promoter",
@@ -63613,6 +66499,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002887",
   "q": "Vitamin K is required for the post-translational gamma-carboxylation of glutamate residues in clotting factors:",
   "options": [
    "I, V, VIII and XIII",
@@ -63633,6 +66520,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002888",
   "q": "The active form of vitamin D, calcitriol (1,25-dihydroxycholecalciferol), maintains blood calcium mainly by:",
   "options": [
    "Decreasing intestinal calcium absorption",
@@ -63653,6 +66541,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002889",
   "q": "A chronic alcoholic with confusion, ophthalmoplegia, ataxic gait and memory loss (Wernicke-Korsakoff) is deficient in thiamine; its active form, thiamine pyrophosphate, is a coenzyme for:",
   "options": [
    "Pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase",
@@ -63673,6 +66562,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002890",
   "q": "Periconceptional folic acid supplementation in women of childbearing age is recommended primarily to prevent:",
   "options": [
    "Pernicious anaemia in the mother",
@@ -63693,6 +66583,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002891",
   "q": "Both folate and vitamin B12 deficiency raise plasma homocysteine, but only vitamin B12 deficiency characteristically raises:",
   "options": [
    "Methionine",
@@ -63713,6 +66604,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002892",
   "q": "A middle-aged man with bronze skin pigmentation, diabetes mellitus ('bronze diabetes'), cirrhosis and arthropathy most likely has hereditary haemochromatosis, a disorder of excess:",
   "options": [
    "Copper excretion",
@@ -63733,6 +66625,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002893",
   "q": "Night blindness is the earliest sign of vitamin A deficiency because 11-cis-retinal is the chromophore of:",
   "options": [
    "Rhodopsin in rod photoreceptors",
@@ -63753,6 +66646,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002894",
   "q": "The insulin receptor, on binding insulin, signals mainly through its intrinsic:",
   "options": [
    "Guanylyl cyclase activity producing cGMP",
@@ -63773,6 +66667,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002895",
   "q": "Steroid hormones (cortisol, sex steroids) and thyroid hormone differ from peptide hormones in that they act primarily by:",
   "options": [
    "Binding cell-surface receptors and generating cAMP",
@@ -63793,6 +66688,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002896",
   "q": "In thyroid hormone synthesis, the enzyme thyroid peroxidase is essential for:",
   "options": [
    "Iodide trapping by the Na+/I- symporter",
@@ -63813,6 +66709,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002897",
   "q": "Atrial natriuretic peptide (ANP) lowers blood pressure by binding a receptor with intrinsic guanylyl cyclase activity, thereby increasing:",
   "options": [
    "cGMP, causing vasodilation and natriuresis",
@@ -63833,6 +66730,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002898",
   "q": "A neonate with severe unconjugated hyperbilirubinaemia, normal liver enzymes and risk of kernicterus, unresponsive to phenobarbitone, has Crigler-Najjar syndrome type I due to absent:",
   "options": [
    "Heme oxygenase",
@@ -63853,6 +66751,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002899",
   "q": "Glycated haemoglobin (HbA1c) is used to monitor diabetes because its level reflects average blood glucose over approximately:",
   "options": [
    "24 hours",
@@ -63873,6 +66772,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002900",
   "q": "After chemotherapy for a bulky lymphoma, a patient develops hyperuricaemia, hyperkalaemia, hyperphosphataemia and hypocalcaemia with acute kidney injury. This tumour lysis syndrome causes uric acid overproduction because of massive release of:",
   "options": [
    "Pyrimidines converted to uric acid",
@@ -63893,6 +66793,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002901",
   "q": "Which structure is intrasynovial (intracapsular and within synovial cavity) at the knee joint?",
   "options": [
    "Anterior cruciate ligament",
@@ -63916,6 +66817,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 2, Ch. 8: Back of Leg and Sole of Foot"
  },
  {
+  "id": "fmu-002902",
   "q": "A 23-year-old woman who receives a deep cut to her ring finger by a kitchen knife is unable to move the metacarpophalangeal joint. Which of the following pairs of nerves was damaged?",
   "options": [
    "Median & ulnar",
@@ -63939,6 +66841,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002903",
   "q": "A patient with Bennett fracture (fracture of the base of the first metacarpal bone) experiences an impaired thumb movement. Which of the following intrinsic muscles of the thumb is most likely injured?",
   "options": [
    "Abductor pollicis brevis",
@@ -63962,6 +66865,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002904",
   "q": "A stab wound in the supraclavicular region injures the axillary, musculocutaneous and long thoracic nerves. Which nerve root is involved?",
   "options": [
    "C3",
@@ -63985,6 +66889,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002905",
   "q": "In an anterior tear of the rotator cuff, dye injected into the shoulder joint for diagnosis will likely accumulate in which bursa?",
   "options": [
    "Subscapular bursa",
@@ -64008,6 +66913,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002906",
   "q": "In Erb's Duchenne palsy, which muscles are affected?",
   "options": [
    "Deltoid, Biceps & Brachialis",
@@ -64031,6 +66937,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002907",
   "q": "Structure passing superficial to flexor retinaculum is:",
   "options": [
    "Median nerve",
@@ -64054,6 +66961,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002908",
   "q": "Triceps reflex is lost by injury to which part of the brachial plexus?",
   "options": [
    "Lower trunk",
@@ -64077,6 +66985,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002909",
   "q": "What is the main artery supplying the neck of the humerus?",
   "options": [
    "Anterior circumflex humeral artery",
@@ -64100,6 +67009,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002910",
   "q": "Which group of muscles is affected in Erb-Duchenne palsy (upper trunk C5-C6 lesion)?",
   "options": [
    "Deltoid, biceps brachii, brachialis",
@@ -64123,6 +67033,7 @@ const PRACTICE_BANK = [
   "chapter_bd": "BD Chaurasia Vol. 1, Ch. 9: Forearm and Hand"
  },
  {
+  "id": "fmu-002911",
   "q": "The higher-order organization of DNA involves the formation of a 30-nm fiber. This specific structural arrangement, characterized by the tight stacking of nucleosomes, is also known as a:",
   "options": [
    "Double helix",
@@ -64144,6 +67055,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002912",
   "q": "Which level of DNA organization corresponds to the \"30-nm fiber\" formed by the stacking of nucleosomes?",
   "options": [
    "Primary structure",
@@ -64165,6 +67077,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002913",
   "q": "Why does DNA with a high concentration of Guanine and Cytosine require a higher temperature to denature compared to Adenine-Thymine rich DNA?",
   "options": [
    "GC pairs have more hydrophobic interactions",
@@ -64186,6 +67099,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002914",
   "q": "Glycolipids on cell membranes has carbohydrate:",
   "options": [
    "Monosaccharide",
@@ -64206,6 +67120,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002915",
   "q": "Transfer RNA molecules are known for containing a high percentage of \"unusual\" bases. Which of the following is a modified base commonly found in tRNA?",
   "options": [
    "7-methylguanosine",
@@ -64227,6 +67142,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002916",
   "q": "All of the following are correct regarding vitamin D EXCEPT:",
   "options": [
    "Vitamin D helps correct hypocalcaemia in renal failure",
@@ -64248,6 +67164,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002917",
   "q": "The power stroke of the cross-bridge cycle is triggered by:",
   "options": [
    "Release of Ca2+ from the SR",
@@ -64269,6 +67186,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002918",
   "q": "If lead I shows a predominantly positive QRS and lead aVF a predominantly negative QRS, the mean QRS axis is directed:",
   "options": [
    "Leftward (left axis deviation)",
@@ -64290,6 +67208,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002919",
   "q": "A myelinated axon can conduct impulses significantly faster than an unmyelinated axon of the same diameter due to:",
   "options": [
    "Continuous activation of voltage-gated Na+ channels along the entire axon membrane",
@@ -64311,6 +67230,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002920",
   "q": "Turbulent blood flow is most likely to occur when which factor increases?",
   "options": [
    "Vessel length alone decreases",
@@ -64331,6 +67251,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002921",
   "q": "A 45 years old male has suffered road traffic accident. his fresh CBC shows; WBC 5.5, RBC 4.28 L, HGB 9.7 L, HCT 29.9 L, MCV 69.7 L, MCH 22.6 L, MCHC 32.4 L, RDW 18.4 H, PLT 331",
   "options": [
    "Macrocytic hypochromic anemia",
@@ -64351,6 +67272,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002922",
   "q": "Hb electrophoresis test is done in:",
   "options": [
    "New born babies",
@@ -64371,6 +67293,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002923",
   "q": "Out of all the total body IRON, 15-30% is stored for later use in ;",
   "options": [
    "Mesangial cells in colon",
@@ -64391,6 +67314,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002924",
   "q": "A 65 year old man presents with dizziness and syncope. ECG shows absence of P waves and a slow ventricular rate of 40 beats/min. Which part of the cardiac conducting system is most likely generating the pacemaker activity in this patient?",
   "options": [
    "Sinoatrial (SA) node",
@@ -64412,6 +67336,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002925",
   "q": "A 68-year-old man presents with palpitations and dizziness. His ECG shows a regular narrow-complex tachycardia at 150 beats/min. After carotid sinus massage, characteristic saw-tooth flutter waves become clearly visible. Which mechanism best explains why the flutter waves became apparent?",
   "options": [
    "Increased vagal stimulation prolongs AV nodal refractoriness, increasing AV block and unmasking ongoing atrial flutter.",
@@ -64432,6 +67357,7 @@ const PRACTICE_BANK = [
   "chapter_guess": null
  },
  {
+  "id": "fmu-002926",
   "q": "ECG shows absent P waves with normal QRS complexes and a ventricular rate of 40-60/min. This suggests:",
   "options": [
    "Ventricular tachycardia",
