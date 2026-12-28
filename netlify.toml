@@ -1,8 +1,10 @@
-# FMU Past Papers Quiz — cache headers (26 Oct 2026)
+# FMU Past Papers Quiz — cache headers (updated 28 Dec 2026, SEO quick wins)
 # HTML is never cached blindly (always revalidated) so deploys show up at once.
-# Versioned scripts (?v=...) are immutable: their URL changes on every update,
-# so a long cache is safe and makes repeat visits nearly free.
-# Images use a 1-day cache (they change rarely and are tiny).
+# The three scripts are loaded with a version query (?v=YYYYMMDDx in index.html),
+# so each update is a new URL and a 1-year immutable cache is safe for repeat
+# visits. IMPORTANT: bump the ?v= value in index.html whenever questions.js,
+# app.js or reference-key.js changes, or browsers will keep the old copy.
+# Images use a 30-day cache with revalidation (filenames are stable).
 
 [[headers]]
   for = "/*.html"
@@ -17,19 +19,29 @@
 [[headers]]
   for = "/questions.js"
   [headers.values]
-    Cache-Control = "public, max-age=3600, must-revalidate"
+    Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
   for = "/app.js"
   [headers.values]
-    Cache-Control = "public, max-age=3600, must-revalidate"
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/reference-key.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
   for = "/*.png"
   [headers.values]
-    Cache-Control = "public, max-age=86400"
+    Cache-Control = "public, max-age=2592000, must-revalidate"
 
 [[headers]]
   for = "/*.svg"
   [headers.values]
-    Cache-Control = "public, max-age=86400"
+    Cache-Control = "public, max-age=2592000, must-revalidate"
+
+[[headers]]
+  for = "/*.gif"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000, must-revalidate"
