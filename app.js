@@ -502,7 +502,7 @@
               Object.keys(dd.queue).forEach(function (k) {
                 var v = dd.queue[k];
                 var id = migrateSavedKey(k);
-                if (id && v && typeof v.due === "number" && !dashQueue[id]) dashQueue[id] = v;
+                if (id && v && typeof v.due === "number" && !dashQueue[id]) dashQueue[id] = fsrsSeedLegacy(v);
               });
             }
             if (dd.days && typeof dd.days === "object") {
@@ -599,6 +599,81 @@
           } catch (e) { /* celebration must never break the quiz */ }
         }
 
+
+        /* ---------------- FSRS spaced repetition (29 Dec 2026) ----------------
+           FSRS-6 algorithm with default weights, adapted from ts-fsrs
+           (Open Spaced Repetition, MIT License). Wrong answer = Again,
+           correct answer on a queued question = Good. Cards live inside
+           the existing revision queue entries, keyed by permanent ID:
+           {due, box, fsrs:{s:stability, d:difficulty, reps, lapses, last}}.
+           Old Leitner entries keep their exact due date and are seeded
+           with a stability matching their box, so no history is lost. */
+        var FSRS_W = [0.212,1.2931,2.3065,8.2956,6.4133,0.8334,3.0194,0.001,1.8722,0.1666,0.796,1.4835,0.0614,0.2629,1.6483,0.6014,1.8729,0.5425,0.0912,0.0658,0.1542];
+        function fsrsClamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+        function fsrsInitDifficulty(g) {
+          return fsrsClamp(FSRS_W[4] - Math.exp((g - 1) * FSRS_W[5]) + 1, 1, 10);
+        }
+        function fsrsRetrievability(elapsedDays, stability) {
+          var decay = -FSRS_W[20];
+          var factor = Math.exp(Math.log(0.9) / decay) - 1;
+          return Math.pow(1 + factor * elapsedDays / stability, decay);
+        }
+        function fsrsNextDifficulty(d, g) {
+          var delta = -FSRS_W[6] * (g - 3) * (10 - d) / 9;
+          var next = d + delta;
+          return fsrsClamp(FSRS_W[7] * fsrsInitDifficulty(4) + (1 - FSRS_W[7]) * next, 1, 10);
+        }
+        function fsrsIntervalDays(stability) {
+          var decay = -FSRS_W[20];
+          var factor = Math.exp(Math.log(0.9) / decay) - 1;
+          return Math.max(1, Math.round(stability / factor * (Math.pow(0.9, 1 / decay) - 1)));
+        }
+        /* Advance one card. grade: 1 = Again (wrong), 3 = Good (correct).
+           Returns {due, box, fsrs} queue entry. */
+        function fsrsReview(prev, grade, now) {
+          now = now || Date.now();
+          var card = prev && prev.fsrs ? prev.fsrs : null;
+          if (!card) {
+            card = { s: FSRS_W[grade - 1], d: fsrsInitDifficulty(grade), reps: 1, lapses: grade === 1 ? 1 : 0, last: now, relearn: grade === 1 };
+          } else {
+            var elapsed = Math.max(0, (now - (card.last || now)) / 864e5);
+            var r = fsrsRetrievability(elapsed, card.s);
+            var s;
+            if (elapsed < 1) {
+              var sinc = Math.pow(card.s, -FSRS_W[19]) * Math.exp(FSRS_W[17] * (grade - 3 + FSRS_W[18]));
+              if (grade >= 2) sinc = Math.max(sinc, 1);
+              s = card.s * sinc;
+            } else if (grade === 1) {
+              var sFail = FSRS_W[11] * Math.pow(card.d, -FSRS_W[12]) *
+                (Math.pow(card.s + 1, FSRS_W[13]) - 1) * Math.exp((1 - r) * FSRS_W[14]);
+              s = Math.min(sFail, card.s / Math.exp(FSRS_W[17] * FSRS_W[18]));
+            } else {
+              s = card.s * (1 + Math.exp(FSRS_W[8]) * (11 - card.d) * Math.pow(card.s, -FSRS_W[9]) *
+                (Math.exp((1 - r) * FSRS_W[10]) - 1));
+            }
+            card = {
+              s: fsrsClamp(s, 0.001, 36500),
+              d: fsrsNextDifficulty(card.d, grade),
+              reps: (card.reps || 0) + 1,
+              lapses: (card.lapses || 0) + (grade === 1 ? 1 : 0),
+              last: now, relearn: grade === 1
+            };
+          }
+          var due;
+          if (grade === 1) due = now + 10 * 60e3;               /* relearn in 10 minutes */
+          else if (card.s < 0.5 && card.reps < 3) due = now + 30 * 60e3; /* same-day steps, then graduate */
+          else if (card.s < 1.5 || (prev && prev.fsrs && prev.fsrs.relearn)) due = now + 864e5; /* tomorrow */
+          else due = now + fsrsIntervalDays(card.s) * 864e5;     /* FSRS interval */
+          return { due: due, box: grade === 1 ? 0 : Math.min(3, ((prev && prev.box) || 0) + 1), fsrs: card };
+        }
+        /* Seed an FSRS card for a pre-FSRS Leitner entry, due date untouched. */
+        function fsrsSeedLegacy(entry) {
+          if (!entry || entry.fsrs) return entry;
+          var box = Math.min(3, Math.max(0, entry.box || 0));
+          entry.fsrs = { s: [0.212, 1, 3, 7][box], d: 6, reps: box, lapses: box === 0 ? 1 : 0, last: (entry.due || Date.now()) - [0, 1, 3, 7][box] * 864e5 };
+          return entry;
+        }
+
         function recordResult(ref, ok, chosen) {
           var item = itemOf(ref);
           stats.attempted++;
@@ -623,13 +698,13 @@
           var dy = dashDays[dashToday()] || (dashDays[dashToday()] = { attempted: 0, correct: 0, seconds: 0 });
           dy.attempted++;
           if (ok) dy.correct++;
-          /* Leitner revision queue: a wrong answer returns soon; each
-             correct answer pushes it further out (1, then 3, then 7 days). */
+          /* FSRS revision queue: a wrong answer returns in 10 minutes;
+             each correct answer extends the interval (30 minutes, then
+             1 day, then FSRS-computed days) based on memory strength. */
           if (!ok) {
-            dashQueue[dKey] = { due: Date.now() + 10 * 60e3, box: 0 };
-          } else if (dashQueue[dKey]) {
-            var box = Math.min(3, (dashQueue[dKey].box || 0) + 1);
-            dashQueue[dKey] = { due: Date.now() + (box === 1 ? 1 : box === 2 ? 3 : 7) * 864e5, box: box };
+            dashQueue[dKey] = fsrsReview(fsrsSeedLegacy(dashQueue[dKey]), 1);
+          } else if (dashQueue[dKey] || mistakeSet[dKey]) {
+            dashQueue[dKey] = fsrsReview(fsrsSeedLegacy(dashQueue[dKey]), 3);
           }
           if (ok) {
             stats.correct++;
@@ -3016,7 +3091,7 @@
 
           /* Revision queue */
           html += '<section class="dash-sec dash-queue"><h3>Revision queue</h3>'
-            + '<p class="dash-note">Wrong answers come back until you get them right. Correct answers return after 1, then 3, then 7 days.</p>'
+            + '<p class="dash-note">Wrong answers come back in 10 minutes. Each correct answer pushes the question further out — 30 minutes, then 1 day, then longer — timed by FSRS spaced repetition so you revise just before you forget.</p>'
             + '<div class="dash-badges">'
             + '<span class="dash-badge b-now">Due now: ' + dueNow + '</span>'
             + '<span class="dash-badge b-tom">Due in 1 day: ' + dueTomorrow + '</span>'
@@ -3027,7 +3102,7 @@
             html += '<div class="dash-qrow"><span>' + dashEsc(item.subject) + ' — '
               + dashEsc(item.q.slice(0, 90)) + (item.q.length > 90 ? "…" : "") + '</span>'
               + '<span class="dash-badge ' + (e.due <= now ? "b-now" : "b-tom") + '">'
-              + (e.due <= now ? "due now" : "in " + Math.max(1, Math.ceil((e.due - now) / 864e5)) + "d") + '</span></div>';
+              + (e.due <= now ? "due now" : (e.due - now < 36e5 ? "in " + Math.max(1, Math.round((e.due - now) / 6e4)) + " min" : e.due - now < 864e5 ? "in " + Math.round((e.due - now) / 36e5) + "h" : "in " + Math.max(1, Math.ceil((e.due - now) / 864e5)) + "d")) + '</span></div>';
           });
           html += '<div class="dash-actions">'
             + '<button type="button" class="btn dash-orange" id="dashClear"' + (dueNow ? "" : " disabled") + '>Clear the queue (' + dueNow + ')</button>'
