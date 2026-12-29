@@ -4,6 +4,6 @@
    database uses Row Level Security: every student can read/write
    only their own row. NEVER put the service_role key here. */
 window.FMU_SUPABASE = {
-  url: "",      /* e.g. https://abcdefgh.supabase.co */
-  anonKey: ""   /* Project Settings -> API -> anon public key */
+  url: "https://okoompfuylwtufzjtotq.supabase.co",      /* e.g. https://abcdefgh.supabase.co */
+  anonKey: "sb_publishable_Pin_PIcsCbJbUT5k2GePrA_pbPDEtF_"   /* Project Settings -> API -> anon public key */
 };

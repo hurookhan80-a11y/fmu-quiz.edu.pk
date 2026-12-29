@@ -1,7 +1,7 @@
 /* FMU Quiz — optional account sync (Supabase).
    Guest mode is untouched: if supabase-config.js is empty this file
    does nothing at all. When configured, students may optionally sign
-   in with Google; their existing local progress (fmuQuizV1:
+   in by email link (or GitHub); their existing local progress (fmuQuizV1:
    mistakes, bookmarks, stats, FSRS revision queue, weak areas)
    syncs to their own row in public.user_progress (RLS protected).
    The quiz never waits for the network and never blocks on login. */
@@ -110,19 +110,23 @@
     card.style.cssText = "border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px;margin:18px 0;";
     card.innerHTML =
       '<h3 style="margin:0 0 6px;font-size:18px;">Save progress on every device</h3>' +
-      '<p style="margin:0 0 12px;color:var(--muted);font-size:14.5px;">Optional. Sign in with Google to sync bookmarks, mistakes, weak areas and your revision queue. The quiz works fully without signing in.</p>' +
+      '<p style="margin:0 0 12px;color:var(--muted);font-size:14.5px;">Optional. Sign in to sync bookmarks, mistakes, weak areas and your revision queue on every device. The quiz works fully without signing in.</p>' +
       '<p id="syncStatus" style="margin:0 0 12px;font-size:14.5px;font-weight:600;"></p>' +
-      '<button class="btn primary" id="syncSignInBtn" type="button">Sign in with Google</button>' +
+      '<div id="syncSignInBox">' +
+      '<input id="syncEmail" type="email" placeholder="Your email" autocomplete="email" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg,transparent);color:inherit;font-size:15px;max-width:100%;margin:0 8px 8px 0;">' +
+      '<button class="btn primary" id="syncEmailBtn" type="button">Email me a sign-in link</button> ' +
+      '<button class="btn" id="syncSignInBtn" type="button">Sign in with GitHub</button></div>' +
       '<button class="btn" id="syncSignOutBtn" type="button" hidden>Sign out</button>';
     var body = document.getElementById("dashboardBody");
     if (body && body.parentNode === host) host.insertBefore(card, body.nextSibling);
     else host.appendChild(card);
     document.getElementById("syncSignInBtn").addEventListener("click", signIn);
+    document.getElementById("syncEmailBtn").addEventListener("click", signInEmail);
     document.getElementById("syncSignOutBtn").addEventListener("click", signOut);
     updateCard();
   }
   function updateCard() {
-    var inBtn = document.getElementById("syncSignInBtn");
+    var inBtn = document.getElementById("syncSignInBox");
     var outBtn = document.getElementById("syncSignOutBtn");
     if (!inBtn || !outBtn) return;
     if (user) {
@@ -136,9 +140,25 @@
   function signIn() {
     if (!client) return;
     client.auth.signInWithOAuth({
-      provider: "google",
+      provider: "github",
       options: { redirectTo: window.location.origin + window.location.pathname }
-    }).catch(function () { setStatus("Sign-in could not start. Please try again."); });
+    }).then(function (res) {
+      if (res && res.error) setStatus("GitHub sign-in is not available yet. Please use the email link.");
+    }).catch(function () { setStatus("GitHub sign-in is not available yet. Please use the email link."); });
+  }
+  function signInEmail() {
+    if (!client) return;
+    var el = document.getElementById("syncEmail");
+    var email = el ? String(el.value || "").trim() : "";
+    if (!email || email.indexOf("@") < 1) { setStatus("Please enter your email first."); return; }
+    setStatus("Sending sign-in link...");
+    client.auth.signInWithOtp({
+      email: email,
+      options: { emailRedirectTo: window.location.origin + window.location.pathname }
+    }).then(function (res) {
+      if (res && res.error) setStatus("Could not send the link. Please try again in a little while.");
+      else setStatus("Check your email and tap the sign-in link. It opens this site signed in.");
+    }).catch(function () { setStatus("Could not send the link. Please try again."); });
   }
   function signOut() {
     if (!client) return;
