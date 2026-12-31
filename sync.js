@@ -182,7 +182,10 @@
       ".sync-signed{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}",
       ".sync-avatar{width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fdf8ea;display:grid;place-items:center;font-weight:800;font-size:18px;flex:0 0 auto;}",
       "@media(max-width:560px){#syncCard{padding:17px 14px;}}",
-      ".profile-btn{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold-bright);background:var(--teal);color:#fdf8ea;font:inherit;font-weight:800;font-size:16px;cursor:pointer;display:grid;place-items:center;flex:0 0 auto;padding:0;}",
+      ".profile-btn{width:42px;height:42px;border-radius:50%;border:2.5px solid #fff7e0;background:linear-gradient(145deg,#f6c453,#d99a16);color:#2c2003;font:inherit;font-weight:900;font-size:17px;cursor:pointer;display:grid;place-items:center;flex:0 0 auto;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.65);}",
+      ".profile-btn:hover{filter:brightness(1.07);} .profile-btn:focus-visible{outline:3px solid #fff;outline-offset:2px;}",
+      "#syncCardHost #syncCard{display:none;} #authModalHost #syncCard{display:block;}",
+      "#homeAuthStatus[hidden]{display:none;}",
       ".profile-btn:active{transform:scale(.96);}",
       "#profilePanel{position:fixed;top:64px;right:14px;z-index:120;width:min(330px,calc(100vw - 28px));background:var(--surface);color:var(--ink);border:1.5px solid var(--gold);border-radius:16px;box-shadow:var(--shadow);padding:18px;}",
       "#profilePanel[hidden]{display:none;} #profilePanel h3{margin:0 0 4px;font-size:18px;} #profilePanel p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.5;overflow-wrap:anywhere;}",
@@ -634,10 +637,12 @@
     if(box.getAttribute("data-sig")===sig) return;
     box.setAttribute("data-sig",sig);
     if(user){
-      box.innerHTML='<p><strong>Signed in</strong> as '+esc(user.email||"")+
-        '<span class="muted">Progress syncs automatically. One device at a time.</span></p>'+
-        '<button class="btn" id="homeProfileBtn" type="button">My account</button>';
+      /* Signed in: no account cards on Home — the round profile button
+         in the top corner opens the account panel. */
+      box.hidden=true; box.innerHTML="";
+      return;
     }else{
+      box.hidden=false;
       var r=guestRemaining();
       box.innerHTML='<p><strong>'+(r>0?"Guest access — "+fmtRemain(r)+" left":(r===-1?"Guest access — 5 minutes":"Guest time ended"))+'</strong>'+
         '<span class="muted">Sign in to keep using the website and save your progress on every device.</span></p>'+
