@@ -1,7 +1,7 @@
 /* FMU Quiz — optional account sync (Supabase).
    Guest mode is untouched: if supabase-config.js is empty this file
    does nothing at all. When configured, students may optionally sign
-   in by email link (or GitHub); their existing local progress (fmuQuizV1:
+   in with email + password or a magic email link; their existing local progress (fmuQuizV1:
    mistakes, bookmarks, stats, FSRS revision queue, weak areas)
    syncs to their own row in public.user_progress (RLS protected).
    The quiz never waits for the network and never blocks on login. */
@@ -452,7 +452,7 @@
       client.auth.getSession().then(function (res) {
         user = res && res.data && res.data.session ? res.data.session.user : null;
         updateCard();
-        if (user) pullAndMerge();
+        if (user && authMode !== "recovery") pullAndMerge();
       }).catch(function () {});
       if (window.location.hash.indexOf("type=recovery") >= 0) authMode = "recovery";
       client.auth.onAuthStateChange(function (event, session) {
