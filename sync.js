@@ -4,7 +4,7 @@
    in with email + password or a magic email link; their existing local progress (fmuQuizV1:
    mistakes, bookmarks, stats, FSRS revision queue, weak areas)
    syncs to their own row in public.user_progress (RLS protected).
-   The quiz never waits for the network and never blocks on login. */
+   Guests get 5 minutes; after that sign-in is required. One account, one device at a time (best effort). */
 (function () {
   "use strict";
 
@@ -75,6 +75,10 @@
       sessions: Array.isArray(ld.sessions) && ld.sessions.length ? ld.sessions : (rd.sessions || []),
       opens: maxNum(ld.opens, rd.opens)
     };
+    var lsess = isPlainObject(local._session) ? local._session : null;
+    var rsess = isPlainObject(remote._session) ? remote._session : null;
+    if (lsess && rsess) out._session = (rsess.claimedAt || 0) > (lsess.claimedAt || 0) ? rsess : lsess;
+    else if (lsess || rsess) out._session = lsess || rsess;
     if (typeof local.theme === "boolean") out.theme = local.theme;
     else if (typeof remote.theme === "boolean") out.theme = remote.theme;
     return out;
@@ -100,6 +104,11 @@
   var authMode = "signin"; /* signin | signup | forgot | recovery | change */
   var busy = false;
   var EMAIL_KEY = "fmuQuizRememberEmail";
+  var GUEST_KEY = "fmuQuizGuestStart";
+  var DEVICE_KEY = "fmuQuizDeviceId";
+  var GUEST_MS = 5 * 60 * 1000;
+  var authChecked = false, blocked = false, blockNoteText = "";
+  var myClaimedAt = 0, sessionPollInt = null, guestTickInt = null, lastWelcomeSig = "";
 
   function esc(v){return String(v||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function $(id){return document.getElementById(id);}
@@ -172,16 +181,34 @@
       ".sync-strength{font-size:13px;color:var(--muted);margin-top:6px;font-weight:600;}",
       ".sync-signed{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}",
       ".sync-avatar{width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fdf8ea;display:grid;place-items:center;font-weight:800;font-size:18px;flex:0 0 auto;}",
-      "@media(max-width:560px){#syncCard{padding:17px 14px;}}"
+      "@media(max-width:560px){#syncCard{padding:17px 14px;}}",
+      ".profile-btn{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold-bright);background:var(--teal);color:#fdf8ea;font:inherit;font-weight:800;font-size:16px;cursor:pointer;display:grid;place-items:center;flex:0 0 auto;padding:0;}",
+      ".profile-btn:active{transform:scale(.96);}",
+      "#profilePanel{position:fixed;top:64px;right:14px;z-index:120;width:min(330px,calc(100vw - 28px));background:var(--surface);color:var(--ink);border:1.5px solid var(--gold);border-radius:16px;box-shadow:var(--shadow);padding:18px;}",
+      "#profilePanel[hidden]{display:none;} #profilePanel h3{margin:0 0 4px;font-size:18px;} #profilePanel p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.5;overflow-wrap:anywhere;}",
+      "#profilePanel .sync-actions .btn{width:100%;}",
+      "#welcomeAuthBox{max-width:520px;margin:26px auto 4px;background:var(--surface);border:1.5px solid var(--gold);border-radius:18px;box-shadow:var(--shadow);padding:20px;text-align:center;}",
+      "#welcomeAuthBox h3{margin:0 0 6px;font-size:20px;} #welcomeAuthBox p{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.55;}",
+      ".welcome-auth-btns{display:grid;gap:9px;} .welcome-auth-btns .btn{width:100%;}",
+      ".guest-chip{display:inline-block;background:var(--teal-soft);color:var(--teal);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:800;margin:0 0 12px;}",
+      "body.theme-dark .guest-chip{color:var(--gold-bright);}",
+      "#authModal{position:fixed;inset:0;z-index:130;background:rgba(4,20,18,.68);display:grid;place-items:center;padding:16px;overflow-y:auto;}",
+      "#authModal[hidden]{display:none;} #authModalInner{width:min(520px,100%);}",
+      "#authModalInner #syncCard{margin:0;}",
+      "#authBlockNote{background:var(--bad-bg);border:1.5px solid var(--bad-line);color:var(--bad);border-radius:14px;padding:14px 16px;font-weight:800;font-size:16px;line-height:1.45;margin:0 0 12px;text-align:center;}",
+      "#authBlockNote[hidden]{display:none;}",
+      "#authCloseBtn{width:100%;margin-top:10px;}",
+      "#homeAuthStatus{border:1.5px solid var(--gold);border-radius:18px;background:var(--surface);padding:16px 20px;margin:18px 0 22px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}",
+      "#homeAuthStatus p{margin:0;font-size:15px;line-height:1.5;} #homeAuthStatus .muted{color:var(--muted);font-size:13.5px;display:block;}"
     ].join("\n");
     document.head.appendChild(st);
   }
   function cardHTML(){
     var email=esc(rememberedEmail());
     return ''+
-    '<span class="sync-badge">Optional account</span>'+
+    '<span class="sync-badge">Free account</span>'+
     '<h3 id="syncTitle">Save progress on every device</h3>'+
-    '<p class="sync-sub">Sign in to sync bookmarks, mistakes, weak areas and your revision queue. <strong>The quiz is free and works fully as a guest</strong> — no account needed.</p>'+
+    '<p class="sync-sub">Sign in to sync bookmarks, mistakes, weak areas and your revision queue. <strong>Guests can try the quiz for 5 minutes</strong> — after that, please sign in to continue. The account is free.</p>'+
     '<div id="syncSignedBox" hidden></div>'+
     '<div id="syncAuthBox">'+
       '<div class="sync-tabs" role="tablist" aria-label="Account">'+
@@ -210,7 +237,7 @@
       '<button class="sync-link" id="syncModeBtn" type="button" hidden>Back to sign in</button>'+
     '</div>'+
     '<p class="sync-status" id="syncStatus" role="status" aria-live="polite"></p>'+
-    '<p class="sync-note">Security: never share your password or email sign-in link with anyone. Too many wrong tries are blocked for a few minutes automatically.</p>';
+    '<p class="sync-note">Security: never share your password or email sign-in link with anyone. Too many wrong tries are blocked for a few minutes automatically. One account can be signed in on one device at a time.</p>';
   }
   function renderCard() {
     if ($("syncCard")) return;
@@ -261,7 +288,7 @@
       signedBox.innerHTML='<div class="sync-signed"><div style="display:flex;align-items:center;gap:12px;min-width:0;">'+
         '<span class="sync-avatar" aria-hidden="true">'+initial+'</span><div style="min-width:0;">'+
         '<strong style="display:block;overflow-wrap:anywhere;">'+esc(user.email||"Signed in")+'</strong>'+
-        '<span style="color:var(--muted);font-size:14px;">Progress syncs automatically on every device.</span></div></div>'+
+        '<span style="color:var(--muted);font-size:14px;">Progress syncs automatically. Signed in on this device only.</span></div></div>'+
         '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="btn" id="syncChangeBtn" type="button">Change password</button>'+
         '<button class="btn" id="syncSignOutBtn" type="button">Sign out</button></div></div>';
       $("syncChangeBtn").addEventListener("click",function(){setMode("change");});
@@ -374,16 +401,19 @@
   }
   function signOut() {
     if (!client||busy) return;
-    setBusy(true);
+    setBusy(true); stopSessionPoll();
     client.auth.signOut().then(function () {
-      user=null; authMode="signin"; setBusy(false); updateCard();
-      setStatus("Signed out. Your progress stays saved on this device.","ok");
+      user=null; authMode="signin"; blocked=false; setBusy(false); updateCard();
+      try{window.localStorage.setItem(GUEST_KEY,String(Date.now()));}catch(e){}
+      refreshAuthUI();
+      setStatus("Signed out. You have 5 minutes of guest access. Your progress stays saved on this device.","ok");
     }).catch(function(){setBusy(false);});
   }
   function push() {
     if (!client || !user) return;
     var data = readLocal();
     if (!data) return;
+    if (myClaimedAt) data = Object.assign({}, data, { _session: sessionClaim() });
     var hash = JSON.stringify(data);
     if (hash === lastPushedHash) return;
     client.from("user_progress").upsert({
@@ -436,10 +466,271 @@
       if (document.visibilityState === "hidden") push();
     });
   }
+
+  /* ---------- guest access: 5 minutes, persistent across reload ---------- */
+  function deviceId(){
+    try{
+      var id=window.localStorage.getItem(DEVICE_KEY);
+      if(!id){ id="dev-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,10);
+        window.localStorage.setItem(DEVICE_KEY,id); }
+      return id;
+    }catch(e){ return "dev-unknown"; }
+  }
+  function guestStart(){ try{return parseInt(window.localStorage.getItem(GUEST_KEY)||"0",10)||0;}catch(e){return 0;} }
+  function startGuest(){
+    if(user) return;
+    if(!guestStart()){ try{window.localStorage.setItem(GUEST_KEY,String(Date.now()));}catch(e){} }
+    refreshAuthUI();
+  }
+  function guestRemaining(){ var st=guestStart(); if(!st) return -1; return GUEST_MS-(Date.now()-st); }
+  function guestExpired(){ var r=guestRemaining(); return r!==-1 && r<=0; }
+  function fmtRemain(ms){
+    if(ms<0) ms=0;
+    var sec=Math.ceil(ms/1000), m=Math.floor(sec/60), r=sec%60;
+    return m+":"+(r<10?"0":"")+r;
+  }
+  function hasStoredSession(){
+    try{
+      for(var i=0;i<window.localStorage.length;i++){
+        var k=window.localStorage.key(i);
+        if(k && k.indexOf("sb-")===0 && k.indexOf("-auth-token")>0) return true;
+      }
+    }catch(e){}
+    return false;
+  }
+  function sessionMayExist(){
+    return hasStoredSession() || window.location.hash.indexOf("access_token")>=0 ||
+           window.location.hash.indexOf("type=recovery")>=0;
+  }
+  function enterAsGuest(){
+    startGuest();
+    closeAuthModal();
+    var w=$("viewWelcome");
+    if(w && w.classList.contains("active")){
+      var skip=$("welcomeSkipOne"); if(skip) skip.click();
+    }
+    refreshAuthUI();
+  }
+  function blockGuest(note){
+    if(user) return;
+    blocked=true;
+    blockNoteText=note||"Your free guest time has ended. Please sign in to continue using this website.";
+    openAuthModal("signin");
+    refreshAuthUI();
+  }
+  function guestTick(){
+    if(user){ if(blocked){blocked=false; closeAuthModal();} refreshAuthUI(); return; }
+    if(guestExpired() && (authChecked || !sessionMayExist())){
+      if(!blocked) blockGuest();
+      else refreshAuthUI();
+      return;
+    }
+    refreshAuthUI();
+  }
+
+  /* ---------- auth modal, profile panel, welcome box, home status ---------- */
+  function ensureModal(){
+    if($("authModal")) return;
+    var m=document.createElement("div"); m.id="authModal"; m.hidden=true;
+    m.setAttribute("role","dialog"); m.setAttribute("aria-modal","true"); m.setAttribute("aria-label","Student account");
+    m.innerHTML='<div id="authModalInner"><p id="authBlockNote" hidden></p><div id="authModalHost"></div>'+
+      '<button class="btn" id="authCloseBtn" type="button">Close</button></div>';
+    document.body.appendChild(m);
+    $("authCloseBtn").addEventListener("click",function(){ if(!blocked) closeAuthModal(); });
+    m.addEventListener("click",function(ev){ if(ev.target===m && !blocked) closeAuthModal(); });
+  }
+  function openAuthModal(mode){
+    renderCard(); ensureModal();
+    var card=$("syncCard"), host=$("authModalHost");
+    if(card && host && card.parentNode!==host) host.appendChild(card);
+    $("authModal").hidden=false;
+    var note=$("authBlockNote");
+    note.hidden=!blocked; note.textContent=blocked?blockNoteText:"";
+    $("authCloseBtn").hidden=blocked;
+    if(mode) setMode(mode); else updateCard();
+    var em=$("syncEmail"); if(em && authMode!=="recovery") em.focus({preventScroll:true});
+  }
+  function closeAuthModal(){
+    var m=$("authModal"); if(m) m.hidden=true;
+    var card=$("syncCard"), host=$("syncCardHost");
+    if(card && host && card.parentNode!==host) host.appendChild(card);
+  }
+  function ensureProfilePanel(){
+    if($("profilePanel")) return;
+    var panel=document.createElement("div"); panel.id="profilePanel"; panel.hidden=true;
+    panel.setAttribute("role","dialog"); panel.setAttribute("aria-label","Your account");
+    document.body.appendChild(panel);
+    document.addEventListener("click",function(ev){
+      if(panel.hidden) return;
+      if(panel.contains(ev.target)) return;
+      var btn=$("profileBtn"); if(btn && btn.contains(ev.target)) return;
+      panel.hidden=true;
+    });
+    document.addEventListener("keydown",function(ev){
+      if(ev.key==="Escape"){ panel.hidden=true; if(!blocked) closeAuthModal(); }
+    });
+  }
+  function renderProfilePanel(){
+    ensureProfilePanel();
+    var panel=$("profilePanel");
+    if(user){
+      panel.innerHTML='<h3>Your account</h3><p><strong style="color:var(--ink)">'+esc(user.email||"Signed in")+'</strong><br>'+
+        'Progress syncs automatically. Signed in on this device only.</p>'+
+        '<div class="sync-actions"><button class="btn" id="ppChangeBtn" type="button">Change password</button>'+
+        '<button class="btn primary" id="ppSignOutBtn" type="button">Sign out</button></div>';
+      $("ppChangeBtn").addEventListener("click",function(){panel.hidden=true; openAuthModal("change");});
+      $("ppSignOutBtn").addEventListener("click",function(){panel.hidden=true; signOut();});
+    }else{
+      var r=guestRemaining();
+      var line=r===-1?"You are browsing as a guest. Guest access lasts 5 minutes.":
+        (r>0?"Guest time left: <strong style='color:var(--ink)'>"+fmtRemain(r)+"</strong>. Sign in to keep using the website and save your progress.":
+        "Your free guest time has ended. Please sign in to continue.");
+      panel.innerHTML='<h3>Guest access</h3><p>'+line+'</p>'+
+        '<div class="sync-actions"><button class="btn primary" id="ppSignInBtn" type="button">Sign in</button>'+
+        '<button class="btn" id="ppSignUpBtn" type="button">Create free account</button>'+
+        (r===-1?'<button class="btn" id="ppGuestBtn" type="button">Sign in as guest (5 minutes)</button>':"")+'</div>';
+      $("ppSignInBtn").addEventListener("click",function(){panel.hidden=true; openAuthModal("signin");});
+      $("ppSignUpBtn").addEventListener("click",function(){panel.hidden=true; openAuthModal("signup");});
+      var gb=$("ppGuestBtn"); if(gb) gb.addEventListener("click",function(){panel.hidden=true; enterAsGuest();});
+    }
+  }
+  function renderWelcomeAuth(){
+    var host=$("welcomeAuthHost"); if(!host) return;
+    var r=guestRemaining();
+    var sig=user?("u:"+user.email):("g:"+(r===-1?"new":r>0?"active":"expired"));
+    if(sig===lastWelcomeSig){
+      var chip=$("welcomeGuestChip");
+      if(chip && !user && r>0) chip.textContent="Guest time left: "+fmtRemain(r);
+      return;
+    }
+    lastWelcomeSig=sig;
+    if(user){
+      host.innerHTML='<div id="welcomeAuthBox"><span class="guest-chip">Signed in</span>'+
+        '<h3>Welcome back</h3><p>Signed in as <strong style="color:var(--ink)">'+esc(user.email||"")+'</strong>.<br>Your progress syncs automatically on this device.</p></div>';
+      return;
+    }
+    var chipHtml=r>0?'<span class="guest-chip" id="welcomeGuestChip">Guest time left: '+fmtRemain(r)+'</span>':
+      (r!==-1?'<span class="guest-chip">Guest time ended</span>':"");
+    var guestBtn=r===-1?'<button class="btn" id="welcomeGuestBtn" type="button">Sign in as guest</button>':
+      (r>0?'<button class="btn" id="welcomeGuestBtn" type="button">Continue as guest</button>':"");
+    host.innerHTML='<div id="welcomeAuthBox">'+chipHtml+
+      '<h3>Sign in to save your progress</h3>'+
+      '<p>Free account. Bookmarks, mistakes and revision queue sync on this device. '+
+      (r===-1?"Or sign in as a guest for 5 minutes.":(r>0?"":"Your free guest time has ended — please sign in to continue."))+'</p>'+
+      '<div class="welcome-auth-btns">'+
+      '<button class="btn primary" id="welcomeSignInBtn" type="button">Sign in</button>'+
+      '<button class="btn" id="welcomeSignUpBtn" type="button">Create free account</button>'+
+      guestBtn+'</div></div>';
+    $("welcomeSignInBtn").addEventListener("click",function(){openAuthModal("signin");});
+    $("welcomeSignUpBtn").addEventListener("click",function(){openAuthModal("signup");});
+    var gb=$("welcomeGuestBtn"); if(gb) gb.addEventListener("click",enterAsGuest);
+  }
+  function renderHomeStatus(){
+    var host=$("syncCardHost"); if(!host) return;
+    var box=$("homeAuthStatus");
+    if(!box){ box=document.createElement("div"); box.id="homeAuthStatus"; host.insertBefore(box,host.firstChild); }
+    var r0=guestRemaining();
+    var sig=user?("u:"+user.email):("g:"+(r0===-1?"new":r0>0?Math.ceil(r0/1000):"expired"));
+    if(box.getAttribute("data-sig")===sig) return;
+    box.setAttribute("data-sig",sig);
+    if(user){
+      box.innerHTML='<p><strong>Signed in</strong> as '+esc(user.email||"")+
+        '<span class="muted">Progress syncs automatically. One device at a time.</span></p>'+
+        '<button class="btn" id="homeProfileBtn" type="button">My account</button>';
+    }else{
+      var r=guestRemaining();
+      box.innerHTML='<p><strong>'+(r>0?"Guest access — "+fmtRemain(r)+" left":(r===-1?"Guest access — 5 minutes":"Guest time ended"))+'</strong>'+
+        '<span class="muted">Sign in to keep using the website and save your progress on every device.</span></p>'+
+        '<button class="btn primary" id="homeSignInBtn" type="button">Sign in</button>';
+    }
+    var hb=$("homeProfileBtn"); if(hb) hb.addEventListener("click",function(){renderProfilePanel(); $("profilePanel").hidden=false;});
+    var sb=$("homeSignInBtn"); if(sb) sb.addEventListener("click",function(){openAuthModal("signin");});
+  }
+  function refreshAuthUI(){
+    injectStyles();
+    var initial=$("profileInitial");
+    if(initial) initial.textContent=user?(user.email||"S").charAt(0).toUpperCase():"G";
+    var btn=$("profileBtn");
+    if(btn) btn.title=user?("Account: "+(user.email||"")):"Account — guest access";
+    renderWelcomeAuth();
+    renderHomeStatus();
+    /* profile panel re-renders on open, not every tick */
+    var note=$("authBlockNote");
+    if(note){ note.hidden=!blocked; note.textContent=blocked?blockNoteText:""; }
+    var close=$("authCloseBtn"); if(close) close.hidden=blocked;
+  }
+
+  /* ---------- single-device session (best effort) ---------- */
+  function sessionClaim(){ return {deviceId:deviceId(), claimedAt:myClaimedAt||Date.now(), heartbeat:Date.now()}; }
+  function stopSessionPoll(){ if(sessionPollInt){clearInterval(sessionPollInt); sessionPollInt=null;} }
+  function kickOut(){
+    stopSessionPoll();
+    var finish=function(){
+      user=null; authMode="signin";
+      try{window.localStorage.setItem(GUEST_KEY,String(Date.now()-GUEST_MS));}catch(e){}
+      updateCard();
+      blockGuest("You were signed out because this account was signed in on another device. Please sign in again to continue on this device.");
+    };
+    if(client) client.auth.signOut().then(finish).catch(finish); else finish();
+  }
+  function claimSession(fresh, done){
+    if(!client||!user) return;
+    client.from("user_progress").select("data").eq("user_id",user.id).maybeSingle()
+    .then(function(res){
+      if(!user) return;
+      var remote=(res && !res.error && res.data && isPlainObject(res.data.data))?res.data.data:{};
+      var sess=isPlainObject(remote._session)?remote._session:null;
+      var now=Date.now();
+      if(!fresh && sess && sess.deviceId!==deviceId() && (now-(sess.heartbeat||0))<90000){
+        kickOut(); return;
+      }
+      myClaimedAt=(fresh||!sess||sess.deviceId!==deviceId()||!sess.claimedAt)?now:sess.claimedAt;
+      var data=Object.assign({},remote,{_session:sessionClaim()});
+      if(!Object.keys(remote).length){ var local=readLocal()||{}; data=Object.assign({},local,{_session:sessionClaim()}); }
+      client.from("user_progress").upsert({user_id:user.id,data:data,updated_at:new Date().toISOString()})
+        .then(function(){ if(done) done(); }).catch(function(){ if(done) done(); });
+      stopSessionPoll();
+      sessionPollInt=setInterval(pollSession,15000);
+    }).catch(function(){});
+  }
+  function pollSession(){
+    if(!client||!user){ stopSessionPoll(); return; }
+    client.from("user_progress").select("data").eq("user_id",user.id).maybeSingle()
+    .then(function(res){
+      if(!user||!res||res.error||!res.data||!isPlainObject(res.data.data)) return;
+      var sess=isPlainObject(res.data.data._session)?res.data.data._session:null;
+      if(sess && sess.deviceId!==deviceId() && (sess.claimedAt||0)>myClaimedAt){ kickOut(); return; }
+      var data=Object.assign({},res.data.data,{_session:sessionClaim()});
+      client.from("user_progress").upsert({user_id:user.id,data:data,updated_at:new Date().toISOString()})
+        .then(function(){}).catch(function(){});
+    }).catch(function(){});
+  }
+  function onSignedIn(fresh){
+    try{window.localStorage.removeItem(GUEST_KEY);}catch(e){}
+    blocked=false; blockNoteText="";
+    if(authMode!=="recovery" && authMode!=="change") closeAuthModal();
+    updateCard(); refreshAuthUI();
+    claimSession(!!fresh, function(){ pullAndMerge(); });
+  }
+
   function boot() {
-    renderCard(); /* login preview is visible at the front of Home immediately */
+    injectStyles();
+    renderCard(); /* account card on Home; welcome box + profile button up front */
+    ensureModal(); ensureProfilePanel();
+    var profileBtn=$("profileBtn");
+    if(profileBtn) profileBtn.addEventListener("click",function(){
+      renderProfilePanel();
+      var panel=$("profilePanel"); panel.hidden=!panel.hidden;
+    });
+    ["welcomeSkipOne","welcomeSkipTwo","welcomeSkipThree","welcomeStartBtn"].forEach(function(id){
+      var b=$(id); if(b) b.addEventListener("click",function(){ if(!user) startGuest(); });
+    });
+    refreshAuthUI();
+    guestTickInt=setInterval(guestTick,1000);
+    guestTick();
     if (window.location.hash.indexOf("type=recovery") >= 0) {
-      authMode = "recovery"; updateCard();
+      authMode = "recovery"; blocked=false;
+      openAuthModal("recovery");
       setStatus("Reset link confirmed. Set your new password below.","ok");
     }
     var s = document.createElement("script");
@@ -447,29 +738,33 @@
     s.onload = function () {
       try {
         client = window.supabase.createClient(cfg.url, cfg.anonKey, {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-      } catch (e) { return; }
-      renderCard();
+      } catch (e) { authChecked=true; guestTick(); return; }
+      renderCard(); refreshAuthUI();
       client.auth.getSession().then(function (res) {
+        authChecked=true;
         user = res && res.data && res.data.session ? res.data.session.user : null;
-        updateCard();
-        if (user && authMode !== "recovery") pullAndMerge();
-      }).catch(function () {});
+        updateCard(); refreshAuthUI();
+        if (user && authMode !== "recovery"){ onSignedIn(false); }
+        else guestTick();
+      }).catch(function () { authChecked=true; guestTick(); });
       if (window.location.hash.indexOf("type=recovery") >= 0) authMode = "recovery";
       client.auth.onAuthStateChange(function (event, session) {
         var was = !!user;
         user = session ? session.user : null;
+        authChecked=true;
         if (event === "PASSWORD_RECOVERY") {
-          authMode = "recovery"; updateCard();
+          authMode = "recovery"; blocked=false;
+          openAuthModal("recovery");
           setStatus("Reset link confirmed. Set your new password below.","ok");
-          var card=$("syncCard"); if(card) card.scrollIntoView({behavior:"smooth",block:"start"});
           return;
         }
-        updateCard();
-        if (user && !was && authMode !== "recovery") pullAndMerge();
+        updateCard(); refreshAuthUI();
+        if (user && !was && authMode !== "recovery"){ onSignedIn(event==="SIGNED_IN"); }
+        if (!user) guestTick();
       });
       watchLocalChanges();
     };
-    s.onerror = function () { /* CDN blocked: site keeps working as guest */ };
+    s.onerror = function () { authChecked=true; guestTick(); };
     document.head.appendChild(s);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);

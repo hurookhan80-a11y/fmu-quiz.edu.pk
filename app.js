@@ -1233,7 +1233,7 @@
             if (!searchMatches.length) {
               box.style.borderLeftColor = "var(--gold)";
               box.innerHTML = "<strong>Not confirmed yet</strong><p style='margin:6px 0'>No matching detail was found in the question bank for this search. Nothing is guessed here.</p>"
-                + "<p style='margin:6px 0;color:var(--muted)'>Roman Urdu: Is topic ki detail abhi bank mein confirm nahi hai, is liye jawab guess nahi kiya gaya. Online Jarvis answers will cover every topic after approval.</p>";
+                + "<p style='margin:6px 0;color:var(--muted)'>The detail for this topic is not confirmed in the bank yet, so no answer has been guessed.</p>";
             } else {
               var top = searchMatches.slice(0, 5).map(function (ref) { return itemOf(ref); });
               var uniq = function (arr) { return arr.filter(function (v, i) { return v && arr.indexOf(v) === i; }); };
@@ -1247,7 +1247,7 @@
                 + "<p style='margin:6px 0'><strong>Chapter:</strong> " + escH(chapters.join(" · ")) + "</p>"
                 + (points.length ? "<p style='margin:6px 0'><strong>Main points</strong></p><ul style='margin:6px 0;padding-left:20px'>" + points.map(function (pt) { return "<li>" + escH(pt) + "</li>"; }).join("") + "</ul>" : "")
                 + (sources.length ? "<p style='margin:6px 0;color:var(--muted)'><strong>Source:</strong> " + escH(sources.join(" · ")) + "</p>" : "")
-                + "<p style='margin:6px 0;color:var(--muted)'>Roman Urdu: Pehle ye main points samjho, phir neeche MCQs solve karo. Jawab recommended book ke source ke saath hai, guess nahi hai.</p>";
+                + "<p style='margin:6px 0;color:var(--muted)'>First understand these main points, then solve the MCQs below. Every answer is checked against the recommended book source — nothing is guessed.</p>";
             }
             els.searchResults.appendChild(box);
           })();
