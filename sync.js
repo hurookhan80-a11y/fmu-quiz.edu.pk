@@ -97,72 +97,288 @@
   }
 
   var client = null, user = null, lastPushedHash = "", pushTimer = null;
+  var authMode = "signin"; /* signin | signup | forgot | recovery | change */
+  var busy = false;
+  var EMAIL_KEY = "fmuQuizRememberEmail";
 
-  function setStatus(text) {
-    var el = document.getElementById("syncStatus");
-    if (el) el.textContent = text;
+  function esc(v){return String(v||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function $(id){return document.getElementById(id);}
+  function setStatus(text, kind) {
+    var el = $("syncStatus");
+    if (!el) return;
+    el.textContent = text || "";
+    el.className = "sync-status" + (kind ? " sync-" + kind : "");
+  }
+  function rememberedEmail(){ try{return window.localStorage.getItem(EMAIL_KEY)||"";}catch(e){return"";} }
+  function rememberEmail(email, on){
+    try{ if(on && email) window.localStorage.setItem(EMAIL_KEY,email); else window.localStorage.removeItem(EMAIL_KEY);}catch(e){}
+  }
+  function validEmail(email){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
+  function passwordScore(pw){
+    var score=0;
+    if(pw.length>=8)score++; if(pw.length>=12)score++;
+    if(/[a-z]/.test(pw)&&/[A-Z]/.test(pw))score++;
+    if(/\d/.test(pw))score++; if(/[^A-Za-z0-9]/.test(pw))score++;
+    return score;
+  }
+  function friendlyError(error, fallback){
+    var msg = String((error && error.message) || error || "").toLowerCase();
+    if(msg.indexOf("invalid login credentials")>=0) return "Wrong email or password. Check both, or tap Forgot password.";
+    if(msg.indexOf("email not confirmed")>=0) return "Your email is not confirmed yet. Open the confirmation email we sent, then sign in.";
+    if(msg.indexOf("already registered")>=0 || msg.indexOf("already exists")>=0) return "This email already has an account. Sign in instead, or tap Forgot password.";
+    if(msg.indexOf("password")>=0 && (msg.indexOf("short")>=0||msg.indexOf("weak")>=0||msg.indexOf("least")>=0)) return "Password is too short or too weak. Use at least 8 characters with letters and numbers.";
+    if(msg.indexOf("rate limit")>=0 || msg.indexOf("too many")>=0) return "Too many tries. Please wait a few minutes, then try again.";
+    if(msg.indexOf("network")>=0 || msg.indexOf("fetch")>=0) return "Network problem. Check your internet and try again.";
+    if(msg.indexOf("expired")>=0 || msg.indexOf("invalid")>=0 && msg.indexOf("token")>=0) return "This link has expired. Please request a new one.";
+    return fallback || "Something went wrong. Please try again.";
+  }
+  function setBusy(on, label){
+    busy=on;
+    ["syncPrimaryBtn","syncMagicBtn","syncForgotBtn","syncModeBtn","syncSignOutBtn"].forEach(function(id){
+      var b=$(id); if(b) b.disabled=on;
+    });
+    var primary=$("syncPrimaryBtn");
+    if(primary && label) primary.textContent=label;
+    if(!on) updateCard();
+  }
+  function injectStyles(){
+    if($("syncCardStyles")) return;
+    var st=document.createElement("style"); st.id="syncCardStyles";
+    st.textContent=[
+      "#syncCard{border:1.5px solid var(--gold);border-radius:18px;background:var(--surface);padding:20px;margin:18px 0 22px;box-shadow:var(--shadow);}",
+      "#syncCard h3{margin:0 0 6px;font-size:21px;line-height:1.25;}",
+      ".sync-sub{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.55;}",
+      ".sync-badge{display:inline-block;background:var(--teal-soft);color:var(--teal);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;margin-bottom:10px;}",
+      "body.theme-dark .sync-badge{color:var(--gold-bright);}",
+      ".sync-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px;}",
+      ".sync-tab{font:inherit;font-weight:800;font-size:15px;padding:11px;border-radius:11px;border:1.5px solid var(--line);background:var(--surface-2);color:var(--muted);cursor:pointer;}",
+      ".sync-tab.active{background:var(--teal);border-color:var(--teal);color:#fdf8ea;}",
+      ".sync-field{margin:0 0 12px;} .sync-field label{display:block;font-size:13px;font-weight:800;color:var(--muted);margin:0 0 6px;}",
+      ".sync-input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);}",
+      ".sync-input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold);}",
+      ".sync-pass-wrap{position:relative;} .sync-pass-wrap .sync-input{padding-right:74px;}",
+      ".sync-show{position:absolute;right:6px;top:50%;transform:translateY(-50%);font:inherit;font-size:13px;font-weight:800;border:0;background:transparent;color:var(--teal);cursor:pointer;padding:8px;}",
+      "body.theme-dark .sync-show{color:var(--gold-bright);}",
+      ".sync-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:2px 0 14px;font-size:14px;}",
+      ".sync-remember{display:flex;align-items:center;gap:8px;color:var(--muted);font-weight:600;}",
+      ".sync-link{font:inherit;font-size:14px;font-weight:800;border:0;background:transparent;color:var(--teal);cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px;}",
+      "body.theme-dark .sync-link{color:var(--gold-bright);}",
+      ".sync-actions{display:grid;gap:9px;} .sync-actions .btn{width:100%;}",
+      ".sync-status{margin:12px 0 0;font-size:14.5px;font-weight:700;line-height:1.5;min-height:22px;}",
+      ".sync-status.sync-ok{color:var(--good);} .sync-status.sync-err{color:var(--bad);}",
+      ".sync-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.55;}",
+      ".sync-meter{height:7px;border-radius:99px;background:var(--surface-2);overflow:hidden;margin-top:8px;}",
+      ".sync-meter-fill{height:100%;width:0%;background:var(--bad);transition:width .25s ease,background .25s ease;}",
+      ".sync-strength{font-size:13px;color:var(--muted);margin-top:6px;font-weight:600;}",
+      ".sync-signed{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}",
+      ".sync-avatar{width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fdf8ea;display:grid;place-items:center;font-weight:800;font-size:18px;flex:0 0 auto;}",
+      "@media(max-width:560px){#syncCard{padding:17px 14px;}}"
+    ].join("\n");
+    document.head.appendChild(st);
+  }
+  function cardHTML(){
+    var email=esc(rememberedEmail());
+    return ''+
+    '<span class="sync-badge">Optional account</span>'+
+    '<h3 id="syncTitle">Save progress on every device</h3>'+
+    '<p class="sync-sub">Sign in to sync bookmarks, mistakes, weak areas and your revision queue. <strong>The quiz is free and works fully as a guest</strong> — no account needed.</p>'+
+    '<div id="syncSignedBox" hidden></div>'+
+    '<div id="syncAuthBox">'+
+      '<div class="sync-tabs" role="tablist" aria-label="Account">'+
+        '<button class="sync-tab" id="syncTabSignIn" type="button">Sign in</button>'+
+        '<button class="sync-tab" id="syncTabSignUp" type="button">Create account</button>'+
+      '</div>'+
+      '<form id="syncForm" novalidate>'+
+        '<div class="sync-field" id="syncEmailField"><label for="syncEmail">Email</label>'+
+        '<input class="sync-input" id="syncEmail" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email" value="'+email+'"></div>'+
+        '<div class="sync-field" id="syncPassField"><label for="syncPassword" id="syncPassLabel">Password</label>'+
+        '<div class="sync-pass-wrap"><input class="sync-input" id="syncPassword" type="password" placeholder="Your password" autocomplete="current-password">'+
+        '<button class="sync-show" id="syncShowBtn" type="button" aria-label="Show password">Show</button></div>'+
+        '<div id="syncStrengthBox" hidden><div class="sync-meter"><div class="sync-meter-fill" id="syncMeterFill"></div></div>'+
+        '<div class="sync-strength" id="syncStrengthText">Use at least 8 characters, with letters and numbers.</div></div></div>'+
+        '<div class="sync-field" id="syncConfirmField" hidden><label for="syncConfirm">Confirm new password</label>'+
+        '<input class="sync-input" id="syncConfirm" type="password" placeholder="Type it again" autocomplete="new-password"></div>'+
+        '<div class="sync-row" id="syncOptionsRow">'+
+          '<label class="sync-remember"><input type="checkbox" id="syncRemember" '+(email?'checked':'checked')+'> Remember my email</label>'+
+          '<button class="sync-link" id="syncForgotBtn" type="button">Forgot password?</button>'+
+        '</div>'+
+        '<div class="sync-actions">'+
+          '<button class="btn primary" id="syncPrimaryBtn" type="submit">Sign in</button>'+
+          '<button class="btn" id="syncMagicBtn" type="button">Email me a sign-in link instead</button>'+
+        '</div>'+
+      '</form>'+
+      '<button class="sync-link" id="syncModeBtn" type="button" hidden>Back to sign in</button>'+
+    '</div>'+
+    '<p class="sync-status" id="syncStatus" role="status" aria-live="polite"></p>'+
+    '<p class="sync-note">Security: never share your password or email sign-in link with anyone. Too many wrong tries are blocked for a few minutes automatically.</p>';
   }
   function renderCard() {
-    var host = document.getElementById("viewDashboard");
-    if (!host || document.getElementById("syncCard")) return;
-    var card = document.createElement("div");
+    if ($("syncCard")) return;
+    injectStyles();
+    var card = document.createElement("section");
     card.id = "syncCard";
-    card.style.cssText = "border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px;margin:18px 0;";
-    card.innerHTML =
-      '<h3 style="margin:0 0 6px;font-size:18px;">Save progress on every device</h3>' +
-      '<p style="margin:0 0 12px;color:var(--muted);font-size:14.5px;">Optional. Sign in to sync bookmarks, mistakes, weak areas and your revision queue on every device. The quiz works fully without signing in.</p>' +
-      '<p id="syncStatus" style="margin:0 0 12px;font-size:14.5px;font-weight:600;"></p>' +
-      '<div id="syncSignInBox">' +
-      '<input id="syncEmail" type="email" placeholder="Your email" autocomplete="email" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg,transparent);color:inherit;font-size:15px;max-width:100%;margin:0 8px 8px 0;">' +
-      '<button class="btn primary" id="syncEmailBtn" type="button">Email me a sign-in link</button> ' +
-      '<button class="btn" id="syncSignInBtn" type="button">Sign in with GitHub</button></div>' +
-      '<button class="btn" id="syncSignOutBtn" type="button" hidden>Sign out</button>';
-    var body = document.getElementById("dashboardBody");
-    if (body && body.parentNode === host) host.insertBefore(card, body.nextSibling);
-    else host.appendChild(card);
-    document.getElementById("syncSignInBtn").addEventListener("click", signIn);
-    document.getElementById("syncEmailBtn").addEventListener("click", signInEmail);
-    document.getElementById("syncSignOutBtn").addEventListener("click", signOut);
+    card.setAttribute("aria-label","Student account");
+    card.innerHTML = cardHTML();
+    var host = $("syncCardHost");
+    var home = $("viewHome");
+    if (host) host.appendChild(card);
+    else if (home) home.insertBefore(card, home.children[3] || null);
+    else return;
+    $("syncTabSignIn").addEventListener("click",function(){setMode("signin");});
+    $("syncTabSignUp").addEventListener("click",function(){setMode("signup");});
+    $("syncForm").addEventListener("submit",function(ev){ev.preventDefault(); submitAuth();});
+    $("syncMagicBtn").addEventListener("click", signInEmail);
+    $("syncForgotBtn").addEventListener("click",function(){setMode("forgot");});
+    $("syncModeBtn").addEventListener("click",function(){setMode(user?"change":"signin");});
+    $("syncShowBtn").addEventListener("click",function(){
+      var pw=$("syncPassword"); var show=pw.type==="password";
+      pw.type=show?"text":"password"; this.textContent=show?"Hide":"Show";
+      this.setAttribute("aria-label",show?"Hide password":"Show password");
+    });
+    $("syncPassword").addEventListener("input", updateStrength);
     updateCard();
   }
-  function updateCard() {
-    var inBtn = document.getElementById("syncSignInBox");
-    var outBtn = document.getElementById("syncSignOutBtn");
-    if (!inBtn || !outBtn) return;
-    if (user) {
-      inBtn.hidden = true; outBtn.hidden = false;
-      setStatus("Signed in" + (user.email ? " as " + user.email : "") + " — progress syncs automatically.");
-    } else {
-      inBtn.hidden = false; outBtn.hidden = true;
-      setStatus("Not signed in. Your progress is saved on this device only.");
-    }
+  function updateStrength(){
+    var box=$("syncStrengthBox"); if(!box||box.hidden) return;
+    var pw=$("syncPassword").value||""; var score=passwordScore(pw);
+    var labels=["Too weak","Weak","Okay","Good","Strong","Very strong"];
+    var colors=["var(--bad)","var(--bad)","var(--gold)","var(--gold)","var(--good)","var(--good)"];
+    $("syncMeterFill").style.width=(score*20)+"%";
+    $("syncMeterFill").style.background=colors[score];
+    $("syncStrengthText").textContent=pw?("Password strength: "+labels[score]+". Use at least 8 characters, with letters and numbers."):"Use at least 8 characters, with letters and numbers.";
   }
-  function signIn() {
-    if (!client) return;
-    client.auth.signInWithOAuth({
-      provider: "github",
-      options: { redirectTo: window.location.origin + window.location.pathname }
-    }).then(function (res) {
-      if (res && res.error) setStatus("GitHub sign-in is not available yet. Please use the email link.");
-    }).catch(function () { setStatus("GitHub sign-in is not available yet. Please use the email link."); });
+  function setMode(mode){
+    authMode=mode; setStatus(""); updateCard();
+    var pw=$("syncPassword"); if(pw && mode!=="forgot") pw.focus({preventScroll:true});
+  }
+  function updateCard() {
+    var authBox=$("syncAuthBox"), signedBox=$("syncSignedBox");
+    if(!authBox||!signedBox) return;
+    var title=$("syncTitle");
+    if(user && authMode!=="recovery" && authMode!=="change"){
+      authBox.hidden=true; signedBox.hidden=false;
+      var initial=esc((user.email||"S").charAt(0).toUpperCase());
+      signedBox.innerHTML='<div class="sync-signed"><div style="display:flex;align-items:center;gap:12px;min-width:0;">'+
+        '<span class="sync-avatar" aria-hidden="true">'+initial+'</span><div style="min-width:0;">'+
+        '<strong style="display:block;overflow-wrap:anywhere;">'+esc(user.email||"Signed in")+'</strong>'+
+        '<span style="color:var(--muted);font-size:14px;">Progress syncs automatically on every device.</span></div></div>'+
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="btn" id="syncChangeBtn" type="button">Change password</button>'+
+        '<button class="btn" id="syncSignOutBtn" type="button">Sign out</button></div></div>';
+      $("syncChangeBtn").addEventListener("click",function(){setMode("change");});
+      $("syncSignOutBtn").addEventListener("click",signOut);
+      if(title) title.textContent="You are signed in";
+      return;
+    }
+    signedBox.hidden=true; authBox.hidden=false;
+    var tabs=document.querySelector(".sync-tabs");
+    var emailField=$("syncEmailField"), passField=$("syncPassField"), confirmField=$("syncConfirmField");
+    var options=$("syncOptionsRow"), magic=$("syncMagicBtn"), back=$("syncModeBtn");
+    var primary=$("syncPrimaryBtn"), passLabel=$("syncPassLabel"), pw=$("syncPassword");
+    $("syncTabSignIn").classList.toggle("active",authMode==="signin");
+    $("syncTabSignUp").classList.toggle("active",authMode==="signup");
+    tabs.hidden=!(authMode==="signin"||authMode==="signup");
+    emailField.hidden=(authMode==="recovery"||authMode==="change");
+    passField.hidden=(authMode==="forgot");
+    confirmField.hidden=!(authMode==="recovery"||authMode==="change");
+    options.hidden=!(authMode==="signin");
+    magic.hidden=!(authMode==="signin");
+    back.hidden=!(authMode==="forgot"||authMode==="change");
+    back.textContent=authMode==="change"?"Cancel":"Back to sign in";
+    $("syncStrengthBox").hidden=!(authMode==="signup"||authMode==="recovery"||authMode==="change");
+    if(authMode==="signup"){title.textContent="Create your free account";primary.textContent="Create account";passLabel.textContent="Create a password";pw.autocomplete="new-password";pw.placeholder="At least 8 characters";}
+    else if(authMode==="forgot"){title.textContent="Forgot your password?";primary.textContent="Email me a reset link";}
+    else if(authMode==="recovery"){title.textContent="Set a new password";primary.textContent="Save new password";passLabel.textContent="New password";pw.autocomplete="new-password";pw.placeholder="At least 8 characters";}
+    else if(authMode==="change"){title.textContent="Change your password";primary.textContent="Save new password";passLabel.textContent="New password";pw.autocomplete="new-password";pw.placeholder="At least 8 characters";}
+    else{title.textContent="Save progress on every device";primary.textContent="Sign in";passLabel.textContent="Password";pw.autocomplete="current-password";pw.placeholder="Your password";}
+    updateStrength();
+  }
+  function readEmail(){
+    var email=String(($("syncEmail")||{}).value||"").trim().toLowerCase();
+    if(!validEmail(email)){setStatus("Please enter a correct email address.","err");return "";}
+    rememberEmail(email, $("syncRemember") ? $("syncRemember").checked : true);
+    return email;
+  }
+  function readNewPassword(){
+    var pw=String(($("syncPassword")||{}).value||"");
+    var confirm=String(($("syncConfirm")||{}).value||"");
+    if(pw.length<8){setStatus("Password must be at least 8 characters.","err");return "";}
+    if(!/[A-Za-z]/.test(pw)||!/\d/.test(pw)){setStatus("Use letters and numbers in your password.","err");return "";}
+    if((authMode==="recovery"||authMode==="change") && pw!==confirm){setStatus("Both passwords do not match. Type them again.","err");return "";}
+    return pw;
+  }
+  function redirectUrl(){ return window.location.origin + window.location.pathname; }
+  function submitAuth(){
+    if(!client||busy) return;
+    if(authMode==="forgot") return requestReset();
+    if(authMode==="recovery"||authMode==="change") return saveNewPassword();
+    var email=readEmail(); if(!email) return;
+    var pw=String(($("syncPassword")||{}).value||"");
+    if(authMode==="signup"){
+      pw=readNewPassword(); if(!pw) return;
+      setBusy(true,"Creating account...");
+      client.auth.signUp({email:email,password:pw,options:{emailRedirectTo:redirectUrl()}})
+      .then(function(res){
+        setBusy(false);
+        if(res.error){setStatus(friendlyError(res.error),"err");return;}
+        var identities=res.data&&res.data.user?res.data.user.identities:null;
+        if(identities&&identities.length===0){setStatus("This email already has an account. Sign in instead, or tap Forgot password.","err");setMode("signin");return;}
+        if(res.data&&res.data.session){setStatus("Account created. You are signed in — progress will sync automatically.","ok");}
+        else setStatus("Account created. Check your email and tap the confirmation link, then sign in here.","ok");
+      }).catch(function(e){setBusy(false);setStatus(friendlyError(e),"err");});
+      return;
+    }
+    if(!pw){setStatus("Please enter your password, or use the email sign-in link.","err");return;}
+    setBusy(true,"Signing in...");
+    client.auth.signInWithPassword({email:email,password:pw})
+    .then(function(res){
+      setBusy(false);
+      if(res.error){setStatus(friendlyError(res.error),"err");return;}
+      setStatus("Signed in. Your progress syncs automatically.","ok");
+    }).catch(function(e){setBusy(false);setStatus(friendlyError(e),"err");});
+  }
+  function requestReset(){
+    var email=readEmail(); if(!email) return;
+    setBusy(true,"Sending reset link...");
+    client.auth.resetPasswordForEmail(email,{redirectTo:redirectUrl()})
+    .then(function(res){
+      setBusy(false);
+      if(res.error){setStatus(friendlyError(res.error),"err");return;}
+      setStatus("Check your email and tap the reset link. It opens this site where you can set a new password.","ok");
+    }).catch(function(e){setBusy(false);setStatus(friendlyError(e),"err");});
+  }
+  function saveNewPassword(){
+    var pw=readNewPassword(); if(!pw) return;
+    setBusy(true,"Saving password...");
+    client.auth.updateUser({password:pw})
+    .then(function(res){
+      setBusy(false);
+      if(res.error){setStatus(friendlyError(res.error,"Could not save the new password. Request a fresh reset link and try again."),"err");return;}
+      authMode="signin";
+      try{window.history.replaceState(null,"",window.location.pathname+window.location.search);}catch(e){}
+      updateCard();
+      setStatus("New password saved. You are signed in — use this password next time.","ok");
+    }).catch(function(e){setBusy(false);setStatus(friendlyError(e),"err");});
   }
   function signInEmail() {
-    if (!client) return;
-    var el = document.getElementById("syncEmail");
-    var email = el ? String(el.value || "").trim() : "";
-    if (!email || email.indexOf("@") < 1) { setStatus("Please enter your email first."); return; }
-    setStatus("Sending sign-in link...");
+    if (!client||busy) return;
+    var email=readEmail(); if(!email) return;
+    setBusy(true,"Sending link...");
     client.auth.signInWithOtp({
       email: email,
-      options: { emailRedirectTo: window.location.origin + window.location.pathname }
+      options: { emailRedirectTo: redirectUrl() }
     }).then(function (res) {
-      if (res && res.error) setStatus("Could not send the link. Please try again in a little while.");
-      else setStatus("Check your email and tap the sign-in link. It opens this site signed in.");
-    }).catch(function () { setStatus("Could not send the link. Please try again."); });
+      setBusy(false);
+      if (res && res.error) setStatus(friendlyError(res.error,"Could not send the link. Please try again in a little while."),"err");
+      else setStatus("Check your email and tap the sign-in link. It opens this site signed in.","ok");
+    }).catch(function (e) { setBusy(false); setStatus(friendlyError(e),"err"); });
   }
   function signOut() {
-    if (!client) return;
-    client.auth.signOut().then(function () { user = null; updateCard(); });
+    if (!client||busy) return;
+    setBusy(true);
+    client.auth.signOut().then(function () {
+      user=null; authMode="signin"; setBusy(false); updateCard();
+      setStatus("Signed out. Your progress stays saved on this device.","ok");
+    }).catch(function(){setBusy(false);});
   }
   function push() {
     if (!client || !user) return;
@@ -221,11 +437,16 @@
     });
   }
   function boot() {
+    renderCard(); /* login preview is visible at the front of Home immediately */
+    if (window.location.hash.indexOf("type=recovery") >= 0) {
+      authMode = "recovery"; updateCard();
+      setStatus("Reset link confirmed. Set your new password below.","ok");
+    }
     var s = document.createElement("script");
     s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
     s.onload = function () {
       try {
-        client = window.supabase.createClient(cfg.url, cfg.anonKey);
+        client = window.supabase.createClient(cfg.url, cfg.anonKey, {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       } catch (e) { return; }
       renderCard();
       client.auth.getSession().then(function (res) {
@@ -233,11 +454,18 @@
         updateCard();
         if (user) pullAndMerge();
       }).catch(function () {});
-      client.auth.onAuthStateChange(function (_event, session) {
+      if (window.location.hash.indexOf("type=recovery") >= 0) authMode = "recovery";
+      client.auth.onAuthStateChange(function (event, session) {
         var was = !!user;
         user = session ? session.user : null;
+        if (event === "PASSWORD_RECOVERY") {
+          authMode = "recovery"; updateCard();
+          setStatus("Reset link confirmed. Set your new password below.","ok");
+          var card=$("syncCard"); if(card) card.scrollIntoView({behavior:"smooth",block:"start"});
+          return;
+        }
         updateCard();
-        if (user && !was) pullAndMerge();
+        if (user && !was && authMode !== "recovery") pullAndMerge();
       });
       watchLocalChanges();
     };
